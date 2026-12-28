@@ -356,6 +356,7 @@
   function renderAcerca() {
     $('#acerca').innerHTML = `
       <h2>Cómo está armado esto</h2>
+      <p>Hecho por <a href="https://github.com/bioodev" target="_blank" rel="noopener">Enrique Fernández Mora (@bioodev)</a> con agentes de IA, bajo su dirección. <a href="https://github.com/bioodev/almanaque-musica-chilena" target="_blank" rel="noopener">Código en GitHub</a>.</p>
       <p>El almanaque junta <b>${D.meta.posts} posts públicos de Instagram</b> de <b>${D.meta.cuentas} cuentas</b> que recomiendan música chilena (listas de fin de año, tops, recaps mensuales y descubrimientos) y <b>${D.meta.prensa} ranking de prensa</b>: Citylab (Esenciales), La Tercera (Culto), La Máquina Medio y Rolling Stone Latino.</p>
       <h3>De dónde salen los datos</h3>
       <ul>
