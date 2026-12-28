@@ -12,7 +12,7 @@ Salida: data/ponderado.json
 """
 import json, pathlib, collections, unicodedata, re
 
-BASE = pathlib.Path(__file__).resolve().parent
+BASE = pathlib.Path(__file__).resolve().parent.parent
 TITLE_ALIAS = {
     "lucy miro el mundo y noto que esta girando": "lucy miro al mundo y noto que esta girando",
     "sociedad socorro mutuo": "sociedad de socorro mutuo",

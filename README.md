@@ -31,7 +31,7 @@ python3 -m http.server 8000 --directory web
 Para recalcular el ranking desde los datos:
 
 ```bash
-python3 ponderado.py   # escribe data/ponderado.json
+python3 scripts/ponderado.py   # escribe data/ponderado.json
 ```
 
 ## 🗂️ Estructura
@@ -39,7 +39,7 @@ python3 ponderado.py   # escribe data/ponderado.json
 ```
 web/           sitio (index.html, app.js, data.js, estilos)
 data/          menciones, fuentes y ranking
-ponderado.py   cálculo del ranking
+scripts/       cálculo del ranking
 docs/          diagrama y captura
 ```
 
