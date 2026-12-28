@@ -4,6 +4,8 @@
 
 > Qué discos chilenos recomendaron las listas de 2026 y cuáles se repiten, con buscador y recomendador según tus gustos.
 
+**[Probar en línea](https://almanaque-musica-chilena.netlify.app)**
+
 ![Pantalla principal del almanaque: resumen, pestañas, buscador y filtros por género](docs/img/discos.png)
 
 ## ✨ Qué incluye
