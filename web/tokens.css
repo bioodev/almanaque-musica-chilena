@@ -1,0 +1,68 @@
+/* Almanaque Música Chilena 2026 — tokens
+ * Tema: Puerto (papel frío · tinta azul-noche · acento verde petróleo)
+ * Elegido 2026-12-26: logo A (Surco) + paleta P2 (Puerto).
+ * Contrastes medidos (WCAG): texto 5.7:1+ / bordes de control 3.16:1 (claro) y 3.87:1 (oscuro)
+ */
+:root{
+  color-scheme: light dark;
+
+  --color-paper: oklch(96.5% 0.004 134.8);
+  --color-paper-2: oklch(93.5% 0.006 150);
+  --color-card: oklch(98.5% 0.003 135);
+  --color-ink: oklch(23.8% 0.027 246.9);
+  --color-muted: oklch(46% 0.020 248);
+  --color-rule: oklch(83% 0.008 240);
+  --color-rule-strong: oklch(58% 0.025 239);
+  --color-accent: oklch(47.7% 0.080 189.1);
+  --color-accent-ink: oklch(40% 0.07 190);
+  --color-accent-contrast: oklch(99% 0 0);
+  --color-green: oklch(44% 0.06 150);
+  --color-gold: oklch(55% 0.09 80);
+
+  --font-display: "Iowan Old Style", "Palatino Linotype", Palatino, "Book Antiqua", Georgia, serif;
+  --font-body: system-ui, -apple-system, "Segoe UI", Roboto, "Helvetica Neue", sans-serif;
+  --font-mono: ui-monospace, SFMono-Regular, Menlo, Consolas, monospace;
+
+  --text-xs: 0.72rem;
+  --text-sm: 0.82rem;
+  --text-md: 0.94rem;
+  --text-base: 1rem;
+  --text-lg: 1.15rem;
+
+  --space-1: 4px;
+  --space-2: 8px;
+  --space-3: 12px;
+  --space-4: 16px;
+  --space-5: 20px;
+  --space-6: 24px;
+  --space-8: 32px;
+  --space-10: 40px;
+
+  --radius-sm: 4px;
+  --radius-md: 6px;
+  --radius-pill: 999px;
+
+  --ease-out: cubic-bezier(.22,.61,.36,1);
+  --dur-fast: 120ms;
+  --dur: 180ms;
+
+  --maxw: 1120px;
+  --measure: 70ch;
+}
+
+@media (prefers-color-scheme: dark){
+  :root{
+    --color-paper: oklch(20.5% 0.020 248.8);
+    --color-paper-2: oklch(24.5% 0.022 248);
+    --color-card: oklch(23.5% 0.022 248);
+    --color-ink: oklch(94.3% 0.012 223.5);
+    --color-muted: oklch(74.7% 0.024 233.5);
+    --color-rule: oklch(32% 0.02 245);
+    --color-rule-strong: oklch(56% 0.028 240);
+    --color-accent: oklch(78.6% 0.114 186.6);
+    --color-accent-ink: oklch(84% 0.10 186);
+    --color-accent-contrast: oklch(18% 0.02 248);
+    --color-green: oklch(72% 0.06 160);
+    --color-gold: oklch(75% 0.10 80);
+  }
+}

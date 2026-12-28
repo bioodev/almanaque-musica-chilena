@@ -1,0 +1,49 @@
+trama 1
+id: almanaque
+tipo: arquitectura
+titulo: Almanaque de música chilena
+subtitulo: Qué discos se repiten entre las listas
+fuente: README y ponderado.py
+icono: chart-box-outline
+autor: bioodev
+fecha: dic 2026
+
+insignia: web sin build | monitor
+insignia: licencia MIT | license
+
+zona fuentes : FUENTES
+  icono: book-alphabet
+  color: 1
+zona datos : DATOS
+  icono: database
+  color: 2
+zona web : WEB
+  icono: monitor
+  color: 3
+
+nodo ig [fuentes] Publicaciones
+  detalle: 50 de Instagram
+  icono: account-group
+nodo prensa [fuentes] Prensa
+  detalle: 14 listas
+  icono: book-open-variant
+nodo menciones [datos] Menciones
+  detalle: artista, obra, posición
+  icono: database
+nodo ranking [datos] Ranking
+  detalle: ponderado.py (Borda)
+  icono: chart-box-outline
+  columna: 2
+nodo sitio [web] Sitio estático
+  detalle: buscador y recomendador
+  icono: monitor
+
+ig -> menciones
+prensa -> menciones
+menciones -> ranking
+ranking -> sitio
+
+cifra: 516 | obras | chart-box-outline
+cifra: 477 | artistas | account-group
+limite: Foto fija al 26 dic 2026 | calendar-month-outline
+limite: Sin los textos de las fuentes | alert-circle-outline

@@ -1,0 +1,203 @@
+<!doctype html>
+<html lang="es-CL">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="description" content="Almanaque de música chilena 2026: 41 listas de Instagram, rankings por menciones y ponderado, enlaces, estadísticas y recomendador por gustos.">
+<meta name="color-scheme" content="light dark">
+<title>Almanaque — Música chilena 2026</title>
+<link rel="icon" href="favicon.svg?v=1" type="image/svg+xml">
+<link rel="apple-touch-icon" href="apple-touch-icon.png">
+<meta name="theme-color" content="#f2f4f1" media="(prefers-color-scheme: light)">
+<meta name="theme-color" content="#101820" media="(prefers-color-scheme: dark)">
+<link rel="stylesheet" href="tokens.css?v=5">
+<link rel="stylesheet" href="styles.css?v=14">
+</head>
+<body>
+<a class="skip" href="#main">Saltar al contenido</a>
+
+<header class="masthead">
+  <div class="mast-top">
+    <a class="brand" href="#discos" aria-label="Almanaque · Música chilena 2026 — ir a Discos">
+      <svg class="logo" viewBox="0 0 64 64" aria-hidden="true" focusable="false">
+        <circle cx="32" cy="32" r="27" fill="currentColor"/>
+        <path d="M32 32 L32 5 A27 27 0 0 1 58 22 Z" fill="var(--color-accent)"/>
+        <circle cx="32" cy="32" r="20" fill="none" stroke="var(--color-paper)" stroke-width="1.6" opacity=".85"/>
+        <circle cx="32" cy="32" r="13.5" fill="none" stroke="var(--color-paper)" stroke-width="1.6" opacity=".55"/>
+        <circle cx="32" cy="32" r="4.2" fill="var(--color-paper)"/>
+      </svg>
+      <span class="brandtxt"><span class="brandname">Almanaque</span><span class="kicker">Música chilena · 2026</span></span>
+    </a>
+    <div class="tools">
+      <button id="share-btn" class="toolbtn" type="button">Compartir</button>
+      <button id="qr-btn" class="toolbtn" type="button" aria-haspopup="dialog">QR</button>
+    </div>
+  </div>
+  <h1>Lo que las listas recomendaron en 2026</h1>
+  <p class="lede" id="lede">Cargando…</p>
+  <p class="dateline" id="dateline"></p>
+</header>
+
+<section class="intro" aria-labelledby="intro-h">
+  <h2 id="intro-h">Qué es este almanaque</h2>
+  <div class="intro-cols">
+    <p><b>Qué es.</b> Las listas de música chilena que 35 cuentas de Instagram publicaron para cerrar el año, convertidas en un archivo consultable: quién recomendó qué disco, EP, single o artista, y cuántas veces se repite cada uno.</p>
+    <p><b>Por qué existe.</b> Las listas de fin de año duran una semana en el feed y desaparecen. Acá quedan ordenadas por fecha, cruzadas entre sí y con su fuente a la vista — sin algoritmo ni publicidad, solo listas y datos.</p>
+    <p><b>Cómo se lee.</b> Ordenadas por <em>menciones</em> (cuántas listas distintas eligen una obra) y por <em>ponderado</em> (premia los puestos altos). Filtra por género o formato, o deja que el recomendador te arme una selección según tus gustos.</p>
+  </div>
+</section>
+
+<nav class="tabs" aria-label="Secciones">
+  <ul id="tabs">
+    <li><a href="#discos" data-view="discos">Discos</a></li>
+    <li><a href="#artistas" data-view="artistas">Artistas</a></li>
+    <li><a href="#listas" data-view="listas">Listas</a></li>
+    <li><a href="#recomendador" data-view="recomendador">Recomendador</a></li>
+    <li><a href="#acerca" data-view="acerca">Acerca</a></li>
+  </ul>
+</nav>
+
+<main id="main" tabindex="-1">
+
+  <section id="view-discos" class="view" aria-labelledby="h-discos">
+    <h2 class="sr" id="h-discos">Discos, EP y canciones recomendadas</h2>
+    <div class="toolbar">
+      <div class="searchbox">
+        <label class="sr" for="q">Buscar disco, artista o cuenta</label>
+        <input id="q" type="search" placeholder="Buscar disco, artista, cuenta…" autocomplete="off" enterkeyhint="search">
+      </div>
+      <div class="controls">
+        <label>Formato
+          <select id="formato">
+            <option value="">Todos</option>
+            <option value="album">Álbum</option>
+            <option value="ep">EP</option>
+            <option value="single">Single</option>
+            <option value="cancion">Canción</option>
+            <option value="otro">Otro</option>
+          </select>
+        </label>
+        <label>Año del disco
+          <select id="anio">
+            <option value="">Todos</option>
+          </select>
+        </label>
+        <label>Orden
+          <select id="orden">
+            <option value="ponderado">Ponderado 2026</option>
+            <option value="listas">Listas</option>
+            <option value="az">A–Z</option>
+            <option value="anio">Año</option>
+          </select>
+        </label>
+        <label><input type="checkbox" id="solo2026" checked> Solo listas 2026</label>
+      </div>
+      <div class="tagbar" id="tagbar" role="group" aria-label="Filtrar por género"></div>
+      <p class="count" id="count" aria-live="polite"></p>
+    </div>
+    <div class="ranking" id="ranking"></div>
+    <div class="more"><button class="btn ghost" id="more" type="button" hidden>Mostrar más</button></div>
+  </section>
+
+  <section id="view-artistas" class="view" hidden aria-labelledby="h-artistas">
+    <h2 class="sr" id="h-artistas">Artistas</h2>
+    <div class="toolbar">
+      <div class="searchbox">
+        <label class="sr" for="qa">Buscar artista</label>
+        <input id="qa" type="search" placeholder="Buscar artista…" autocomplete="off">
+      </div>
+      <p class="count" id="countA" aria-live="polite"></p>
+    </div>
+    <div class="grid" id="gridA"></div>
+  </section>
+
+  <section id="view-listas" class="view" hidden aria-labelledby="h-listas">
+    <h2 class="sr" id="h-listas">Listas y cuentas</h2>
+    <div class="toolbar">
+      <div class="searchbox">
+        <label class="sr" for="ql">Buscar cuenta, disco o artista en las listas</label>
+        <input id="ql" type="search" placeholder="Buscar cuenta, disco o artista en las listas…" autocomplete="off">
+      </div>
+      <p class="count" id="countL" aria-live="polite"></p>
+    </div>
+    <div id="listas"></div>
+  </section>
+
+  <section id="view-recomendador" class="view" hidden aria-labelledby="h-reco">
+    <h2 class="sr" id="h-reco">Recomendador por gustos</h2>
+    <form class="wizard" id="wiz-form" novalidate>
+      <fieldset class="wstep">
+        <legend><span class="n" aria-hidden="true">1</span>¿Qué te gusta escuchar?</legend>
+        <p class="hint">Marca uno o varios géneros. Si no marcas ninguno, te mostramos lo más recomendado.</p>
+        <div class="chips" id="wiz-tags"></div>
+      </fieldset>
+
+      <fieldset class="wstep">
+        <legend><span class="n" aria-hidden="true">2</span>¿Álbum o EP?</legend>
+        <div class="pills" id="wiz-formato" role="radiogroup" aria-label="Tipo de disco">
+          <label class="pill-radio"><input type="radio" name="wformato" value="" checked> Me da igual</label>
+          <label class="pill-radio"><input type="radio" name="wformato" value="album"> Álbum</label>
+          <label class="pill-radio"><input type="radio" name="wformato" value="ep"> EP</label>
+        </div>
+      </fieldset>
+
+      <fieldset class="wstep">
+        <legend><span class="n" aria-hidden="true">3</span>¿Cuánta fama buscás?</legend>
+        <div class="pills" role="radiogroup" aria-label="Cuánta fama">
+          <label class="pill-radio"><input type="radio" name="wfama" value="mix" checked> Mezcla</label>
+          <label class="pill-radio"><input type="radio" name="wfama" value="hits"> Solo lo más recomendado</label>
+          <label class="pill-radio"><input type="radio" name="wfama" value="joyas"> Joyas poco repetidas</label>
+        </div>
+      </fieldset>
+
+      <fieldset class="wstep">
+        <legend><span class="n" aria-hidden="true">4</span>¿Un artista que ya te guste? <small>(opcional)</small></legend>
+        <p class="hint">Lo usamos para buscar artistas que suelen aparecer en las mismas listas.</p>
+        <label class="sr" for="wiz-seed">Artista que te gusta</label>
+        <input id="wiz-seed" list="artistas-list" placeholder="Ej: Hesse Kassel" autocomplete="off">
+        <datalist id="artistas-list"></datalist>
+      </fieldset>
+
+      <div class="wactions">
+        <button class="btn primary" id="wiz-go" type="submit">Recomendarme discos</button>
+        <button class="btn ghost" id="wiz-reset" type="reset">Reiniciar</button>
+      </div>
+    </form>
+    <div id="wiz-out" aria-live="polite"></div>
+  </section>
+
+  <section id="view-acerca" class="view" hidden aria-labelledby="h-acerca">
+    <h2 class="sr" id="h-acerca">Acerca del almanaque</h2>
+    <div class="prose" id="acerca"></div>
+  </section>
+
+</main>
+<footer class="foot">
+  <p>Datos: 41 posts públicos de Instagram (captions y slides con OCR) · enlaces y estadísticas: API pública de Deezer y búsqueda de YouTube · Sin cookies ni rastreo.</p>
+</footer>
+
+<dialog id="qr-dialog" class="qr-dialog" aria-labelledby="qr-title">
+  <h2 id="qr-title">Compartir</h2>
+  <div class="qrbox" id="qr-box"></div>
+  <p class="qrurl" id="qr-url"></p>
+  <div class="qractions">
+    <button type="button" id="qr-copy" class="btn ghost">Copiar enlace</button>
+    <button type="button" id="qr-close" class="btn">Cerrar</button>
+  </div>
+</dialog>
+
+<dialog id="bc-dialog" class="qr-dialog bc-dialog" aria-labelledby="bc-title">
+  <h2 id="bc-title">Bandcamp</h2>
+  <div class="bcbox" id="bc-box"></div>
+  <div class="qractions">
+    <a id="bc-open" class="btn ghost" target="_blank" rel="noopener">Abrir en Bandcamp</a>
+    <button type="button" id="bc-close" class="btn">Cerrar</button>
+  </div>
+</dialog>
+<p class="toast" id="toast" role="status" aria-live="polite"></p>
+
+<script src="vendor/qrcode.js?v=2"></script>
+<script src="data.js?v=13"></script>
+<script src="app.js?v=14" defer></script>
+</body>
+</html>

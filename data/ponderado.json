@@ -1,0 +1,8123 @@
+{
+ "regla": "Borda normalizado: puntos = (N - pos + 1)/N por lista rankeada; 0.5 si la lista no rankea; máximo 1 por lista.",
+ "obras": [
+  {
+   "clave": "a:hesse kassel :: morir saltando",
+   "artista": "Hesse Kassel",
+   "obra": "Morir saltando",
+   "puntos": 14.11,
+   "p2026": 14.11,
+   "listas": 21,
+   "posiciones": [
+    1,
+    2,
+    2,
+    3,
+    3,
+    3,
+    3,
+    5,
+    6,
+    7,
+    11,
+    11,
+    23
+   ]
+  },
+  {
+   "clave": "a:teodio teodio :: echaremos el cielo abajo a patadas",
+   "artista": "Teodioteodio",
+   "obra": "Echaremos el cielo abajo a patadas",
+   "puntos": 13.29,
+   "p2026": 13.29,
+   "listas": 21,
+   "posiciones": [
+    2,
+    2,
+    3,
+    4,
+    4,
+    5,
+    7,
+    7,
+    8,
+    10,
+    13,
+    13,
+    21
+   ]
+  },
+  {
+   "clave": "a:inundaremos :: tanquemante",
+   "artista": "Inundaremos",
+   "obra": "Tanquemante",
+   "puntos": 12.22,
+   "p2026": 12.22,
+   "listas": 19,
+   "posiciones": [
+    1,
+    1,
+    2,
+    2,
+    4,
+    5,
+    6,
+    6,
+    9,
+    10,
+    13,
+    21,
+    48
+   ]
+  },
+  {
+   "clave": "a:maria y los templos :: fiebre",
+   "artista": "María y Los Templos",
+   "obra": "Fiebre",
+   "puntos": 11.28,
+   "p2026": 11.28,
+   "listas": 16,
+   "posiciones": [
+    1,
+    1,
+    1,
+    2,
+    2,
+    3,
+    4,
+    4,
+    4,
+    13,
+    38,
+    38
+   ]
+  },
+  {
+   "clave": "a:akribb :: lucy miro al mundo y noto que esta girando",
+   "artista": "Akriila",
+   "obra": "lucy miró al mundo y notó que está girando",
+   "puntos": 10.28,
+   "p2026": 10.28,
+   "listas": 16,
+   "posiciones": [
+    1,
+    1,
+    1,
+    4,
+    5,
+    7,
+    8,
+    11,
+    11,
+    39,
+    57
+   ]
+  },
+  {
+   "clave": "a:asia menor :: vaho",
+   "artista": "Asia Menor",
+   "obra": "Vaho",
+   "puntos": 8.81,
+   "p2026": 8.81,
+   "listas": 18,
+   "posiciones": [
+    5,
+    6,
+    8,
+    9,
+    11,
+    15,
+    18,
+    18,
+    20,
+    40
+   ]
+  },
+  {
+   "clave": "a:camara chilena de la destruccion|a:la estrategia del caracol :: el hambre y las ganas de comer",
+   "artista": "Cámara Chilena de la Destrucción / La Estrategia del Caracol",
+   "obra": "El hambre y las ganas de comer",
+   "puntos": 7.64,
+   "p2026": 7.64,
+   "listas": 12,
+   "posiciones": [
+    2,
+    3,
+    5,
+    5,
+    9,
+    22
+   ]
+  },
+  {
+   "clave": "a:mon laferte :: femme fatale vol 2",
+   "artista": "Mon Laferte",
+   "obra": "Femme Fatale Vol. 2",
+   "puntos": 6.98,
+   "p2026": 6.98,
+   "listas": 11,
+   "posiciones": [
+    2,
+    4,
+    4,
+    6,
+    11,
+    12,
+    14,
+    16,
+    82
+   ]
+  },
+  {
+   "clave": "a:estoy bien :: a la distancia",
+   "artista": "Estoy Bien",
+   "obra": "A la distancia",
+   "puntos": 6.59,
+   "p2026": 6.59,
+   "listas": 12,
+   "posiciones": [
+    7,
+    8,
+    9,
+    15,
+    17,
+    21
+   ]
+  },
+  {
+   "clave": "a:nnandogarcia :: lover man",
+   "artista": "Nando García",
+   "obra": "Lover Man",
+   "puntos": 5.82,
+   "p2026": 5.82,
+   "listas": 9,
+   "posiciones": [
+    1,
+    6,
+    8,
+    9,
+    10,
+    16
+   ]
+  },
+  {
+   "clave": "a:phuyu y la fantasma :: anticuecas subterraneas reconstruidas",
+   "artista": "Phuyu y la Fantasma",
+   "obra": "Anticuecas subterráneas (reconstruidas)",
+   "puntos": 5.45,
+   "p2026": 5.45,
+   "listas": 8,
+   "posiciones": [
+    1,
+    1,
+    7,
+    8,
+    36
+   ]
+  },
+  {
+   "clave": "a:francisca valenzuela :: maldita",
+   "artista": "Francisca Valenzuela",
+   "obra": "Maldita",
+   "puntos": 5.22,
+   "p2026": 5.22,
+   "listas": 9,
+   "posiciones": [
+    3,
+    3,
+    12,
+    17,
+    18,
+    20
+   ]
+  },
+  {
+   "clave": "a:yambo :: avisale",
+   "artista": "Yambo",
+   "obra": "¡Avísale!",
+   "puntos": 4.3,
+   "p2026": 4.3,
+   "listas": 9,
+   "posiciones": [
+    5,
+    7,
+    13,
+    18,
+    28,
+    30
+   ]
+  },
+  {
+   "clave": "a:rocedemente :: vertientes caminos serpientes",
+   "artista": "Roce de Mente",
+   "obra": "Vertientes, caminos, serpientes",
+   "puntos": 4.25,
+   "p2026": 4.25,
+   "listas": 7,
+   "posiciones": [
+    1,
+    6,
+    23,
+    29
+   ]
+  },
+  {
+   "clave": "a:catalina y las bordonas de oro :: la alegria de los que lloran",
+   "artista": "Catalina y las Bordonas de Oro",
+   "obra": "La Alegría de los que Lloran",
+   "puntos": 4.01,
+   "p2026": 4.01,
+   "listas": 7,
+   "posiciones": [
+    4,
+    5,
+    6,
+    6,
+    15
+   ]
+  },
+  {
+   "clave": "a:columpios al suelo :: desarme en el aire",
+   "artista": "Columpios al Suelo",
+   "obra": "Desarme en el aire",
+   "puntos": 3.89,
+   "p2026": 3.89,
+   "listas": 9,
+   "posiciones": [
+    12,
+    19,
+    26,
+    34,
+    36
+   ]
+  },
+  {
+   "clave": "a:melissa aldana :: filin",
+   "artista": "Melissa Aldana",
+   "obra": "Filin",
+   "puntos": 3.89,
+   "p2026": 3.89,
+   "listas": 6,
+   "posiciones": [
+    5,
+    5,
+    15
+   ]
+  },
+  {
+   "clave": "a:fosfenos :: parco",
+   "artista": "Fosfenos",
+   "obra": "parco",
+   "puntos": 3.77,
+   "p2026": 3.77,
+   "listas": 6,
+   "posiciones": [
+    9,
+    9,
+    13,
+    13,
+    16
+   ]
+  },
+  {
+   "clave": "a:cuando el problema no existe :: morder",
+   "artista": "Cuando el Problema No Existe",
+   "obra": "Morder",
+   "puntos": 3.76,
+   "p2026": 3.76,
+   "listas": 7,
+   "posiciones": [
+    12,
+    14,
+    17,
+    25
+   ]
+  },
+  {
+   "clave": "a:abelocain :: santiago no espera",
+   "artista": "Abelocaín",
+   "obra": "Santiago No Espera",
+   "puntos": 3.72,
+   "p2026": 3.72,
+   "listas": 6,
+   "posiciones": [
+    2,
+    7,
+    10,
+    13,
+    19,
+    48
+   ]
+  },
+  {
+   "clave": "a:como asesinar a felipes :: umbral",
+   "artista": "Como Asesinar a Felipes",
+   "obra": "Umbral",
+   "puntos": 3.71,
+   "p2026": 3.71,
+   "listas": 9,
+   "posiciones": [
+    14,
+    14,
+    20,
+    24,
+    42
+   ]
+  },
+  {
+   "clave": "a:los tres :: xclnt",
+   "artista": "Los Tres",
+   "obra": "XCLNT",
+   "puntos": 3.55,
+   "p2026": 3.55,
+   "listas": 8,
+   "posiciones": [
+    5,
+    9,
+    9,
+    18,
+    19,
+    39
+   ]
+  },
+  {
+   "clave": "a:occiso :: candido",
+   "artista": "Occiso",
+   "obra": "Cándido",
+   "puntos": 3.35,
+   "p2026": 3.35,
+   "listas": 6,
+   "posiciones": [
+    12,
+    13,
+    14,
+    35
+   ]
+  },
+  {
+   "clave": "a:adelaida :: superclub",
+   "artista": "Adelaida",
+   "obra": "Superclub",
+   "puntos": 3.13,
+   "p2026": 3.13,
+   "listas": 6,
+   "posiciones": [
+    4,
+    23,
+    23
+   ]
+  },
+  {
+   "clave": "a:antonias :: que tan romantica sera la muerte",
+   "artista": "Anttonias",
+   "obra": "¿Qué tan romántica será la muerte?",
+   "puntos": 3.1,
+   "p2026": 3.1,
+   "listas": 7,
+   "posiciones": [
+    8,
+    10,
+    20,
+    34,
+    48
+   ]
+  },
+  {
+   "clave": "a:phuyu y la fantasma :: cantata del desierto verde",
+   "artista": "Phuyu y la Fantasma",
+   "obra": "Cantata del desierto verde",
+   "puntos": 2.97,
+   "p2026": 2.97,
+   "listas": 5,
+   "posiciones": [
+    2
+   ]
+  },
+  {
+   "clave": "a:renatto olivares :: aguas raras",
+   "artista": "Renatto Olivares",
+   "obra": "Aguas Raras",
+   "puntos": 2.94,
+   "p2026": 2.94,
+   "listas": 5,
+   "posiciones": [
+    8,
+    19
+   ]
+  },
+  {
+   "clave": "a:el se quemara :: mis brazos insisten en abrazar al mundo",
+   "artista": "Él Se Quemará",
+   "obra": "mis brazos insisten en abrazar al mundo",
+   "puntos": 2.8,
+   "p2026": 2.8,
+   "listas": 5,
+   "posiciones": [
+    7,
+    10,
+    12,
+    26,
+    29
+   ]
+  },
+  {
+   "clave": "a:el sueno de alicia|a:mecanismo de defensa :: sociedad de socorro mutuo",
+   "artista": "El Sueño de Alicia / Mecanismo de Defensa",
+   "obra": "Sociedad Socorro Mutuo",
+   "puntos": 2.69,
+   "p2026": 2.69,
+   "listas": 6,
+   "posiciones": [
+    14,
+    37,
+    37
+   ]
+  },
+  {
+   "clave": "a:candelabro :: deseo carne y voluntad",
+   "artista": "Candelabro",
+   "obra": "Deseo, Carne y Voluntad",
+   "puntos": 3.17,
+   "p2026": 2.67,
+   "listas": 6,
+   "posiciones": [
+    6,
+    7
+   ]
+  },
+  {
+   "clave": "a:comedor :: catalejo",
+   "artista": "Comedor",
+   "obra": "Catalejo",
+   "puntos": 2.6,
+   "p2026": 2.6,
+   "listas": 6,
+   "posiciones": [
+    11,
+    21,
+    30,
+    47
+   ]
+  },
+  {
+   "clave": "a:legamo :: circulos de fuego",
+   "artista": "Légamo",
+   "obra": "Círculos de fuego",
+   "puntos": 2.28,
+   "p2026": 2.28,
+   "listas": 4,
+   "posiciones": [
+    10,
+    25,
+    25
+   ]
+  },
+  {
+   "clave": "a:allegro :: unidades de medida",
+   "artista": "Allegro",
+   "obra": "Unidades de medida",
+   "puntos": 2.27,
+   "p2026": 2.27,
+   "listas": 3,
+   "posiciones": [
+    4,
+    6
+   ]
+  },
+  {
+   "clave": "a:chercan :: canto de silicio",
+   "artista": "Chercán",
+   "obra": "Canto de Silicio",
+   "puntos": 2.16,
+   "p2026": 2.16,
+   "listas": 5,
+   "posiciones": [
+    1,
+    44,
+    50
+   ]
+  },
+  {
+   "clave": "a:ninos del cerro :: algunos apuntes sobre la sociedad pastoril",
+   "artista": "Niños del Cerro",
+   "obra": "Algunos apuntes sobre la sociedad pastoril",
+   "puntos": 2.12,
+   "p2026": 2.12,
+   "listas": 6,
+   "posiciones": [
+    24,
+    24
+   ]
+  },
+  {
+   "clave": "a:macha y el bloque depresivo :: bronceado de cantina",
+   "artista": "Macha y el Bloque Depresivo",
+   "obra": "Bronceado de Cantina",
+   "puntos": 2.1,
+   "p2026": 2.1,
+   "listas": 4,
+   "posiciones": [
+    12,
+    12
+   ]
+  },
+  {
+   "clave": "a:shogun :: perro",
+   "artista": "Shogun",
+   "obra": "Perro",
+   "puntos": 2.03,
+   "p2026": 2.03,
+   "listas": 5,
+   "posiciones": [
+    19,
+    19,
+    26
+   ]
+  },
+  {
+   "clave": "a:f600 y leonino :: cobijo",
+   "artista": "F600 y Leonino",
+   "obra": "Cobijo",
+   "puntos": 2.01,
+   "p2026": 2.01,
+   "listas": 3,
+   "posiciones": [
+    7,
+    7
+   ]
+  },
+  {
+   "clave": "a:hesse kassel :: la brea",
+   "artista": "Hesse Kassel",
+   "obra": "La Brea",
+   "puntos": 2.5,
+   "p2026": 2.0,
+   "listas": 5,
+   "posiciones": []
+  },
+  {
+   "clave": "a:monitos chinos :: que bueno que nos encontramos",
+   "artista": "Monitos Chinos",
+   "obra": "Qué bueno que nos encontramos",
+   "puntos": 2.0,
+   "p2026": 2.0,
+   "listas": 4,
+   "posiciones": [
+    6,
+    44
+   ]
+  },
+  {
+   "clave": "a:scott y los pelmazos :: nadie es una isla",
+   "artista": "Scott y Los Pelmazos",
+   "obra": "nadie es una isla",
+   "puntos": 1.93,
+   "p2026": 1.93,
+   "listas": 4,
+   "posiciones": [
+    9,
+    14,
+    16
+   ]
+  },
+  {
+   "clave": "a:kidd voodoo :: euforia",
+   "artista": "Kidd Voodoo",
+   "obra": "Euforia",
+   "puntos": 1.91,
+   "p2026": 1.91,
+   "listas": 5,
+   "posiciones": [
+    17,
+    17,
+    40
+   ]
+  },
+  {
+   "clave": "a:cualmarcelo :: calendarios",
+   "artista": "Cualmarcelo",
+   "obra": "calendarios",
+   "puntos": 1.83,
+   "p2026": 1.83,
+   "listas": 4,
+   "posiciones": [
+    14,
+    26,
+    27
+   ]
+  },
+  {
+   "clave": "a:a favor del loco :: loco",
+   "artista": "A Favor del Loco",
+   "obra": "Loco",
+   "puntos": 1.78,
+   "p2026": 1.78,
+   "listas": 3,
+   "posiciones": [
+    2,
+    25
+   ]
+  },
+  {
+   "clave": "a:ania ivania :: nubada",
+   "artista": "Ania Ivania",
+   "obra": "Nubada",
+   "puntos": 1.77,
+   "p2026": 1.77,
+   "listas": 4,
+   "posiciones": [
+    16,
+    16
+   ]
+  },
+  {
+   "clave": "a:benjamin walker :: presente en vivo",
+   "artista": "Benjamín Walker",
+   "obra": "Presente (en Vivo)",
+   "puntos": 1.77,
+   "p2026": 1.77,
+   "listas": 3,
+   "posiciones": [
+    10,
+    10
+   ]
+  },
+  {
+   "clave": "a:gomitas acidas :: dulces suenos",
+   "artista": "gomitas ácidas",
+   "obra": "Dulces sueños",
+   "puntos": 1.71,
+   "p2026": 1.71,
+   "listas": 3,
+   "posiciones": [
+    11
+   ]
+  },
+  {
+   "clave": "a:el fruto del ruido :: caliboro",
+   "artista": "El Fruto del Ruido",
+   "obra": "Caliboro",
+   "puntos": 1.69,
+   "p2026": 1.69,
+   "listas": 4,
+   "posiciones": [
+    5,
+    11,
+    27
+   ]
+  },
+  {
+   "clave": "a:trazo elina :: que es trazo elina",
+   "artista": "trazo elina",
+   "obra": "¿Qué es Trazo Elina?",
+   "puntos": 1.63,
+   "p2026": 1.63,
+   "listas": 3,
+   "posiciones": [
+    14
+   ]
+  },
+  {
+   "clave": "a:congelador :: distancia",
+   "artista": "Congelador",
+   "obra": "Distancia",
+   "puntos": 1.58,
+   "p2026": 1.58,
+   "listas": 3,
+   "posiciones": [
+    22
+   ]
+  },
+  {
+   "clave": "a:gepe :: oro",
+   "artista": "Gepe",
+   "obra": "Oro",
+   "puntos": 1.58,
+   "p2026": 1.58,
+   "listas": 5,
+   "posiciones": [
+    25,
+    36,
+    39
+   ]
+  },
+  {
+   "clave": "a:asakusa mon amour :: una marcha funeraria a la altura de la muerte",
+   "artista": "Asakusa, Mon Amour",
+   "obra": "Una marcha funeraria a la altura de la muerte",
+   "puntos": 1.49,
+   "p2026": 1.49,
+   "listas": 5,
+   "posiciones": [
+    15,
+    33,
+    48
+   ]
+  },
+  {
+   "clave": "a:blum|a:destruyendo autos :: historia reglas tecnicas",
+   "artista": "blum / Destruyendo Autos",
+   "obra": "historia, reglas, técnicas",
+   "puntos": 1.48,
+   "p2026": 1.48,
+   "listas": 3,
+   "posiciones": [
+    27
+   ]
+  },
+  {
+   "clave": "a:estela rios :: estela rios",
+   "artista": "Estela Ríos",
+   "obra": "Estela Ríos",
+   "puntos": 1.45,
+   "p2026": 1.45,
+   "listas": 4,
+   "posiciones": [
+    20,
+    20
+   ]
+  },
+  {
+   "clave": "a:j18 :: quizas las horas suman meses",
+   "artista": "J18",
+   "obra": "Quizás las horas suman meses",
+   "puntos": 1.45,
+   "p2026": 1.45,
+   "listas": 2,
+   "posiciones": [
+    10,
+    12
+   ]
+  },
+  {
+   "clave": "a:delambres :: el paso del tiempo",
+   "artista": "Delambres",
+   "obra": "El Paso del Tiempo",
+   "puntos": 1.39,
+   "p2026": 1.39,
+   "listas": 2,
+   "posiciones": [
+    5
+   ]
+  },
+  {
+   "clave": "a:rubio :: espero podamos ver un ovni juntxs",
+   "artista": "Rubio",
+   "obra": "Espero podamos ver un ovni juntxs",
+   "puntos": 1.38,
+   "p2026": 1.38,
+   "listas": 3,
+   "posiciones": [
+    32
+   ]
+  },
+  {
+   "clave": "a:conejo esquizoide :: herbario",
+   "artista": "Conejo Esquizoide",
+   "obra": "Herbario",
+   "puntos": 1.36,
+   "p2026": 1.36,
+   "listas": 3,
+   "posiciones": [
+    15,
+    15
+   ]
+  },
+  {
+   "clave": "a:overtoun :: death drive anthropology",
+   "artista": "Overtoun",
+   "obra": "Death Drive Anthropology",
+   "puntos": 1.34,
+   "p2026": 1.34,
+   "listas": 3,
+   "posiciones": [
+    34
+   ]
+  },
+  {
+   "clave": "a:coclea :: modus operandi",
+   "artista": "Cóclea",
+   "obra": "Modus Operandi",
+   "puntos": 1.83,
+   "p2026": 1.33,
+   "listas": 3,
+   "posiciones": [
+    1,
+    5
+   ]
+  },
+  {
+   "clave": "a:serial :: parches para una maquina rota",
+   "artista": "Serial",
+   "obra": "Parches para una máquina rota",
+   "puntos": 1.33,
+   "p2026": 1.33,
+   "listas": 2,
+   "posiciones": [
+    7
+   ]
+  },
+  {
+   "clave": "a:mono guitarra :: canciones que no cuestan nada",
+   "artista": "Mono Guitarra",
+   "obra": "Canciones que no cuestan nada",
+   "puntos": 1.27,
+   "p2026": 1.27,
+   "listas": 4,
+   "posiciones": [
+    14,
+    45,
+    47
+   ]
+  },
+  {
+   "clave": "a:ana tijoux|a:dj dacel :: 97",
+   "artista": "Ana Tijoux / DJ Dacel",
+   "obra": "97",
+   "puntos": 1.22,
+   "p2026": 1.22,
+   "listas": 2,
+   "posiciones": [
+    8
+   ]
+  },
+  {
+   "clave": "a:ceci :: tropiezos y certezas",
+   "artista": "Ceci",
+   "obra": "Tropiezos y certezas",
+   "puntos": 1.22,
+   "p2026": 1.22,
+   "listas": 2,
+   "posiciones": [
+    20,
+    21
+   ]
+  },
+  {
+   "clave": "a:ritorito|a:stevie laflama :: tekkadan bby",
+   "artista": "Ritorito / Stevie Laflama",
+   "obra": "Tekkadan Bby",
+   "puntos": 1.19,
+   "p2026": 1.19,
+   "listas": 3,
+   "posiciones": [
+    17,
+    40
+   ]
+  },
+  {
+   "clave": "a:iii punales :: caldo cabezas",
+   "artista": "III Puñales",
+   "obra": "Caldo Cabezas",
+   "puntos": 1.18,
+   "p2026": 1.18,
+   "listas": 2,
+   "posiciones": [
+    17
+   ]
+  },
+  {
+   "clave": "a:nino symbol ohhh :: espacios vacios",
+   "artista": "Niño Symbol Ohhh!",
+   "obra": "Espacios Vacíos",
+   "puntos": 1.13,
+   "p2026": 1.13,
+   "listas": 3,
+   "posiciones": [
+    28,
+    31
+   ]
+  },
+  {
+   "clave": "a:antonias :: el dolor",
+   "artista": "Anttonias",
+   "obra": "El dolor",
+   "puntos": 1.1,
+   "p2026": 1.1,
+   "listas": 2,
+   "posiciones": [
+    4,
+    7
+   ]
+  },
+  {
+   "clave": "a:camara chilena de la destruccion :: diversion tipo 3",
+   "artista": "Cámara Chilena de la Destrucción",
+   "obra": "DIVERSIÓN TIPO 3",
+   "puntos": 1.1,
+   "p2026": 1.1,
+   "listas": 2,
+   "posiciones": [
+    5
+   ]
+  },
+  {
+   "clave": "a:demio :: cuanto tarden las palabras en irse del viento",
+   "artista": "Demio",
+   "obra": "Cuanto tarden las palabras en irse del viento",
+   "puntos": 1.1,
+   "p2026": 1.1,
+   "listas": 2,
+   "posiciones": [
+    15
+   ]
+  },
+  {
+   "clave": "a:perolaqeriatanto :: cicatrices despues del adios",
+   "artista": "perolaqeriatanto",
+   "obra": "cicatrices después del adiós",
+   "puntos": 1.04,
+   "p2026": 1.04,
+   "listas": 3,
+   "posiciones": [
+    49
+   ]
+  },
+  {
+   "clave": "a:segunda mordida :: mundo",
+   "artista": "Segunda Mordida",
+   "obra": "Mundo",
+   "puntos": 1.5,
+   "p2026": 1.0,
+   "listas": 3,
+   "posiciones": []
+  },
+  {
+   "clave": "a:aisles :: irrationally",
+   "artista": "Aisles",
+   "obra": "Irrationally",
+   "puntos": 1.0,
+   "p2026": 1.0,
+   "listas": 2,
+   "posiciones": []
+  },
+  {
+   "clave": "a:asia menor :: vi al diablo",
+   "artista": "Asia Menor",
+   "obra": "VI AL DIABLO",
+   "puntos": 1.0,
+   "p2026": 1.0,
+   "listas": 2,
+   "posiciones": []
+  },
+  {
+   "clave": "a:critical defiance :: rivers of blood",
+   "artista": "Critical Defiance",
+   "obra": "Rivers of Blood",
+   "puntos": 1.0,
+   "p2026": 1.0,
+   "listas": 2,
+   "posiciones": []
+  },
+  {
+   "clave": "a:exeqkiel :: la luz de dios nos protege",
+   "artista": "Exeqkiel",
+   "obra": "La Luz de Dios Nos Protege",
+   "puntos": 1.0,
+   "p2026": 1.0,
+   "listas": 1,
+   "posiciones": []
+  },
+  {
+   "clave": "a:flequillo punk :: pastillas terapias y punk rock",
+   "artista": "Flequillo Punk",
+   "obra": "Pastillas, Terapias y Punk Rock",
+   "puntos": 1.0,
+   "p2026": 1.0,
+   "listas": 1,
+   "posiciones": [
+    1
+   ]
+  },
+  {
+   "clave": "a:hateclash :: dosis fuerte",
+   "artista": "Hateclash",
+   "obra": "Dosis Fuerte",
+   "puntos": 1.0,
+   "p2026": 1.0,
+   "listas": 2,
+   "posiciones": [
+    6
+   ]
+  },
+  {
+   "clave": "a:la brigida orquesta :: ciudad de piedra",
+   "artista": "La Brígida Orquesta",
+   "obra": "CIUDAD DE PIEDRA",
+   "puntos": 1.0,
+   "p2026": 1.0,
+   "listas": 2,
+   "posiciones": []
+  },
+  {
+   "clave": "a:lupe :: verso mudo",
+   "artista": "Lupe",
+   "obra": "Verso Mudo",
+   "puntos": 1.0,
+   "p2026": 1.0,
+   "listas": 1,
+   "posiciones": []
+  },
+  {
+   "clave": "a:mig 21 :: a tu estado",
+   "artista": "MIG-21",
+   "obra": "A Tu Estado",
+   "puntos": 1.0,
+   "p2026": 1.0,
+   "listas": 2,
+   "posiciones": []
+  },
+  {
+   "clave": "a:mora lucay :: bajo siete llaves",
+   "artista": "Mora Lucay",
+   "obra": "Bajo siete llaves",
+   "puntos": 1.0,
+   "p2026": 1.0,
+   "listas": 2,
+   "posiciones": []
+  },
+  {
+   "clave": "a:ninos del cerro :: tentemple",
+   "artista": "Niños del Cerro",
+   "obra": "Tentemplé",
+   "puntos": 1.0,
+   "p2026": 1.0,
+   "listas": 1,
+   "posiciones": [
+    1
+   ]
+  },
+  {
+   "clave": "a:rod roche :: sindrome del impostor",
+   "artista": "Rod Roche",
+   "obra": "Síndrome del Impostor",
+   "puntos": 1.0,
+   "p2026": 1.0,
+   "listas": 1,
+   "posiciones": []
+  },
+  {
+   "clave": "a:rotten tomb :: vestiges of tortured souls",
+   "artista": "Rotten Tomb",
+   "obra": "Vestiges of Tortured Souls",
+   "puntos": 1.0,
+   "p2026": 1.0,
+   "listas": 2,
+   "posiciones": []
+  },
+  {
+   "clave": "a:scott y los pelmazos :: vente que se acaba el mundo live album",
+   "artista": "Scott y Los Pelmazos",
+   "obra": "Vente, que se acaba el mundo [Live álbum]",
+   "puntos": 1.0,
+   "p2026": 1.0,
+   "listas": 1,
+   "posiciones": [
+    1
+   ]
+  },
+  {
+   "clave": "a:serial :: azul casi transparente",
+   "artista": "Serial",
+   "obra": "Azul casi transparente",
+   "puntos": 1.0,
+   "p2026": 1.0,
+   "listas": 2,
+   "posiciones": []
+  },
+  {
+   "clave": "a:silabario :: pienso en ti como un lugar",
+   "artista": "Silabario",
+   "obra": "Pienso en ti como un lugar",
+   "puntos": 1.0,
+   "p2026": 1.0,
+   "listas": 2,
+   "posiciones": []
+  },
+  {
+   "clave": "a:slowkiss :: fresh",
+   "artista": "Slowkiss",
+   "obra": "Fresh",
+   "puntos": 1.0,
+   "p2026": 1.0,
+   "listas": 2,
+   "posiciones": []
+  },
+  {
+   "clave": "a:todos mis amigos estan tristes :: carne",
+   "artista": "Todos Mis Amigos Están Tristes",
+   "obra": "Carne",
+   "puntos": 1.0,
+   "p2026": 1.0,
+   "listas": 2,
+   "posiciones": []
+  },
+  {
+   "clave": "a:yerko urra :: no te jotees a una japonesa",
+   "artista": "Yerko Urra",
+   "obra": "No te jotees a una japonesa",
+   "puntos": 1.0,
+   "p2026": 1.0,
+   "listas": 1,
+   "posiciones": [
+    1
+   ]
+  },
+  {
+   "clave": "a:fother muckers :: asi se hace",
+   "artista": "Fother Muckers",
+   "obra": "Así se hace",
+   "puntos": 0.96,
+   "p2026": 0.96,
+   "listas": 4,
+   "posiciones": [
+    22,
+    22,
+    42
+   ]
+  },
+  {
+   "clave": "a:tori inu :: hay algo sobre el reflejo del cielo en el pavimento mojado que no me deja pensar en algo que no seas tu",
+   "artista": "tori inu",
+   "obra": "Hay algo sobre el reflejo del cielo en el pavimento mojado que no me deja pensar en algo que no seas tú",
+   "puntos": 0.96,
+   "p2026": 0.96,
+   "listas": 1,
+   "posiciones": [
+    3
+   ]
+  },
+  {
+   "clave": "a:anis :: si dejo de comer",
+   "artista": "Anis",
+   "obra": "Si dejo de comer",
+   "puntos": 0.95,
+   "p2026": 0.95,
+   "listas": 3,
+   "posiciones": [
+    23,
+    42
+   ]
+  },
+  {
+   "clave": "a:el sonido :: del ruido y como combatirlo",
+   "artista": "El Sonido",
+   "obra": "Del Ruido (y cómo combatirlo)",
+   "puntos": 0.94,
+   "p2026": 0.94,
+   "listas": 3,
+   "posiciones": [
+    24,
+    46
+   ]
+  },
+  {
+   "clave": "a:juanalf :: roy h glover",
+   "artista": "Juanalf",
+   "obra": "Roy H Glover",
+   "puntos": 0.94,
+   "p2026": 0.94,
+   "listas": 3,
+   "posiciones": [
+    29,
+    39
+   ]
+  },
+  {
+   "clave": "a:taumatauma :: live at moma",
+   "artista": "TaumaTauma",
+   "obra": "Live at Moma",
+   "puntos": 0.94,
+   "p2026": 0.94,
+   "listas": 1,
+   "posiciones": [
+    3
+   ]
+  },
+  {
+   "clave": "a:fameh :: manual de contencion vol 2",
+   "artista": "Fameh",
+   "obra": "Manual de contención Vol. 2",
+   "puntos": 0.91,
+   "p2026": 0.91,
+   "listas": 1,
+   "posiciones": [
+    4
+   ]
+  },
+  {
+   "clave": "a:sly hop :: sweg hop",
+   "artista": "sly_hop",
+   "obra": "Sweg Hop",
+   "puntos": 0.91,
+   "p2026": 0.91,
+   "listas": 1,
+   "posiciones": [
+    4
+   ]
+  },
+  {
+   "clave": "a:candelabro :: 3 flores blancas",
+   "artista": "Candelabro",
+   "obra": "3 Flores Blancas",
+   "puntos": 0.9,
+   "p2026": 0.9,
+   "listas": 1,
+   "posiciones": [
+    2
+   ]
+  },
+  {
+   "clave": "a:derrumbando defensas :: condenados a la destruccion",
+   "artista": "Derrumbando Defensas",
+   "obra": "Condenados a la Destrucción",
+   "puntos": 0.9,
+   "p2026": 0.9,
+   "listas": 2,
+   "posiciones": [
+    7
+   ]
+  },
+  {
+   "clave": "a:gris castigado :: trans dios",
+   "artista": "Gris Castigado",
+   "obra": "Trans Dios",
+   "puntos": 0.9,
+   "p2026": 0.9,
+   "listas": 1,
+   "posiciones": [
+    2
+   ]
+  },
+  {
+   "clave": "a:kilthrash :: enjambre asesino",
+   "artista": "Kilthrash",
+   "obra": "Enjambre Asesino",
+   "puntos": 0.9,
+   "p2026": 0.9,
+   "listas": 1,
+   "posiciones": [
+    2
+   ]
+  },
+  {
+   "clave": "a:tortuganonima :: kokoschka",
+   "artista": "Tortuganónima",
+   "obra": "Kokoschka",
+   "puntos": 0.9,
+   "p2026": 0.9,
+   "listas": 1,
+   "posiciones": [
+    2
+   ]
+  },
+  {
+   "clave": "a:congreso :: congreso invita",
+   "artista": "Congreso",
+   "obra": "Congreso Invita",
+   "puntos": 0.87,
+   "p2026": 0.87,
+   "listas": 3,
+   "posiciones": [
+    21,
+    21
+   ]
+  },
+  {
+   "clave": "a:la camara chilena de la destruccion|a:la estrategia del caracol :: el hambre y las ganas de comer",
+   "artista": "La Cámara Chilena de la Destrucción / La Estrategia del Caracol",
+   "obra": "El hambre y las ganas de comer",
+   "puntos": 0.87,
+   "p2026": 0.87,
+   "listas": 1,
+   "posiciones": [
+    3
+   ]
+  },
+  {
+   "clave": "a:nose nomas :: es hora de los aplausos",
+   "artista": "Nosé Nomás",
+   "obra": "Es hora de los aplausos",
+   "puntos": 0.87,
+   "p2026": 0.87,
+   "listas": 1,
+   "posiciones": [
+    5
+   ]
+  },
+  {
+   "clave": "a:mientras saco las espinas :: mientras saco las espinas",
+   "artista": "Mientras Saco las Espinas",
+   "obra": "Mientras saco las espinas",
+   "puntos": 0.86,
+   "p2026": 0.86,
+   "listas": 1,
+   "posiciones": [
+    6
+   ]
+  },
+  {
+   "clave": "a:asi me dicen :: no tiene nada de malo sentirse a veces mal",
+   "artista": "Así me dicen",
+   "obra": "No tiene nada de malo (sentirse a veces mal)",
+   "puntos": 0.81,
+   "p2026": 0.81,
+   "listas": 3,
+   "posiciones": [
+    32,
+    41
+   ]
+  },
+  {
+   "clave": "a:asia menor :: 1920",
+   "artista": "Asia Menor",
+   "obra": "1920",
+   "puntos": 0.8,
+   "p2026": 0.8,
+   "listas": 1,
+   "posiciones": [
+    3
+   ]
+  },
+  {
+   "clave": "a:cianuro :: 1000 formas de asesinar",
+   "artista": "Cianuro",
+   "obra": "1000 Formas de Asesinar",
+   "puntos": 0.8,
+   "p2026": 0.8,
+   "listas": 1,
+   "posiciones": [
+    3
+   ]
+  },
+  {
+   "clave": "a:deadkings :: que sera de nosotros",
+   "artista": "Deadkings",
+   "obra": "¿Qué Será de Nosotros?",
+   "puntos": 0.8,
+   "p2026": 0.8,
+   "listas": 2,
+   "posiciones": [
+    36
+   ]
+  },
+  {
+   "clave": "a:los peores de chile :: de chile lo peor",
+   "artista": "Los Peores de Chile",
+   "obra": "De Chile lo Peor",
+   "puntos": 0.8,
+   "p2026": 0.8,
+   "listas": 2,
+   "posiciones": [
+    8
+   ]
+  },
+  {
+   "clave": "a:rocamadour :: demolerte",
+   "artista": "Rocamadour",
+   "obra": "Demolerte",
+   "puntos": 0.8,
+   "p2026": 0.8,
+   "listas": 1,
+   "posiciones": [
+    3
+   ]
+  },
+  {
+   "clave": "a:solace :: xpekebackdoor2013",
+   "artista": "solace.",
+   "obra": "xpekebackdoor2013",
+   "puntos": 0.8,
+   "p2026": 0.8,
+   "listas": 1,
+   "posiciones": [
+    3
+   ]
+  },
+  {
+   "clave": "a:ninguna :: ninguna",
+   "artista": "NingunA",
+   "obra": "NingunA",
+   "puntos": 0.77,
+   "p2026": 0.77,
+   "listas": 1,
+   "posiciones": [
+    9
+   ]
+  },
+  {
+   "clave": "a:diafragma :: diafragma",
+   "artista": "Diafragma",
+   "obra": "Diafragma",
+   "puntos": 0.74,
+   "p2026": 0.74,
+   "listas": 1,
+   "posiciones": [
+    10
+   ]
+  },
+  {
+   "clave": "a:deprisa :: de haber sabido",
+   "artista": "Deprisa",
+   "obra": "De haber sabido",
+   "puntos": 0.73,
+   "p2026": 0.73,
+   "listas": 3,
+   "posiciones": [
+    35,
+    41
+   ]
+  },
+  {
+   "clave": "a:kolinda :: finalmente puedo ver",
+   "artista": "Kolinda",
+   "obra": "Finalmente puedo ver",
+   "puntos": 0.72,
+   "p2026": 0.72,
+   "listas": 2,
+   "posiciones": [
+    22,
+    31
+   ]
+  },
+  {
+   "clave": "a:xartinreligion :: el imperio de un bufon errante",
+   "artista": "Xartinreligion",
+   "obra": "El Imperio de un Bufón Errante",
+   "puntos": 0.72,
+   "p2026": 0.72,
+   "listas": 1,
+   "posiciones": [
+    15
+   ]
+  },
+  {
+   "clave": "a:dentadura :: hacer extrano",
+   "artista": "Dentadura",
+   "obra": "Hacer Extraño",
+   "puntos": 0.71,
+   "p2026": 0.71,
+   "listas": 1,
+   "posiciones": [
+    11
+   ]
+  },
+  {
+   "clave": "a:antonias :: espiritu",
+   "artista": "Anttonias",
+   "obra": "Espíritu",
+   "puntos": 0.7,
+   "p2026": 0.7,
+   "listas": 1,
+   "posiciones": [
+    4
+   ]
+  },
+  {
+   "clave": "a:critical defiance :: rives of blood",
+   "artista": "Critical Defiance",
+   "obra": "Rives Of Blood",
+   "puntos": 0.7,
+   "p2026": 0.7,
+   "listas": 1,
+   "posiciones": [
+    4
+   ]
+  },
+  {
+   "clave": "a:nnandogarcia :: sabado gigante",
+   "artista": "Nando García",
+   "obra": "SÁBADO GIGANTE",
+   "puntos": 0.7,
+   "p2026": 0.7,
+   "listas": 2,
+   "posiciones": [
+    9
+   ]
+  },
+  {
+   "clave": "a:plumon :: cartas de lluvia",
+   "artista": "Plumón",
+   "obra": "Cartas de lluvia",
+   "puntos": 0.7,
+   "p2026": 0.7,
+   "listas": 2,
+   "posiciones": [
+    15,
+    30
+   ]
+  },
+  {
+   "clave": "a:teocicloodio :: lejos de mexico",
+   "artista": "teocicloodio",
+   "obra": "Lejos de México",
+   "puntos": 0.7,
+   "p2026": 0.7,
+   "listas": 1,
+   "posiciones": [
+    4
+   ]
+  },
+  {
+   "clave": "a:tori inu :: alguna vez",
+   "artista": "tori inu",
+   "obra": "alguna vez",
+   "puntos": 0.7,
+   "p2026": 0.7,
+   "listas": 1,
+   "posiciones": [
+    4
+   ]
+  },
+  {
+   "clave": "a:incendio intencional :: dub dealers quest",
+   "artista": "Incendio Intencional",
+   "obra": "Dub Dealer’s Quest",
+   "puntos": 0.69,
+   "p2026": 0.69,
+   "listas": 1,
+   "posiciones": [
+    12
+   ]
+  },
+  {
+   "clave": "a:ninos del cerro :: alma tadema",
+   "artista": "Niños del Cerro",
+   "obra": "Alma Tadema",
+   "puntos": 1.17,
+   "p2026": 0.67,
+   "listas": 2,
+   "posiciones": [
+    3
+   ]
+  },
+  {
+   "clave": "a:belle troquet :: que asi sea",
+   "artista": "Belle Troquet",
+   "obra": "Que Así Sea",
+   "puntos": 0.66,
+   "p2026": 0.66,
+   "listas": 1,
+   "posiciones": [
+    13
+   ]
+  },
+  {
+   "clave": "a:easykid :: soy un fatalista",
+   "artista": "Easykid",
+   "obra": "Soy un fatalista",
+   "puntos": 0.66,
+   "p2026": 0.66,
+   "listas": 1,
+   "posiciones": [
+    18
+   ]
+  },
+  {
+   "clave": "a:mecanico :: longitudinales",
+   "artista": "Mecánico",
+   "obra": "Longitudinales",
+   "puntos": 0.66,
+   "p2026": 0.66,
+   "listas": 2,
+   "posiciones": [
+    43
+   ]
+  },
+  {
+   "clave": "a:yung abes :: act2 scene2",
+   "artista": "Yung Abes",
+   "obra": "ACT2 SCENE2.",
+   "puntos": 0.66,
+   "p2026": 0.66,
+   "listas": 1,
+   "posiciones": [
+    18
+   ]
+  },
+  {
+   "clave": "a:pescao :: uno",
+   "artista": "Pescao",
+   "obra": "Uno",
+   "puntos": 0.64,
+   "p2026": 0.64,
+   "listas": 1,
+   "posiciones": [
+    19
+   ]
+  },
+  {
+   "clave": "a:asedio :: confrontacion heroica",
+   "artista": "Asedio",
+   "obra": "Confrontación Heroica",
+   "puntos": 0.6,
+   "p2026": 0.6,
+   "listas": 1,
+   "posiciones": [
+    5
+   ]
+  },
+  {
+   "clave": "a:dejenme dormir :: monotono lugar",
+   "artista": "Déjenme Dormir",
+   "obra": "Monótono Lugar",
+   "puntos": 0.6,
+   "p2026": 0.6,
+   "listas": 1,
+   "posiciones": [
+    5
+   ]
+  },
+  {
+   "clave": "a:dada :: nada mas que hasta el fondo",
+   "artista": "Dada",
+   "obra": "Nada más que hasta el fondo",
+   "puntos": 0.57,
+   "p2026": 0.57,
+   "listas": 1,
+   "posiciones": [
+    16
+   ]
+  },
+  {
+   "clave": "a:rocedemente :: vertientes caminos y serpientes",
+   "artista": "Roce de Mente",
+   "obra": "VERTIENTES, CAMINOS Y SERPIENTES",
+   "puntos": 0.57,
+   "p2026": 0.57,
+   "listas": 1,
+   "posiciones": [
+    7
+   ]
+  },
+  {
+   "clave": "a:teselaria :: video cassettes",
+   "artista": "teselaria",
+   "obra": "video cassettes",
+   "puntos": 0.54,
+   "p2026": 0.54,
+   "listas": 1,
+   "posiciones": [
+    24
+   ]
+  },
+  {
+   "clave": "a:tapei :: aficionado",
+   "artista": "Tapei",
+   "obra": "Aficionado",
+   "puntos": 0.53,
+   "p2026": 0.53,
+   "listas": 2,
+   "posiciones": [
+    30
+   ]
+  },
+  {
+   "clave": "a:masquemusica :: la belleza de lo roto",
+   "artista": "Masquemusica",
+   "obra": "La Belleza de lo Roto",
+   "puntos": 0.52,
+   "p2026": 0.52,
+   "listas": 2,
+   "posiciones": [
+    50
+   ]
+  },
+  {
+   "clave": "a:sharly m :: sucio y desprolijo",
+   "artista": "Sharly M.",
+   "obra": "Sucio y Desprolijo",
+   "puntos": 0.51,
+   "p2026": 0.51,
+   "listas": 1,
+   "posiciones": [
+    18
+   ]
+  },
+  {
+   "clave": "a:canut de bon|a:coclea :: no esperan por nadie",
+   "artista": "canut de bon / Cóclea",
+   "obra": "No Esperan por Nadie",
+   "puntos": 1.0,
+   "p2026": 0.5,
+   "listas": 2,
+   "posiciones": []
+  },
+  {
+   "clave": "a:el significado de las flores :: tempus fugit",
+   "artista": "El Significado de las Flores",
+   "obra": "Tempus Fugit",
+   "puntos": 1.0,
+   "p2026": 0.5,
+   "listas": 2,
+   "posiciones": []
+  },
+  {
+   "clave": "a:frucola frappe :: cielo falso",
+   "artista": "Frucola Frappé",
+   "obra": "Cielo Falso",
+   "puntos": 1.0,
+   "p2026": 0.5,
+   "listas": 2,
+   "posiciones": []
+  },
+  {
+   "clave": "a:a favor del loco :: fondos de bikini",
+   "artista": "A Favor del Loco",
+   "obra": "FONDOS DE BIKINI",
+   "puntos": 0.5,
+   "p2026": 0.5,
+   "listas": 1,
+   "posiciones": []
+  },
+  {
+   "clave": "a:abrildefresa :: conamor",
+   "artista": "Abrildefresa",
+   "obra": "Conamor",
+   "puntos": 0.5,
+   "p2026": 0.5,
+   "listas": 1,
+   "posiciones": []
+  },
+  {
+   "clave": "a:akribb :: partedemipartedeti",
+   "artista": "Akriila",
+   "obra": "partedemipartedeti",
+   "puntos": 0.5,
+   "p2026": 0.5,
+   "listas": 1,
+   "posiciones": []
+  },
+  {
+   "clave": "a:al weso :: somos",
+   "artista": "Al Weso",
+   "obra": "Somos",
+   "puntos": 0.5,
+   "p2026": 0.5,
+   "listas": 1,
+   "posiciones": []
+  },
+  {
+   "clave": "a:alejandra tapia|a:jorge gonzalez :: ale y jorge",
+   "artista": "Alejandra Tapia / Jorge González",
+   "obra": "Ale y Jorge",
+   "puntos": 0.5,
+   "p2026": 0.5,
+   "listas": 1,
+   "posiciones": []
+  },
+  {
+   "clave": "a:anis :: direccion",
+   "artista": "Anis",
+   "obra": "DIRECCIÓN",
+   "puntos": 0.5,
+   "p2026": 0.5,
+   "listas": 1,
+   "posiciones": []
+  },
+  {
+   "clave": "a:antonias :: que tan romantica es la muerte",
+   "artista": "Anttonias",
+   "obra": "¿Qué tan romántica es la muerte?",
+   "puntos": 0.5,
+   "p2026": 0.5,
+   "listas": 1,
+   "posiciones": []
+  },
+  {
+   "clave": "a:aqross :: scl",
+   "artista": "Aqross",
+   "obra": "SCL",
+   "puntos": 0.5,
+   "p2026": 0.5,
+   "listas": 1,
+   "posiciones": []
+  },
+  {
+   "clave": "a:arabian kids fc|a:paul galassia :: afsy presenta paul galassia",
+   "artista": "Arabian Kids FC / Paul Galassia",
+   "obra": "Afsy Presenta: Paul Galassia",
+   "puntos": 0.5,
+   "p2026": 0.5,
+   "listas": 1,
+   "posiciones": []
+  },
+  {
+   "clave": "a:arranca sofia :: no sabes bailar",
+   "artista": "ARRANCA SOFÍA",
+   "obra": "NO SABES BAILAR",
+   "puntos": 0.5,
+   "p2026": 0.5,
+   "listas": 1,
+   "posiciones": []
+  },
+  {
+   "clave": "a:asia menor :: la naturaleza",
+   "artista": "Asia Menor",
+   "obra": "La Naturaleza",
+   "puntos": 0.5,
+   "p2026": 0.5,
+   "listas": 1,
+   "posiciones": []
+  },
+  {
+   "clave": "a:asia menor :: vaina",
+   "artista": "Asia Menor",
+   "obra": "Vaina",
+   "puntos": 0.5,
+   "p2026": 0.5,
+   "listas": 1,
+   "posiciones": []
+  },
+  {
+   "clave": "a:asi me dicen :: se fue se fue",
+   "artista": "Así me dicen",
+   "obra": "SE FUE (SE FUE)",
+   "puntos": 0.5,
+   "p2026": 0.5,
+   "listas": 1,
+   "posiciones": []
+  },
+  {
+   "clave": "a:atomic aggressor :: the occult forces",
+   "artista": "Atomic Aggressor",
+   "obra": "The Occult Forces",
+   "puntos": 0.5,
+   "p2026": 0.5,
+   "listas": 1,
+   "posiciones": []
+  },
+  {
+   "clave": "a:audigier :: el poder de la fe",
+   "artista": "Audigier",
+   "obra": "El Poder de la Fe",
+   "puntos": 0.5,
+   "p2026": 0.5,
+   "listas": 1,
+   "posiciones": []
+  },
+  {
+   "clave": "a:auka :: la ultima frontera",
+   "artista": "Auka",
+   "obra": "La última frontera",
+   "puntos": 0.5,
+   "p2026": 0.5,
+   "listas": 1,
+   "posiciones": []
+  },
+  {
+   "clave": "a:baby mei :: collection deluxe",
+   "artista": "Baby Mei",
+   "obra": "Collection Deluxe",
+   "puntos": 0.5,
+   "p2026": 0.5,
+   "listas": 1,
+   "posiciones": []
+  },
+  {
+   "clave": "a:babyflight :: el puerto de los sonadores",
+   "artista": "Babyflight",
+   "obra": "El Puerto de los Soñadores",
+   "puntos": 0.5,
+   "p2026": 0.5,
+   "listas": 1,
+   "posiciones": []
+  },
+  {
+   "clave": "a:bandido boi aka mavi :: chilean lover",
+   "artista": "Bandido Boi, Aka Mavi",
+   "obra": "Chilean Lover",
+   "puntos": 0.5,
+   "p2026": 0.5,
+   "listas": 1,
+   "posiciones": []
+  },
+  {
+   "clave": "a:buen dia abril :: buen dia abril",
+   "artista": "buen día abril",
+   "obra": "buen día abril",
+   "puntos": 0.5,
+   "p2026": 0.5,
+   "listas": 1,
+   "posiciones": []
+  },
+  {
+   "clave": "a:camilo aliaga :: reencuentro",
+   "artista": "Camilo Aliaga",
+   "obra": "Reencuentro",
+   "puntos": 0.5,
+   "p2026": 0.5,
+   "listas": 1,
+   "posiciones": []
+  },
+  {
+   "clave": "a:camilo frappe :: nailon pop",
+   "artista": "Camilo Frappé",
+   "obra": "Nailon Pop",
+   "puntos": 0.5,
+   "p2026": 0.5,
+   "listas": 1,
+   "posiciones": []
+  },
+  {
+   "clave": "a:cancamusa :: dopamina",
+   "artista": "Cancamusa",
+   "obra": "Dopamina",
+   "puntos": 0.5,
+   "p2026": 0.5,
+   "listas": 1,
+   "posiciones": []
+  },
+  {
+   "clave": "a:candelabro :: latinoamerica es un pueblo al sur de estados unidos",
+   "artista": "Candelabro",
+   "obra": "latinoamérica es un pueblo al sur de estados unidos",
+   "puntos": 0.5,
+   "p2026": 0.5,
+   "listas": 1,
+   "posiciones": []
+  },
+  {
+   "clave": "a:casa tomada :: naufragar",
+   "artista": "Casa Tomada",
+   "obra": "NAUFRAGAR",
+   "puntos": 0.5,
+   "p2026": 0.5,
+   "listas": 1,
+   "posiciones": []
+  },
+  {
+   "clave": "a:che valentina :: todoloquellostrajeron",
+   "artista": "che valentina",
+   "obra": "Todoloquellostrajeron",
+   "puntos": 0.5,
+   "p2026": 0.5,
+   "listas": 1,
+   "posiciones": []
+  },
+  {
+   "clave": "a:cicuta :: nupcial",
+   "artista": "cicuta",
+   "obra": "nupcial",
+   "puntos": 0.5,
+   "p2026": 0.5,
+   "listas": 1,
+   "posiciones": []
+  },
+  {
+   "clave": "a:conmigo en tus amigos :: lwsd",
+   "artista": "Confío en tus Amigos",
+   "obra": "LWSD",
+   "puntos": 0.5,
+   "p2026": 0.5,
+   "listas": 1,
+   "posiciones": []
+  },
+  {
+   "clave": "a:conii :: desarmarnos",
+   "artista": "Conii",
+   "obra": "Desarmarnos",
+   "puntos": 0.5,
+   "p2026": 0.5,
+   "listas": 1,
+   "posiciones": []
+  },
+  {
+   "clave": "a:conjitu :: hola chao",
+   "artista": "CONJITU",
+   "obra": "HOLA CHAO",
+   "puntos": 0.5,
+   "p2026": 0.5,
+   "listas": 1,
+   "posiciones": []
+  },
+  {
+   "clave": "a:cristobal avendano :: lance esto al",
+   "artista": "Cristobal Avendano",
+   "obra": "Lance esto al...",
+   "puntos": 0.5,
+   "p2026": 0.5,
+   "listas": 1,
+   "posiciones": []
+  },
+  {
+   "clave": "a:cristobal castillo :: present tense",
+   "artista": "Cristóbal Castillo",
+   "obra": "Present tense",
+   "puntos": 0.5,
+   "p2026": 0.5,
+   "listas": 1,
+   "posiciones": []
+  },
+  {
+   "clave": "a:critical defiance :: no life forms",
+   "artista": "Critical Defiance",
+   "obra": "No Life Forms",
+   "puntos": 0.5,
+   "p2026": 0.5,
+   "listas": 1,
+   "posiciones": []
+  },
+  {
+   "clave": "a:cuando el problema no existe :: tsunami",
+   "artista": "Cuando el Problema No Existe",
+   "obra": "TSUNAMI",
+   "puntos": 0.5,
+   "p2026": 0.5,
+   "listas": 1,
+   "posiciones": [
+    6
+   ]
+  },
+  {
+   "clave": "a:camara chilena de la destruccion|a:la estrategia del caracol :: corriente",
+   "artista": "Cámara Chilena de la Destrucción / La Estrategia del Caracol",
+   "obra": "Corriente",
+   "puntos": 0.5,
+   "p2026": 0.5,
+   "listas": 1,
+   "posiciones": []
+  },
+  {
+   "clave": "a:cncn :: 35 segundos para las nueve",
+   "artista": "CØNCØN",
+   "obra": "35 segundos para las nueve",
+   "puntos": 0.5,
+   "p2026": 0.5,
+   "listas": 1,
+   "posiciones": []
+  },
+  {
+   "clave": "a:dafonetick :: prologo",
+   "artista": "Dafonetick",
+   "obra": "Prólogo",
+   "puntos": 0.5,
+   "p2026": 0.5,
+   "listas": 1,
+   "posiciones": []
+  },
+  {
+   "clave": "a:deathwards :: realms of sin",
+   "artista": "Deathwards",
+   "obra": "Realms of Sin",
+   "puntos": 0.5,
+   "p2026": 0.5,
+   "listas": 1,
+   "posiciones": []
+  },
+  {
+   "clave": "a:delambres :: delambres en vivo en cajacustica",
+   "artista": "Delambres",
+   "obra": "Delambres (En vivo en Cajacústica)",
+   "puntos": 0.5,
+   "p2026": 0.5,
+   "listas": 1,
+   "posiciones": []
+  },
+  {
+   "clave": "a:delatores :: el curso de las fuerzas",
+   "artista": "Delatores",
+   "obra": "El Curso de las Fuerzas",
+   "puntos": 0.5,
+   "p2026": 0.5,
+   "listas": 1,
+   "posiciones": []
+  },
+  {
+   "clave": "a:demoniac :: el lado oscuro de la rosa",
+   "artista": "Demoniac",
+   "obra": "El Lado Oscuro de la Rosa",
+   "puntos": 0.5,
+   "p2026": 0.5,
+   "listas": 1,
+   "posiciones": []
+  },
+  {
+   "clave": "a:deprisa :: carta",
+   "artista": "Deprisa",
+   "obra": "CARTA",
+   "puntos": 0.5,
+   "p2026": 0.5,
+   "listas": 1,
+   "posiciones": []
+  },
+  {
+   "clave": "a:destruyendo autos :: carrera hasta el arbol",
+   "artista": "Destruyendo Autos",
+   "obra": "CARRERA HASTA EL ÁRBOL",
+   "puntos": 0.5,
+   "p2026": 0.5,
+   "listas": 1,
+   "posiciones": []
+  },
+  {
+   "clave": "a:dharma :: quebrada",
+   "artista": "DHARMA",
+   "obra": "QUEBRADA",
+   "puntos": 0.5,
+   "p2026": 0.5,
+   "listas": 1,
+   "posiciones": []
+  },
+  {
+   "clave": "a:diavol strain :: eterno retorno",
+   "artista": "Diavol Strain",
+   "obra": "Eterno retorno",
+   "puntos": 0.5,
+   "p2026": 0.5,
+   "listas": 1,
+   "posiciones": []
+  },
+  {
+   "clave": "a:diegx|a:young lunv :: no deal season",
+   "artista": "Diegx / Young Lunv",
+   "obra": "No Deal Season",
+   "puntos": 0.5,
+   "p2026": 0.5,
+   "listas": 1,
+   "posiciones": []
+  },
+  {
+   "clave": "a:dj pere|a:maldito fen|a:matiah chinaski :: dios no existe",
+   "artista": "DJ Pere / Maldito Fen / Matiah Chinaski",
+   "obra": "Dios No Existe",
+   "puntos": 0.5,
+   "p2026": 0.5,
+   "listas": 1,
+   "posiciones": []
+  },
+  {
+   "clave": "a:dj perez :: debo haber cambiado mucho",
+   "artista": "Dj Perez",
+   "obra": "Debo haber cambiado mucho",
+   "puntos": 0.5,
+   "p2026": 0.5,
+   "listas": 1,
+   "posiciones": []
+  },
+  {
+   "clave": "a:dolorio|a:los tunantes :: agua salada",
+   "artista": "Dolorio / Los Tunantes",
+   "obra": "agua salada",
+   "puntos": 0.5,
+   "p2026": 0.5,
+   "listas": 1,
+   "posiciones": []
+  },
+  {
+   "clave": "a:drefquila :: amor el mundo es mio",
+   "artista": "Drefquila",
+   "obra": "AMOR, EL MUNDO ES MIO",
+   "puntos": 0.5,
+   "p2026": 0.5,
+   "listas": 1,
+   "posiciones": []
+  },
+  {
+   "clave": "a:dejenme dormir :: santo ramon incendio",
+   "artista": "Déjenme Dormir",
+   "obra": "santo - ramón - incendio",
+   "puntos": 0.5,
+   "p2026": 0.5,
+   "listas": 1,
+   "posiciones": []
+  },
+  {
+   "clave": "a:dejenme dormir :: ramon ramon",
+   "artista": "Déjenme Dormir",
+   "obra": "RAMÓN RAMÓN",
+   "puntos": 0.5,
+   "p2026": 0.5,
+   "listas": 1,
+   "posiciones": []
+  },
+  {
+   "clave": "a:el cielo bajo nosotros :: planeta",
+   "artista": "el cielo bajo nosotros",
+   "obra": "planeta",
+   "puntos": 0.5,
+   "p2026": 0.5,
+   "listas": 1,
+   "posiciones": []
+  },
+  {
+   "clave": "a:el fruto del ruido :: el punto",
+   "artista": "El Fruto del Ruido",
+   "obra": "EL PUNTO",
+   "puntos": 0.5,
+   "p2026": 0.5,
+   "listas": 1,
+   "posiciones": []
+  },
+  {
+   "clave": "a:elamore xico :: al fallo",
+   "artista": "Elamore xico!",
+   "obra": "Al Fallo",
+   "puntos": 0.5,
+   "p2026": 0.5,
+   "listas": 1,
+   "posiciones": []
+  },
+  {
+   "clave": "a:eli y los diamantes perdidos :: hablame de amores",
+   "artista": "Eli y los Diamantes Perdidos",
+   "obra": "Háblame de amores ♥",
+   "puntos": 0.5,
+   "p2026": 0.5,
+   "listas": 1,
+   "posiciones": []
+  },
+  {
+   "clave": "a:eli y los diamantes perdidos :: fugaz",
+   "artista": "Eli y los Diamantes Perdidos",
+   "obra": "FUGAZ",
+   "puntos": 0.5,
+   "p2026": 0.5,
+   "listas": 1,
+   "posiciones": []
+  },
+  {
+   "clave": "a:essebe :: con la musik un remember",
+   "artista": "Essebe",
+   "obra": "Con la Musik un Remember",
+   "puntos": 0.5,
+   "p2026": 0.5,
+   "listas": 1,
+   "posiciones": []
+  },
+  {
+   "clave": "a:estoy bien :: quebrada",
+   "artista": "Estoy Bien",
+   "obra": "QUEBRADA",
+   "puntos": 0.5,
+   "p2026": 0.5,
+   "listas": 1,
+   "posiciones": []
+  },
+  {
+   "clave": "a:fabi kane :: kane season",
+   "artista": "Fabi Kane",
+   "obra": "Kane Season",
+   "puntos": 0.5,
+   "p2026": 0.5,
+   "listas": 1,
+   "posiciones": []
+  },
+  {
+   "clave": "a:flores :: a buen entendedor pocas palabras",
+   "artista": "FLORES",
+   "obra": "A BUEN ENTENDEDOR, POCAS PALABRAS",
+   "puntos": 0.5,
+   "p2026": 0.5,
+   "listas": 1,
+   "posiciones": []
+  },
+  {
+   "clave": "a:floresalegria :: hotel mental 5 estrellas",
+   "artista": "Floresalegría",
+   "obra": "hotel mental 5 estrellas",
+   "puntos": 0.5,
+   "p2026": 0.5,
+   "listas": 1,
+   "posiciones": []
+  },
+  {
+   "clave": "a:fosfenos :: creo que aun nos falta tanto",
+   "artista": "Fosfenos",
+   "obra": "CREO QUE AÚN NOS FALTA TANTO",
+   "puntos": 0.5,
+   "p2026": 0.5,
+   "listas": 1,
+   "posiciones": []
+  },
+  {
+   "clave": "a:francisco victoria|a:juan lopez :: extranjero",
+   "artista": "Francisco Victoria / Juan Lopez",
+   "obra": "Extranjero",
+   "puntos": 0.5,
+   "p2026": 0.5,
+   "listas": 1,
+   "posiciones": []
+  },
+  {
+   "clave": "a:gabriela arcos :: no es lo mas inteligente",
+   "artista": "GABRIELA ARCOS",
+   "obra": "NO ES LO MÁS INTELIGENTE",
+   "puntos": 0.5,
+   "p2026": 0.5,
+   "listas": 1,
+   "posiciones": []
+  },
+  {
+   "clave": "a:gabriela arcos :: atte",
+   "artista": "GABRIELA ARCOS",
+   "obra": "Atte.",
+   "puntos": 0.5,
+   "p2026": 0.5,
+   "listas": 1,
+   "posiciones": []
+  },
+  {
+   "clave": "a:gav :: madrugada",
+   "artista": "GAV",
+   "obra": "MADRUGADA",
+   "puntos": 0.5,
+   "p2026": 0.5,
+   "listas": 1,
+   "posiciones": []
+  },
+  {
+   "clave": "a:gomitas acidas :: despertar",
+   "artista": "gomitas ácidas",
+   "obra": "DESPERTAR",
+   "puntos": 0.5,
+   "p2026": 0.5,
+   "listas": 1,
+   "posiciones": []
+  },
+  {
+   "clave": "a:haki :: un haz de luz de distancia",
+   "artista": "haki",
+   "obra": "un haz de luz de distancia",
+   "puntos": 0.5,
+   "p2026": 0.5,
+   "listas": 1,
+   "posiciones": []
+  },
+  {
+   "clave": "a:hannah zq :: karma",
+   "artista": "HANNAH ZQ",
+   "obra": "KARMA",
+   "puntos": 0.5,
+   "p2026": 0.5,
+   "listas": 1,
+   "posiciones": []
+  },
+  {
+   "clave": "a:hateutomi :: el tiempo ya no es una amenaza",
+   "artista": "Hateutomi",
+   "obra": "el tiempo ya no es una amenaza",
+   "puntos": 0.5,
+   "p2026": 0.5,
+   "listas": 1,
+   "posiciones": []
+  },
+  {
+   "clave": "a:heilegen :: impale them all feat jakilling",
+   "artista": "Heilegen",
+   "obra": "Impale Them All / Feat Jakilling",
+   "puntos": 0.5,
+   "p2026": 0.5,
+   "listas": 1,
+   "posiciones": []
+  },
+  {
+   "clave": "a:hesse kassel :: postparto",
+   "artista": "Hesse Kassel",
+   "obra": "Postparto",
+   "puntos": 0.5,
+   "p2026": 0.5,
+   "listas": 1,
+   "posiciones": []
+  },
+  {
+   "clave": "a:hesse kassel :: el reflejo",
+   "artista": "Hesse Kassel",
+   "obra": "El Reflejo",
+   "puntos": 0.5,
+   "p2026": 0.5,
+   "listas": 1,
+   "posiciones": []
+  },
+  {
+   "clave": "a:hesse kassel :: mariposa",
+   "artista": "Hesse Kassel",
+   "obra": "Mariposa",
+   "puntos": 0.5,
+   "p2026": 0.5,
+   "listas": 1,
+   "posiciones": [
+    6
+   ]
+  },
+  {
+   "clave": "a:hesse kassel :: sancho plagio",
+   "artista": "Hesse Kassel",
+   "obra": "SANCHO PLAGIO",
+   "puntos": 0.5,
+   "p2026": 0.5,
+   "listas": 1,
+   "posiciones": []
+  },
+  {
+   "clave": "a:hija de rojo :: aunque ya no te vuelva a ver",
+   "artista": "HIJA DE ROJO",
+   "obra": "AUNQUE YA NO TE VUELVA A VER",
+   "puntos": 0.5,
+   "p2026": 0.5,
+   "listas": 1,
+   "posiciones": []
+  },
+  {
+   "clave": "a:hijo fracaso :: cielos rotos",
+   "artista": "HIJO FRACASO",
+   "obra": "CIELOS ROTOS",
+   "puntos": 0.5,
+   "p2026": 0.5,
+   "listas": 1,
+   "posiciones": []
+  },
+  {
+   "clave": "a:inti illimani historico :: un dia u otro todos seremos felices",
+   "artista": "Inti Illimani Histórico",
+   "obra": "Un día u otro, todos seremos felices",
+   "puntos": 0.5,
+   "p2026": 0.5,
+   "listas": 1,
+   "posiciones": []
+  },
+  {
+   "clave": "a:inundaremos :: 3300",
+   "artista": "Inundaremos",
+   "obra": "3300",
+   "puntos": 0.5,
+   "p2026": 0.5,
+   "listas": 1,
+   "posiciones": []
+  },
+  {
+   "clave": "a:inundaremos :: larguemente",
+   "artista": "Inundaremos",
+   "obra": "Larguemente",
+   "puntos": 0.5,
+   "p2026": 0.5,
+   "listas": 1,
+   "posiciones": []
+  },
+  {
+   "clave": "a:inundaremos :: nota clara",
+   "artista": "Inundaremos",
+   "obra": "NOTA CLARA",
+   "puntos": 0.5,
+   "p2026": 0.5,
+   "listas": 1,
+   "posiciones": []
+  },
+  {
+   "clave": "a:isidora pantoja :: caminito de plata",
+   "artista": "Isidora Pantoja",
+   "obra": "Caminito de plata",
+   "puntos": 0.5,
+   "p2026": 0.5,
+   "listas": 1,
+   "posiciones": []
+  },
+  {
+   "clave": "a:javiera electra :: ancla",
+   "artista": "Javiera Electra",
+   "obra": "ancla",
+   "puntos": 0.5,
+   "p2026": 0.5,
+   "listas": 1,
+   "posiciones": []
+  },
+  {
+   "clave": "a:jenry :: mirame a los ojos y dime que piensas",
+   "artista": "Jenry!",
+   "obra": "Mírame a los ojos y dime qué piensas",
+   "puntos": 0.5,
+   "p2026": 0.5,
+   "listas": 1,
+   "posiciones": []
+  },
+  {
+   "clave": "a:kala :: alcantilado",
+   "artista": "KALA",
+   "obra": "ALCANTILADO",
+   "puntos": 0.5,
+   "p2026": 0.5,
+   "listas": 1,
+   "posiciones": []
+  },
+  {
+   "clave": "a:kogarashi :: fuck shit",
+   "artista": "Kogarashi",
+   "obra": "Fuck Shit",
+   "puntos": 0.5,
+   "p2026": 0.5,
+   "listas": 1,
+   "posiciones": []
+  },
+  {
+   "clave": "a:kolinda :: no me pidas poemas",
+   "artista": "Kolinda",
+   "obra": "NO ME PIDAS POEMAS",
+   "puntos": 0.5,
+   "p2026": 0.5,
+   "listas": 1,
+   "posiciones": []
+  },
+  {
+   "clave": "a:la chica de las camelias :: de carne y hueso",
+   "artista": "La Chica de las Camelias",
+   "obra": "de carne y hueso",
+   "puntos": 0.5,
+   "p2026": 0.5,
+   "listas": 1,
+   "posiciones": []
+  },
+  {
+   "clave": "a:la ciencia simple :: amatista",
+   "artista": "la ciencia simple",
+   "obra": "amatista",
+   "puntos": 0.5,
+   "p2026": 0.5,
+   "listas": 1,
+   "posiciones": []
+  },
+  {
+   "clave": "a:la hipocresia mato al gato :: carnada",
+   "artista": "La Hipocresía Mató al Gato",
+   "obra": "CARNADA",
+   "puntos": 0.5,
+   "p2026": 0.5,
+   "listas": 1,
+   "posiciones": []
+  },
+  {
+   "clave": "a:lalo meneses :: sobreviviente",
+   "artista": "Lalo Meneses",
+   "obra": "Sobreviviente",
+   "puntos": 0.5,
+   "p2026": 0.5,
+   "listas": 1,
+   "posiciones": []
+  },
+  {
+   "clave": "a:laura sad ninja nigro :: flippers 1 strippers",
+   "artista": "Laura Sad, Ninja Nigro",
+   "obra": "FLIPPERS 1 STRIPPERS",
+   "puntos": 0.5,
+   "p2026": 0.5,
+   "listas": 1,
+   "posiciones": []
+  },
+  {
+   "clave": "a:li milagros :: calor",
+   "artista": "LI MILAGROS",
+   "obra": "CALOR",
+   "puntos": 0.5,
+   "p2026": 0.5,
+   "listas": 1,
+   "posiciones": []
+  },
+  {
+   "clave": "a:liv :: e vil",
+   "artista": "LIV",
+   "obra": "(e)vil",
+   "puntos": 0.5,
+   "p2026": 0.5,
+   "listas": 1,
+   "posiciones": []
+  },
+  {
+   "clave": "a:lolein :: magdalenas",
+   "artista": "Lolein",
+   "obra": "Magdalenas",
+   "puntos": 0.5,
+   "p2026": 0.5,
+   "listas": 1,
+   "posiciones": [
+    6
+   ]
+  },
+  {
+   "clave": "a:los casi algo :: donde aprieta el zapato",
+   "artista": "Los Casi Algo",
+   "obra": "Donde aprieta el zapato",
+   "puntos": 0.5,
+   "p2026": 0.5,
+   "listas": 1,
+   "posiciones": []
+  },
+  {
+   "clave": "a:luis lopez|a:roberto marconi :: errantes",
+   "artista": "Luis López / Roberto Marconi",
+   "obra": "Errantes",
+   "puntos": 0.5,
+   "p2026": 0.5,
+   "listas": 1,
+   "posiciones": []
+  },
+  {
+   "clave": "a:luna terra :: eulogy for an eighteen year old",
+   "artista": "luna-terra",
+   "obra": "eulogy for an eighteen year-old",
+   "puntos": 0.5,
+   "p2026": 0.5,
+   "listas": 1,
+   "posiciones": []
+  },
+  {
+   "clave": "a:legamo y pato patin :: campanas",
+   "artista": "LÉGAMO Y PATO PATÍN",
+   "obra": "CAMPANAS",
+   "puntos": 0.5,
+   "p2026": 0.5,
+   "listas": 1,
+   "posiciones": []
+  },
+  {
+   "clave": "a:macha y el bloque depresivo :: amiga",
+   "artista": "Macha y el Bloque Depresivo",
+   "obra": "AMIGA",
+   "puntos": 0.5,
+   "p2026": 0.5,
+   "listas": 1,
+   "posiciones": []
+  },
+  {
+   "clave": "a:maria jose quintanilla :: la quintanilla",
+   "artista": "María José Quintanilla",
+   "obra": "La Quintanilla",
+   "puntos": 0.5,
+   "p2026": 0.5,
+   "listas": 1,
+   "posiciones": []
+  },
+  {
+   "clave": "a:matamune :: amor fati",
+   "artista": "Matamune",
+   "obra": "Amor Fati",
+   "puntos": 0.5,
+   "p2026": 0.5,
+   "listas": 1,
+   "posiciones": []
+  },
+  {
+   "clave": "a:matar a grax :: reptiliano maximo",
+   "artista": "matar a grax",
+   "obra": "reptiliano máximo",
+   "puntos": 0.5,
+   "p2026": 0.5,
+   "listas": 1,
+   "posiciones": []
+  },
+  {
+   "clave": "a:matar a grax|a:nisuyai :: banana split",
+   "artista": "matar a grax / nisuyai",
+   "obra": "¡banana split!",
+   "puntos": 0.5,
+   "p2026": 0.5,
+   "listas": 1,
+   "posiciones": []
+  },
+  {
+   "clave": "a:maw :: polyamor",
+   "artista": "MAW",
+   "obra": "POLYAMOR",
+   "puntos": 0.5,
+   "p2026": 0.5,
+   "listas": 1,
+   "posiciones": []
+  },
+  {
+   "clave": "a:max damage :: memoria boulevard",
+   "artista": "Max Damage",
+   "obra": "Memoria Boulevard",
+   "puntos": 0.5,
+   "p2026": 0.5,
+   "listas": 1,
+   "posiciones": []
+  },
+  {
+   "clave": "a:melod :: la solucion para mi amigo con esquizofrenia es melod",
+   "artista": "melod",
+   "obra": "la solución para mi amigo con esquizofrenia es melod",
+   "puntos": 0.5,
+   "p2026": 0.5,
+   "listas": 1,
+   "posiciones": []
+  },
+  {
+   "clave": "a:mi ultimo paseo de curso|a:navarino :: un ultimo paseo al fin del mundo",
+   "artista": "mi ultimo paseo de curso / navarino",
+   "obra": "Un ultimo paseo al fin del mundo",
+   "puntos": 0.5,
+   "p2026": 0.5,
+   "listas": 1,
+   "posiciones": []
+  },
+  {
+   "clave": "a:mil cabezas en vivo :: carlos cabezas",
+   "artista": "Mil Cabezas (en vivo)",
+   "obra": "Carlos Cabezas",
+   "puntos": 0.5,
+   "p2026": 0.5,
+   "listas": 1,
+   "posiciones": []
+  },
+  {
+   "clave": "a:milenia antonia :: boleros",
+   "artista": "Milenia Antonia",
+   "obra": "Boleros",
+   "puntos": 0.5,
+   "p2026": 0.5,
+   "listas": 1,
+   "posiciones": []
+  },
+  {
+   "clave": "a:mitimitis :: terror en el autocine",
+   "artista": "Mitimitis",
+   "obra": "Terror en el autocine",
+   "puntos": 0.5,
+   "p2026": 0.5,
+   "listas": 1,
+   "posiciones": []
+  },
+  {
+   "clave": "a:mon laferte :: femme fatale",
+   "artista": "Mon Laferte",
+   "obra": "Femme Fatale",
+   "puntos": 0.5,
+   "p2026": 0.5,
+   "listas": 1,
+   "posiciones": []
+  },
+  {
+   "clave": "a:mono guitarra :: mi amor es u",
+   "artista": "Mono Guitarra",
+   "obra": "MI AMOR ES U",
+   "puntos": 0.5,
+   "p2026": 0.5,
+   "listas": 1,
+   "posiciones": []
+  },
+  {
+   "clave": "a:mora lucay :: mi medicina",
+   "artista": "Mora Lucay",
+   "obra": "MI MEDICINA",
+   "puntos": 0.5,
+   "p2026": 0.5,
+   "listas": 1,
+   "posiciones": []
+  },
+  {
+   "clave": "a:mosaikos y acacia :: yo puedo esperar",
+   "artista": "MOSAIKOS Y ACACIA",
+   "obra": "YO PUEDO ESPERAR",
+   "puntos": 0.5,
+   "p2026": 0.5,
+   "listas": 1,
+   "posiciones": []
+  },
+  {
+   "clave": "a:mowat :: mil pedazos bso",
+   "artista": "Mowat",
+   "obra": "Mil pedazos (BSO)",
+   "puntos": 0.5,
+   "p2026": 0.5,
+   "listas": 1,
+   "posiciones": []
+  },
+  {
+   "clave": "a:nnandogarcia :: pura forma",
+   "artista": "Nando García",
+   "obra": "pura forma",
+   "puntos": 0.5,
+   "p2026": 0.5,
+   "listas": 1,
+   "posiciones": []
+  },
+  {
+   "clave": "a:nass g :: duele mas cada vez que duele menos",
+   "artista": "Nass G",
+   "obra": "Duele más cada vez que duele menos",
+   "puntos": 0.5,
+   "p2026": 0.5,
+   "listas": 1,
+   "posiciones": []
+  },
+  {
+   "clave": "a:navaja :: primer corte",
+   "artista": "Navaja",
+   "obra": "Primer Corte",
+   "puntos": 0.5,
+   "p2026": 0.5,
+   "listas": 1,
+   "posiciones": []
+  },
+  {
+   "clave": "a:ngenko :: ritual chilote",
+   "artista": "NGENKO",
+   "obra": "RITUAL CHILOTE",
+   "puntos": 0.5,
+   "p2026": 0.5,
+   "listas": 1,
+   "posiciones": []
+  },
+  {
+   "clave": "a:nisuyai :: arreglo floral",
+   "artista": "nisuyai",
+   "obra": "ARREGLO FLORAL",
+   "puntos": 0.5,
+   "p2026": 0.5,
+   "listas": 1,
+   "posiciones": []
+  },
+  {
+   "clave": "a:ninos del cerro :: contigo",
+   "artista": "Niños del Cerro",
+   "obra": "Contigo",
+   "puntos": 0.5,
+   "p2026": 0.5,
+   "listas": 1,
+   "posiciones": []
+  },
+  {
+   "clave": "a:ninos del cerro :: el mismo sol para todos",
+   "artista": "Niños del Cerro",
+   "obra": "EL MISMO SOL PARA TODOS",
+   "puntos": 0.5,
+   "p2026": 0.5,
+   "listas": 1,
+   "posiciones": []
+  },
+  {
+   "clave": "a:nubarron :: caer xv",
+   "artista": "nubarrón",
+   "obra": "caer/xv",
+   "puntos": 0.5,
+   "p2026": 0.5,
+   "listas": 1,
+   "posiciones": []
+  },
+  {
+   "clave": "a:occiso :: cristal",
+   "artista": "Occiso",
+   "obra": "CRISTAL",
+   "puntos": 0.5,
+   "p2026": 0.5,
+   "listas": 1,
+   "posiciones": []
+  },
+  {
+   "clave": "a:octophant :: emancipation",
+   "artista": "Octophant",
+   "obra": "Emancipation",
+   "puntos": 0.5,
+   "p2026": 0.5,
+   "listas": 1,
+   "posiciones": []
+  },
+  {
+   "clave": "a:oraculum :: hybris divina",
+   "artista": "Oraculum",
+   "obra": "Hybris Divina",
+   "puntos": 0.5,
+   "p2026": 0.5,
+   "listas": 1,
+   "posiciones": []
+  },
+  {
+   "clave": "a:paloma libano :: vita lenta",
+   "artista": "PALOMA LÍBANO",
+   "obra": "VITA LENTA",
+   "puntos": 0.5,
+   "p2026": 0.5,
+   "listas": 1,
+   "posiciones": []
+  },
+  {
+   "clave": "a:patio solar :: temporada",
+   "artista": "Patio Solar",
+   "obra": "Temporada",
+   "puntos": 0.5,
+   "p2026": 0.5,
+   "listas": 1,
+   "posiciones": []
+  },
+  {
+   "clave": "a:phuyu y la fantasma :: pregon el ixofillmogen",
+   "artista": "Phuyu y la Fantasma",
+   "obra": "Pregón: El ixofillmogen",
+   "puntos": 0.5,
+   "p2026": 0.5,
+   "listas": 1,
+   "posiciones": []
+  },
+  {
+   "clave": "a:planta kpd :: gentrificarte",
+   "artista": "PLANTA KPD",
+   "obra": "GENTRIFICARTE",
+   "puntos": 0.5,
+   "p2026": 0.5,
+   "listas": 1,
+   "posiciones": []
+  },
+  {
+   "clave": "a:radjaa|a:sampleb :: mala leche",
+   "artista": "Radjaa / SampleB",
+   "obra": "Mala Leche",
+   "puntos": 0.5,
+   "p2026": 0.5,
+   "listas": 1,
+   "posiciones": []
+  },
+  {
+   "clave": "a:rimonabant :: rompecabezas",
+   "artista": "rimonabant",
+   "obra": "rompecabezas",
+   "puntos": 0.5,
+   "p2026": 0.5,
+   "listas": 1,
+   "posiciones": []
+  },
+  {
+   "clave": "a:rodman peiritovili :: escribiendo rap alcanzo calma",
+   "artista": "rodman | peiritovili",
+   "obra": "Escribiendo Rap Alcanzo Calma",
+   "puntos": 0.5,
+   "p2026": 0.5,
+   "listas": 1,
+   "posiciones": []
+  },
+  {
+   "clave": "a:rolando fino :: mextape",
+   "artista": "Rolando Fino",
+   "obra": "Mextape",
+   "puntos": 0.5,
+   "p2026": 0.5,
+   "listas": 1,
+   "posiciones": []
+  },
+  {
+   "clave": "a:romansito :: el retrato de pagliacci",
+   "artista": "Romansito",
+   "obra": "El Retrato de Pagliacci",
+   "puntos": 0.5,
+   "p2026": 0.5,
+   "listas": 1,
+   "posiciones": []
+  },
+  {
+   "clave": "a:rvyo :: dilema",
+   "artista": "RVYO",
+   "obra": "DILEMA",
+   "puntos": 0.5,
+   "p2026": 0.5,
+   "listas": 1,
+   "posiciones": []
+  },
+  {
+   "clave": "a:safo y fonosida :: tres de espadas",
+   "artista": "SAFO Y FONOSIDA",
+   "obra": "TRES DE ESPADAS",
+   "puntos": 0.5,
+   "p2026": 0.5,
+   "listas": 1,
+   "posiciones": []
+  },
+  {
+   "clave": "a:sam saa|a:xina le fleur :: sam le fleur",
+   "artista": "Sam Saa / Xina Le Fleur",
+   "obra": "Sam' Le Fleur",
+   "puntos": 0.5,
+   "p2026": 0.5,
+   "listas": 1,
+   "posiciones": []
+  },
+  {
+   "clave": "a:shinigami :: 11 11",
+   "artista": "Shinigami",
+   "obra": "11:11",
+   "puntos": 0.5,
+   "p2026": 0.5,
+   "listas": 1,
+   "posiciones": []
+  },
+  {
+   "clave": "a:siggi :: lento",
+   "artista": "SIGGI",
+   "obra": "LENTO",
+   "puntos": 0.5,
+   "p2026": 0.5,
+   "listas": 1,
+   "posiciones": []
+  },
+  {
+   "clave": "a:simonia :: 4ever",
+   "artista": "SIMONIA",
+   "obra": "4EVER",
+   "puntos": 0.5,
+   "p2026": 0.5,
+   "listas": 1,
+   "posiciones": []
+  },
+  {
+   "clave": "a:sky panic :: eso hare",
+   "artista": "SKY PANIC",
+   "obra": "ESO HARÉ",
+   "puntos": 0.5,
+   "p2026": 0.5,
+   "listas": 1,
+   "posiciones": []
+  },
+  {
+   "clave": "a:slimmy cuare :: real hood daddy",
+   "artista": "Slimmy Cuare",
+   "obra": "Real Hood Daddy",
+   "puntos": 0.5,
+   "p2026": 0.5,
+   "listas": 1,
+   "posiciones": []
+  },
+  {
+   "clave": "a:slq :: crown shyness",
+   "artista": "slq",
+   "obra": "Crown Shyness",
+   "puntos": 0.5,
+   "p2026": 0.5,
+   "listas": 1,
+   "posiciones": []
+  },
+  {
+   "clave": "a:slum :: relatos",
+   "artista": "Slum",
+   "obra": "Relatos",
+   "puntos": 0.5,
+   "p2026": 0.5,
+   "listas": 1,
+   "posiciones": []
+  },
+  {
+   "clave": "a:solace :: si volar es el fin que alas deslicen",
+   "artista": "solace.",
+   "obra": "si volar es el fin, que alas deslicen",
+   "puntos": 0.5,
+   "p2026": 0.5,
+   "listas": 1,
+   "posiciones": []
+  },
+  {
+   "clave": "a:sou :: jovenes bajo presion",
+   "artista": "Sou",
+   "obra": "Jovenes Bajo Presión",
+   "puntos": 0.5,
+   "p2026": 0.5,
+   "listas": 1,
+   "posiciones": []
+  },
+  {
+   "clave": "a:stelarial :: vestigios",
+   "artista": "STELARIAL",
+   "obra": "VESTIGIOS",
+   "puntos": 0.5,
+   "p2026": 0.5,
+   "listas": 1,
+   "posiciones": []
+  },
+  {
+   "clave": "a:suaave :: deje",
+   "artista": "suaave",
+   "obra": "dejé",
+   "puntos": 0.5,
+   "p2026": 0.5,
+   "listas": 1,
+   "posiciones": []
+  },
+  {
+   "clave": "a:sunvher :: arovmia",
+   "artista": "Sunvher",
+   "obra": "Arovmia",
+   "puntos": 0.5,
+   "p2026": 0.5,
+   "listas": 1,
+   "posiciones": []
+  },
+  {
+   "clave": "a:superbronca :: consume",
+   "artista": "Superbronca",
+   "obra": "Consume",
+   "puntos": 0.5,
+   "p2026": 0.5,
+   "listas": 1,
+   "posiciones": []
+  },
+  {
+   "clave": "a:tape1 :: riders2006",
+   "artista": "TAPE1",
+   "obra": "RIDERS2006",
+   "puntos": 0.5,
+   "p2026": 0.5,
+   "listas": 1,
+   "posiciones": []
+  },
+  {
+   "clave": "a:teizo|a:young puga :: savage metro",
+   "artista": "Teizo / Young Puga",
+   "obra": "Savage € Metro",
+   "puntos": 0.5,
+   "p2026": 0.5,
+   "listas": 1,
+   "posiciones": []
+  },
+  {
+   "clave": "a:teo6s :: me",
+   "artista": "Teo6s",
+   "obra": "@me",
+   "puntos": 0.5,
+   "p2026": 0.5,
+   "listas": 1,
+   "posiciones": []
+  },
+  {
+   "clave": "a:teodiotedio :: lejos de mexico",
+   "artista": "TEODIOTEDIO",
+   "obra": "LEJOS DE MÉXICO",
+   "puntos": 0.5,
+   "p2026": 0.5,
+   "listas": 1,
+   "posiciones": []
+  },
+  {
+   "clave": "a:tercera mano :: perjurio pila de basura",
+   "artista": "tercera mano",
+   "obra": "perjurio/pila de basura",
+   "puntos": 0.5,
+   "p2026": 0.5,
+   "listas": 1,
+   "posiciones": []
+  },
+  {
+   "clave": "a:therapon :: the sickness unto death",
+   "artista": "Therapon",
+   "obra": "The Sickness unto Death",
+   "puntos": 0.5,
+   "p2026": 0.5,
+   "listas": 1,
+   "posiciones": []
+  },
+  {
+   "clave": "a:togas :: y yo que hago aqui",
+   "artista": "Togas",
+   "obra": "Y yo qué hago aquí?",
+   "puntos": 0.5,
+   "p2026": 0.5,
+   "listas": 1,
+   "posiciones": []
+  },
+  {
+   "clave": "a:trazo elina :: gran cancion",
+   "artista": "trazo elina",
+   "obra": "gran canción",
+   "puntos": 0.5,
+   "p2026": 0.5,
+   "listas": 1,
+   "posiciones": []
+  },
+  {
+   "clave": "a:tresktorce neon :: b r a v o",
+   "artista": "Tresktorce, Neon",
+   "obra": "B.R.A.V.O.",
+   "puntos": 0.5,
+   "p2026": 0.5,
+   "listas": 1,
+   "posiciones": []
+  },
+  {
+   "clave": "a:tvlk metra :: lagunas",
+   "artista": "Tvlk Metra",
+   "obra": "Lagunas",
+   "puntos": 0.5,
+   "p2026": 0.5,
+   "listas": 1,
+   "posiciones": []
+  },
+  {
+   "clave": "a:una sonrisa es lo mejor :: un invierno en el que los arboles se deterioran",
+   "artista": "Una sonrisa es lo mejor",
+   "obra": "Un invierno en el que los árboles se deterioran",
+   "puntos": 0.5,
+   "p2026": 0.5,
+   "listas": 1,
+   "posiciones": []
+  },
+  {
+   "clave": "a:vettel :: nonlinear chapters",
+   "artista": "VETTEL)",
+   "obra": "Nonlinear Chapters",
+   "puntos": 0.5,
+   "p2026": 0.5,
+   "listas": 1,
+   "posiciones": []
+  },
+  {
+   "clave": "a:vicente cifuentes :: vichi",
+   "artista": "Vicente Cifuentes",
+   "obra": "Vichi",
+   "puntos": 0.5,
+   "p2026": 0.5,
+   "listas": 1,
+   "posiciones": []
+  },
+  {
+   "clave": "a:voikot :: pisando el asfalto",
+   "artista": "Voikot",
+   "obra": "Pisando el Asfalto",
+   "puntos": 0.5,
+   "p2026": 0.5,
+   "listas": 1,
+   "posiciones": []
+  },
+  {
+   "clave": "a:without the sun :: 111",
+   "artista": "Without The Sun",
+   "obra": "111",
+   "puntos": 0.5,
+   "p2026": 0.5,
+   "listas": 1,
+   "posiciones": []
+  },
+  {
+   "clave": "a:xabier usabiaga :: maniobras nacionales",
+   "artista": "Xabier Usabiaga",
+   "obra": "Maniobras nacionales",
+   "puntos": 0.5,
+   "p2026": 0.5,
+   "listas": 1,
+   "posiciones": []
+  },
+  {
+   "clave": "a:xartinreligion :: rival",
+   "artista": "Xartinreligion",
+   "obra": "Rival ®",
+   "puntos": 0.5,
+   "p2026": 0.5,
+   "listas": 1,
+   "posiciones": []
+  },
+  {
+   "clave": "a:xina le fleur :: historias",
+   "artista": "Xina Le Fleur",
+   "obra": "Historias",
+   "puntos": 0.5,
+   "p2026": 0.5,
+   "listas": 1,
+   "posiciones": []
+  },
+  {
+   "clave": "a:young lunv :: hustler hit the mixtape",
+   "artista": "Young Lunv",
+   "obra": "Hustler $hit The Mixtape",
+   "puntos": 0.5,
+   "p2026": 0.5,
+   "listas": 1,
+   "posiciones": []
+  },
+  {
+   "clave": "a:yucatan :: mal me pagas",
+   "artista": "yucatán",
+   "obra": "mal me pagas",
+   "puntos": 0.5,
+   "p2026": 0.5,
+   "listas": 1,
+   "posiciones": []
+  },
+  {
+   "clave": "a:zenith sins :: the mine mirror",
+   "artista": "Zenith Sins",
+   "obra": "The Mine Mirror",
+   "puntos": 0.5,
+   "p2026": 0.5,
+   "listas": 1,
+   "posiciones": []
+  },
+  {
+   "clave": "a:el se quemara :: centella",
+   "artista": "Él Se Quemará",
+   "obra": "CENTELLA",
+   "puntos": 0.5,
+   "p2026": 0.5,
+   "listas": 1,
+   "posiciones": []
+  },
+  {
+   "clave": "a:ultima primavera :: nostalgia delirios",
+   "artista": "Última Primavera",
+   "obra": "Nostalgia & Delirios",
+   "puntos": 0.5,
+   "p2026": 0.5,
+   "listas": 1,
+   "posiciones": []
+  },
+  {
+   "clave": "a:dead kings :: que sera de nosotros",
+   "artista": "Dead Kings",
+   "obra": "¿Qué será de nosotros?",
+   "puntos": 0.49,
+   "p2026": 0.49,
+   "listas": 2,
+   "posiciones": [
+    31,
+    33
+   ]
+  },
+  {
+   "clave": "a:pau :: riquisimo",
+   "artista": "Pau",
+   "obra": "Riquísimo",
+   "puntos": 0.46,
+   "p2026": 0.46,
+   "listas": 1,
+   "posiciones": [
+    28
+   ]
+  },
+  {
+   "clave": "a:rrosela :: y que dios bendiga la cultura",
+   "artista": "Rrosela",
+   "obra": "Y que Dios bendiga: La Cultura",
+   "puntos": 0.46,
+   "p2026": 0.46,
+   "listas": 1,
+   "posiciones": [
+    20
+   ]
+  },
+  {
+   "clave": "a:chipe libre :: rotondas",
+   "artista": "Chipe Libre",
+   "obra": "Rotondas",
+   "puntos": 0.4,
+   "p2026": 0.4,
+   "listas": 1,
+   "posiciones": [
+    22
+   ]
+  },
+  {
+   "clave": "a:fosfenos :: marchitar",
+   "artista": "Fosfenos",
+   "obra": "Marchitar",
+   "puntos": 0.4,
+   "p2026": 0.4,
+   "listas": 1,
+   "posiciones": [
+    7
+   ]
+  },
+  {
+   "clave": "a:st mangata :: re cordis",
+   "artista": "St Mangata",
+   "obra": "Re-Cordis",
+   "puntos": 0.4,
+   "p2026": 0.4,
+   "listas": 1,
+   "posiciones": [
+    7
+   ]
+  },
+  {
+   "clave": "a:fenomeno zambelli :: reventando globos",
+   "artista": "Fenómeno Zambelli",
+   "obra": "Reventando globos",
+   "puntos": 0.38,
+   "p2026": 0.38,
+   "listas": 1,
+   "posiciones": [
+    32
+   ]
+  },
+  {
+   "clave": "a:jorge dizz :: dizzperso",
+   "artista": "Jorge Dizz",
+   "obra": "Dizzperso",
+   "puntos": 0.36,
+   "p2026": 0.36,
+   "listas": 1,
+   "posiciones": [
+    33
+   ]
+  },
+  {
+   "clave": "a:capricho :: losnene",
+   "artista": "CAPRICHO",
+   "obra": "LOSNENE",
+   "puntos": 0.32,
+   "p2026": 0.32,
+   "listas": 1,
+   "posiciones": [
+    35
+   ]
+  },
+  {
+   "clave": "a:chipe libre :: coercion",
+   "artista": "Chipe Libre",
+   "obra": "Coerción",
+   "puntos": 0.3,
+   "p2026": 0.3,
+   "listas": 1,
+   "posiciones": [
+    8
+   ]
+  },
+  {
+   "clave": "a:nico rojo :: lana",
+   "artista": "Nico Rojo",
+   "obra": "Lana",
+   "puntos": 0.3,
+   "p2026": 0.3,
+   "listas": 1,
+   "posiciones": [
+    8
+   ]
+  },
+  {
+   "clave": "a:patio solar :: casa nueva",
+   "artista": "Patio Solar",
+   "obra": "Casa Nueva",
+   "puntos": 0.3,
+   "p2026": 0.3,
+   "listas": 1,
+   "posiciones": [
+    8
+   ]
+  },
+  {
+   "clave": "a:st mangata :: recordis",
+   "artista": "St Mangata",
+   "obra": "Recordis",
+   "puntos": 0.29,
+   "p2026": 0.29,
+   "listas": 1,
+   "posiciones": [
+    11
+   ]
+  },
+  {
+   "clave": "a:gaspar gaspar :: aprender a gritar",
+   "artista": "Gaspar Gaspar",
+   "obra": "Aprender a Gritar",
+   "puntos": 0.26,
+   "p2026": 0.26,
+   "listas": 1,
+   "posiciones": [
+    38
+   ]
+  },
+  {
+   "clave": "a:boriskarloff :: chistes de bolsillo",
+   "artista": "BorisKarloff",
+   "obra": "Chistes de Bolsillo",
+   "puntos": 0.23,
+   "p2026": 0.23,
+   "listas": 1,
+   "posiciones": [
+    24
+   ]
+  },
+  {
+   "clave": "a:laro :: nino triste",
+   "artista": "Laró",
+   "obra": "Niño Triste",
+   "puntos": 0.22,
+   "p2026": 0.22,
+   "listas": 1,
+   "posiciones": [
+    40
+   ]
+  },
+  {
+   "clave": "a:carlos cabezas :: mil cabezas en vivo",
+   "artista": "Carlos Cabezas",
+   "obra": "Mil Cabezas (en vivo)",
+   "puntos": 0.2,
+   "p2026": 0.2,
+   "listas": 2,
+   "posiciones": [
+    23,
+    23
+   ]
+  },
+  {
+   "clave": "a:helices :: brvdxtripp",
+   "artista": "Hélices",
+   "obra": "Brvdxtripp",
+   "puntos": 0.2,
+   "p2026": 0.2,
+   "listas": 1,
+   "posiciones": [
+    9
+   ]
+  },
+  {
+   "clave": "a:reyerta :: la era del capital",
+   "artista": "Reyerta",
+   "obra": "La Era Del Capital",
+   "puntos": 0.2,
+   "p2026": 0.2,
+   "listas": 1,
+   "posiciones": [
+    9
+   ]
+  },
+  {
+   "clave": "a:simonia :: corazon de plomo",
+   "artista": "SIMONIA",
+   "obra": "Corazón de Plomo",
+   "puntos": 0.2,
+   "p2026": 0.2,
+   "listas": 1,
+   "posiciones": [
+    9
+   ]
+  },
+  {
+   "clave": "a:casas viejas :: luz de mis ojos",
+   "artista": "Casas Viejas",
+   "obra": "Luz de mis ojos",
+   "puntos": 0.17,
+   "p2026": 0.17,
+   "listas": 1,
+   "posiciones": [
+    26
+   ]
+  },
+  {
+   "clave": "a:neva pray :: los peores exitos de neva pray el kl mas pixulon",
+   "artista": "Neva Pray",
+   "obra": "Los peores exitos de Neva Pray el KL mas pixulon",
+   "puntos": 0.16,
+   "p2026": 0.16,
+   "listas": 1,
+   "posiciones": [
+    43
+   ]
+  },
+  {
+   "clave": "a:keyo catto :: suavecidades",
+   "artista": "Keyo Catto",
+   "obra": "Suavecidades",
+   "puntos": 0.13,
+   "p2026": 0.13,
+   "listas": 1,
+   "posiciones": [
+    27
+   ]
+  },
+  {
+   "clave": "a:mawiza :: in mongeletew",
+   "artista": "Mawiza",
+   "obra": "Iñ Mongeletew",
+   "puntos": 0.12,
+   "p2026": 0.12,
+   "listas": 1,
+   "posiciones": [
+    45
+   ]
+  },
+  {
+   "clave": "a:autoctonos de ninguna parte :: post digital",
+   "artista": "Autoctonos de Ninguna Parte",
+   "obra": "Post Digital",
+   "puntos": 0.1,
+   "p2026": 0.1,
+   "listas": 1,
+   "posiciones": [
+    10
+   ]
+  },
+  {
+   "clave": "a:cazamareas :: helio el noble",
+   "artista": "Cazamareas",
+   "obra": "Helio el Noble",
+   "puntos": 0.1,
+   "p2026": 0.1,
+   "listas": 1,
+   "posiciones": [
+    10
+   ]
+  },
+  {
+   "clave": "a:chini png :: laurel",
+   "artista": "Chini.png",
+   "obra": "Laurel",
+   "puntos": 0.1,
+   "p2026": 0.1,
+   "listas": 1,
+   "posiciones": [
+    10
+   ]
+  },
+  {
+   "clave": "a:kane :: mientras miro las nubes muchos me leen sus cuentos",
+   "artista": "Kane",
+   "obra": "Mientras miro las nubes muchos me leen sus cuentos",
+   "puntos": 0.1,
+   "p2026": 0.1,
+   "listas": 1,
+   "posiciones": [
+    28
+   ]
+  },
+  {
+   "clave": "a:milena antonia :: boleros",
+   "artista": "Milena Antonia",
+   "obra": "Boleros",
+   "puntos": 0.1,
+   "p2026": 0.1,
+   "listas": 1,
+   "posiciones": [
+    46
+   ]
+  },
+  {
+   "clave": "a:ripper :: towards rebirth",
+   "artista": "Ripper",
+   "obra": "Towards Rebirth",
+   "puntos": 0.1,
+   "p2026": 0.1,
+   "listas": 1,
+   "posiciones": [
+    10
+   ]
+  },
+  {
+   "clave": "a:futnes :: grua",
+   "artista": "Futnes",
+   "obra": "Grúa",
+   "puntos": 0.07,
+   "p2026": 0.07,
+   "listas": 1,
+   "posiciones": [
+    29
+   ]
+  },
+  {
+   "clave": "a:nisuyai :: paso de fama",
+   "artista": "nisuyai",
+   "obra": "Paso de fama",
+   "puntos": 0.06,
+   "p2026": 0.06,
+   "listas": 1,
+   "posiciones": [
+    34
+   ]
+  },
+  {
+   "clave": "a:moneynumbdapain :: nva trap finals",
+   "artista": "moneynumbdapain",
+   "obra": "nVa trap finals",
+   "puntos": 0.04,
+   "p2026": 0.04,
+   "listas": 1,
+   "posiciones": [
+    49
+   ]
+  },
+  {
+   "clave": "a:tiro de gracia :: ser humano",
+   "artista": "Tiro de Gracia",
+   "obra": "Ser Humano!",
+   "puntos": 1.94,
+   "p2026": 0.0,
+   "listas": 3,
+   "posiciones": [
+    2
+   ]
+  },
+  {
+   "clave": "a:ninos del cerro :: lance",
+   "artista": "Niños del Cerro",
+   "obra": "Lance",
+   "puntos": 1.78,
+   "p2026": 0.0,
+   "listas": 4,
+   "posiciones": [
+    14
+   ]
+  },
+  {
+   "clave": "a:los jaivas :: el indio",
+   "artista": "Los Jaivas",
+   "obra": "El indio",
+   "puntos": 1.5,
+   "p2026": 0.0,
+   "listas": 2,
+   "posiciones": [
+    1
+   ]
+  },
+  {
+   "clave": "a:javiera mena :: esquemas juveniles",
+   "artista": "Javiera Mena",
+   "obra": "Esquemas juveniles",
+   "puntos": 1.39,
+   "p2026": 0.0,
+   "listas": 2,
+   "posiciones": [
+    3
+   ]
+  },
+  {
+   "clave": "a:victor jara :: el derecho de vivir en paz",
+   "artista": "Víctor Jara",
+   "obra": "El derecho de vivir en paz",
+   "puntos": 1.22,
+   "p2026": 0.0,
+   "listas": 2,
+   "posiciones": [
+    6
+   ]
+  },
+  {
+   "clave": "a:asia menor :: enola gay",
+   "artista": "Asia Menor",
+   "obra": "Enola Gay",
+   "puntos": 1.0,
+   "p2026": 0.0,
+   "listas": 2,
+   "posiciones": []
+  },
+  {
+   "clave": "a:chini png :: el dia libre de polux",
+   "artista": "Chini.png",
+   "obra": "El día libre de Polux",
+   "puntos": 1.0,
+   "p2026": 0.0,
+   "listas": 2,
+   "posiciones": []
+  },
+  {
+   "clave": "a:electrodomesticos :: viva chile",
+   "artista": "Electrodomésticos",
+   "obra": "¡Viva Chile!",
+   "puntos": 1.0,
+   "p2026": 0.0,
+   "listas": 2,
+   "posiciones": []
+  },
+  {
+   "clave": "a:estoy bien :: apoyo emocional",
+   "artista": "Estoy Bien",
+   "obra": "Apoyo emocional",
+   "puntos": 1.0,
+   "p2026": 0.0,
+   "listas": 2,
+   "posiciones": []
+  },
+  {
+   "clave": "a:mon laferte :: norma",
+   "artista": "Mon Laferte",
+   "obra": "Norma",
+   "puntos": 1.0,
+   "p2026": 0.0,
+   "listas": 2,
+   "posiciones": []
+  },
+  {
+   "clave": "a:nico carreno :: isrs",
+   "artista": "Nico Carreño",
+   "obra": "ISRS",
+   "puntos": 1.0,
+   "p2026": 0.0,
+   "listas": 1,
+   "posiciones": [
+    1
+   ]
+  },
+  {
+   "clave": "a:nicole :: suenos en transito",
+   "artista": "Nicole",
+   "obra": "Sueños en tránsito",
+   "puntos": 1.0,
+   "p2026": 0.0,
+   "listas": 2,
+   "posiciones": []
+  },
+  {
+   "clave": "a:portavoz :: escribo rap con r de revolucion",
+   "artista": "Portavoz",
+   "obra": "Escribo rap con r de revolución",
+   "puntos": 1.0,
+   "p2026": 0.0,
+   "listas": 2,
+   "posiciones": [
+    10
+   ]
+  },
+  {
+   "clave": "a:dolorio|a:los tunantes :: esas mutancias",
+   "artista": "Dolorio / Los Tunantes",
+   "obra": "...Esas Mutancias",
+   "puntos": 0.9,
+   "p2026": 0.0,
+   "listas": 1,
+   "posiciones": [
+    2
+   ]
+  },
+  {
+   "clave": "a:inanna :: converging ages",
+   "artista": "Inanna",
+   "obra": "Converging Ages",
+   "puntos": 0.83,
+   "p2026": 0.0,
+   "listas": 1,
+   "posiciones": [
+    4
+   ]
+  },
+  {
+   "clave": "a:iii punales :: mal de ojo",
+   "artista": "III Puñales",
+   "obra": "Mal de Ojo",
+   "puntos": 0.8,
+   "p2026": 0.0,
+   "listas": 1,
+   "posiciones": [
+    3
+   ]
+  },
+  {
+   "clave": "a:los jaivas :: alturas de machu picchu",
+   "artista": "Los Jaivas",
+   "obra": "Alturas de Machu Picchu",
+   "puntos": 0.78,
+   "p2026": 0.0,
+   "listas": 1,
+   "posiciones": [
+    5
+   ]
+  },
+  {
+   "clave": "a:joaquin fuentes :: quinta temporada",
+   "artista": "Joaquín Fuentes",
+   "obra": "Quinta Temporada",
+   "puntos": 0.7,
+   "p2026": 0.0,
+   "listas": 1,
+   "posiciones": [
+    4
+   ]
+  },
+  {
+   "clave": "a:pitbull :: planet pit",
+   "artista": "Pitbull",
+   "obra": "Planet Pit",
+   "puntos": 0.61,
+   "p2026": 0.0,
+   "listas": 1,
+   "posiciones": [
+    8
+   ]
+  },
+  {
+   "clave": "a:las fuerzas basicas :: todas mis posesiones por un poco mas de tiempo",
+   "artista": "Las Fuerzas Básicas",
+   "obra": "Todas Mis Posesiones por un Poco Más de Tiempo",
+   "puntos": 0.6,
+   "p2026": 0.0,
+   "listas": 1,
+   "posiciones": [
+    5
+   ]
+  },
+  {
+   "clave": "a:los prisioneros :: corazones",
+   "artista": "Los Prisioneros",
+   "obra": "Corazones",
+   "puntos": 0.56,
+   "p2026": 0.0,
+   "listas": 1,
+   "posiciones": [
+    9
+   ]
+  },
+  {
+   "clave": "a:agate flow :: ok maximalist dream",
+   "artista": "Agate Flow",
+   "obra": "Ok, maximalist dream",
+   "puntos": 0.5,
+   "p2026": 0.0,
+   "listas": 1,
+   "posiciones": []
+  },
+  {
+   "clave": "a:agreste :: ruin",
+   "artista": "Agreste",
+   "obra": "Ruín",
+   "puntos": 0.5,
+   "p2026": 0.0,
+   "listas": 1,
+   "posiciones": []
+  },
+  {
+   "clave": "a:aimar :: malo malo",
+   "artista": "Aimar",
+   "obra": "Malo Malo",
+   "puntos": 0.5,
+   "p2026": 0.0,
+   "listas": 1,
+   "posiciones": []
+  },
+  {
+   "clave": "a:alex anwandter :: latinoamericana",
+   "artista": "Alex Anwandter",
+   "obra": "Latinoamericana",
+   "puntos": 0.5,
+   "p2026": 0.0,
+   "listas": 1,
+   "posiciones": []
+  },
+  {
+   "clave": "a:alfilera :: detras de las palabras",
+   "artista": "Alfilera",
+   "obra": "Detrás de las Palabras",
+   "puntos": 0.5,
+   "p2026": 0.0,
+   "listas": 1,
+   "posiciones": []
+  },
+  {
+   "clave": "a:ana tijoux :: vengo",
+   "artista": "Ana Tijoux",
+   "obra": "Vengo",
+   "puntos": 0.5,
+   "p2026": 0.0,
+   "listas": 1,
+   "posiciones": []
+  },
+  {
+   "clave": "a:anatomia de la adversidad :: demo",
+   "artista": "Anatomía de la Adversidad",
+   "obra": "Demo",
+   "puntos": 0.5,
+   "p2026": 0.0,
+   "listas": 1,
+   "posiciones": []
+  },
+  {
+   "clave": "a:aparato raro :: aparato raro",
+   "artista": "Aparato Raro",
+   "obra": "Aparato Raro",
+   "puntos": 0.5,
+   "p2026": 0.0,
+   "listas": 1,
+   "posiciones": []
+  },
+  {
+   "clave": "a:asamblea internacional del fuego :: dialectica negativa",
+   "artista": "Asamblea Internacional del Fuego",
+   "obra": "Dialéctica Negativa",
+   "puntos": 0.5,
+   "p2026": 0.0,
+   "listas": 1,
+   "posiciones": []
+  },
+  {
+   "clave": "a:aterrizaje forzoso :: solo un sueno",
+   "artista": "Aterrizaje Forzoso",
+   "obra": "Solo un sueño",
+   "puntos": 0.5,
+   "p2026": 0.0,
+   "listas": 1,
+   "posiciones": []
+  },
+  {
+   "clave": "a:benjitalkapone :: infraworld v 2",
+   "artista": "Benjitalkapone",
+   "obra": "Infraworld, V.2",
+   "puntos": 0.5,
+   "p2026": 0.0,
+   "listas": 1,
+   "posiciones": []
+  },
+  {
+   "clave": "a:bewitched :: dragonflight",
+   "artista": "Bewitched",
+   "obra": "Dragonflight",
+   "puntos": 0.5,
+   "p2026": 0.0,
+   "listas": 1,
+   "posiciones": []
+  },
+  {
+   "clave": "a:blops :: locomotora",
+   "artista": "Blops",
+   "obra": "Locomotora",
+   "puntos": 0.5,
+   "p2026": 0.0,
+   "listas": 1,
+   "posiciones": []
+  },
+  {
+   "clave": "a:blops :: blops",
+   "artista": "Blops",
+   "obra": "Blops",
+   "puntos": 0.5,
+   "p2026": 0.0,
+   "listas": 1,
+   "posiciones": []
+  },
+  {
+   "clave": "a:bronko yotte :: con eso te digo todo",
+   "artista": "Bronko Yotte",
+   "obra": "Con eso te digo todo",
+   "puntos": 0.5,
+   "p2026": 0.0,
+   "listas": 1,
+   "posiciones": []
+  },
+  {
+   "clave": "a:calambre :: pasos",
+   "artista": "Calambre",
+   "obra": "Pasos",
+   "puntos": 0.5,
+   "p2026": 0.0,
+   "listas": 1,
+   "posiciones": []
+  },
+  {
+   "clave": "a:camila moreno :: mala madre",
+   "artista": "Camila Moreno",
+   "obra": "Mala Madre",
+   "puntos": 0.5,
+   "p2026": 0.0,
+   "listas": 1,
+   "posiciones": []
+  },
+  {
+   "clave": "a:candelabro :: ahora o nunca",
+   "artista": "Candelabro",
+   "obra": "Ahora o Nunca",
+   "puntos": 0.5,
+   "p2026": 0.0,
+   "listas": 1,
+   "posiciones": []
+  },
+  {
+   "clave": "a:cecilia :: cecilia la incomparable",
+   "artista": "Cecilia",
+   "obra": "Cecilia, La Incomparable",
+   "puntos": 0.5,
+   "p2026": 0.0,
+   "listas": 1,
+   "posiciones": []
+  },
+  {
+   "clave": "a:celeste shaw :: cristal",
+   "artista": "Celeste Shaw",
+   "obra": "Cristal",
+   "puntos": 0.5,
+   "p2026": 0.0,
+   "listas": 1,
+   "posiciones": [
+    6
+   ]
+  },
+  {
+   "clave": "a:chancho en piedra :: la dieta de los chancho en piedra",
+   "artista": "Chancho en Piedra",
+   "obra": "La dieta de los Chancho en Piedra",
+   "puntos": 0.5,
+   "p2026": 0.0,
+   "listas": 1,
+   "posiciones": []
+  },
+  {
+   "clave": "a:chicarica :: invierno en la playa",
+   "artista": "chicarica",
+   "obra": "Invierno en la Playa",
+   "puntos": 0.5,
+   "p2026": 0.0,
+   "listas": 1,
+   "posiciones": []
+  },
+  {
+   "clave": "a:chicasovietica :: gemini ii 99 999hz",
+   "artista": "chicasoviética",
+   "obra": "GEMINI II 99.999Hz",
+   "puntos": 0.5,
+   "p2026": 0.0,
+   "listas": 1,
+   "posiciones": []
+  },
+  {
+   "clave": "a:chico trujillo :: combo chilombiana",
+   "artista": "Chico Trujillo",
+   "obra": "Combo Chilombiana",
+   "puntos": 0.5,
+   "p2026": 0.0,
+   "listas": 1,
+   "posiciones": []
+  },
+  {
+   "clave": "a:chini png :: via lo orozco",
+   "artista": "Chini.png",
+   "obra": "★ Vía Lo Orozco ★",
+   "puntos": 0.5,
+   "p2026": 0.0,
+   "listas": 1,
+   "posiciones": []
+  },
+  {
+   "clave": "a:cola de zorro :: el desierto avanza",
+   "artista": "Cola de Zorro",
+   "obra": "El Desierto Avanza",
+   "puntos": 0.5,
+   "p2026": 0.0,
+   "listas": 1,
+   "posiciones": []
+  },
+  {
+   "clave": "a:columpios al suelo :: colores",
+   "artista": "Columpios al Suelo",
+   "obra": "Colores",
+   "puntos": 0.5,
+   "p2026": 0.0,
+   "listas": 1,
+   "posiciones": []
+  },
+  {
+   "clave": "a:como asesinar a felipes :: elipse",
+   "artista": "Como Asesinar a Felipes",
+   "obra": "Elipse",
+   "puntos": 0.5,
+   "p2026": 0.0,
+   "listas": 1,
+   "posiciones": []
+  },
+  {
+   "clave": "a:como asesinar a felipes :: un disparo al centro",
+   "artista": "Como Asesinar a Felipes",
+   "obra": "Un disparo al centro",
+   "puntos": 0.5,
+   "p2026": 0.0,
+   "listas": 1,
+   "posiciones": []
+  },
+  {
+   "clave": "a:con pirazion :: apaga la tele",
+   "artista": "Con$PiRaZión",
+   "obra": "Apaga La Tele",
+   "puntos": 0.5,
+   "p2026": 0.0,
+   "listas": 1,
+   "posiciones": []
+  },
+  {
+   "clave": "a:congreso :: el congreso",
+   "artista": "Congreso",
+   "obra": "El Congreso",
+   "puntos": 0.5,
+   "p2026": 0.0,
+   "listas": 1,
+   "posiciones": []
+  },
+  {
+   "clave": "a:corales :: corales",
+   "artista": "Corales",
+   "obra": "Corales",
+   "puntos": 0.5,
+   "p2026": 0.0,
+   "listas": 1,
+   "posiciones": []
+  },
+  {
+   "clave": "a:cuales i quienes :: manana siempre es tarde",
+   "artista": "Cuáles i Quiénes",
+   "obra": "Mañana Siempre Es Tarde",
+   "puntos": 0.5,
+   "p2026": 0.0,
+   "listas": 1,
+   "posiciones": []
+  },
+  {
+   "clave": "a:demencia local :: analisis de una ensalada surtida",
+   "artista": "Demencia Local",
+   "obra": "Análisis de una Ensalada Surtida",
+   "puntos": 0.5,
+   "p2026": 0.0,
+   "listas": 1,
+   "posiciones": []
+  },
+  {
+   "clave": "a:derechos reservados :: la quinta pata del pescado",
+   "artista": "Derechos Reservados",
+   "obra": "La Quinta Pata del Pescado",
+   "puntos": 0.5,
+   "p2026": 0.0,
+   "listas": 1,
+   "posiciones": []
+  },
+  {
+   "clave": "a:destruyendo autos :: destruyendo autos",
+   "artista": "Destruyendo Autos",
+   "obra": "Destruyendo Autos",
+   "puntos": 0.5,
+   "p2026": 0.0,
+   "listas": 1,
+   "posiciones": []
+  },
+  {
+   "clave": "a:diego lorenzini :: de algo hay que morir",
+   "artista": "Diego Lorenzini",
+   "obra": "De Algo Hay Que Morir",
+   "puntos": 0.5,
+   "p2026": 0.0,
+   "listas": 1,
+   "posiciones": []
+  },
+  {
+   "clave": "a:distancia :: despues del tiempo",
+   "artista": "Distancia",
+   "obra": "Después del Tiempo",
+   "puntos": 0.5,
+   "p2026": 0.0,
+   "listas": 1,
+   "posiciones": []
+  },
+  {
+   "clave": "a:dj daddy yonqui :: emoji unicode beta",
+   "artista": "Dj Daddy Yonqui",
+   "obra": "Emoji Unicode Beta",
+   "puntos": 0.5,
+   "p2026": 0.0,
+   "listas": 1,
+   "posiciones": []
+  },
+  {
+   "clave": "a:dj raff|a:solo di medina :: top ten babylon artistas",
+   "artista": "Dj Raff / Solo Di Medina",
+   "obra": "Top Ten Babylon Artistas",
+   "puntos": 0.5,
+   "p2026": 0.0,
+   "listas": 1,
+   "posiciones": []
+  },
+  {
+   "clave": "a:donato soto :: contra la nostalgia",
+   "artista": "Donato Soto",
+   "obra": "Contra la Nostalgia",
+   "puntos": 0.5,
+   "p2026": 0.0,
+   "listas": 1,
+   "posiciones": []
+  },
+  {
+   "clave": "a:dejenme dormir :: neumonia",
+   "artista": "Déjenme Dormir",
+   "obra": "Neumonía",
+   "puntos": 0.5,
+   "p2026": 0.0,
+   "listas": 1,
+   "posiciones": []
+  },
+  {
+   "clave": "a:ecologist :: reinos y ecorregiones",
+   "artista": "Ecologist",
+   "obra": "Reinos y Ecorregiones",
+   "puntos": 0.5,
+   "p2026": 0.0,
+   "listas": 1,
+   "posiciones": []
+  },
+  {
+   "clave": "a:el negro es la noche :: el jazz impio",
+   "artista": "El Negro es la Noche",
+   "obra": "El Jazz Impío",
+   "puntos": 0.5,
+   "p2026": 0.0,
+   "listas": 1,
+   "posiciones": []
+  },
+  {
+   "clave": "a:ellos tunantes :: esas mutancias",
+   "artista": "Ellos Tunantes",
+   "obra": "Esas Mutancias",
+   "puntos": 0.5,
+   "p2026": 0.0,
+   "listas": 1,
+   "posiciones": []
+  },
+  {
+   "clave": "a:felipe zenteno :: se desvanece",
+   "artista": "Felipe Zenteno",
+   "obra": "Se Desvanece",
+   "puntos": 0.5,
+   "p2026": 0.0,
+   "listas": 1,
+   "posiciones": []
+  },
+  {
+   "clave": "a:frecuencia rebelde :: frecuencia rebelde",
+   "artista": "Frecuencia Rebelde",
+   "obra": "Frecuencia Rebelde",
+   "puntos": 0.5,
+   "p2026": 0.0,
+   "listas": 1,
+   "posiciones": []
+  },
+  {
+   "clave": "a:fuego en cairo :: me siento sola",
+   "artista": "Fuego en Cairo",
+   "obra": "Me Siento Sola",
+   "puntos": 0.5,
+   "p2026": 0.0,
+   "listas": 1,
+   "posiciones": []
+  },
+  {
+   "clave": "a:futnes :: pepe",
+   "artista": "Futnes",
+   "obra": "Pepe",
+   "puntos": 0.5,
+   "p2026": 0.0,
+   "listas": 1,
+   "posiciones": []
+  },
+  {
+   "clave": "a:gondwana :: gondwana",
+   "artista": "Gondwana",
+   "obra": "Gondwana",
+   "puntos": 0.5,
+   "p2026": 0.0,
+   "listas": 1,
+   "posiciones": []
+  },
+  {
+   "clave": "a:gonzalo martinez :: gonzalo martinez homonimo",
+   "artista": "Gonzalo Martínez",
+   "obra": "Gonzalo Martínez (Homónimo)",
+   "puntos": 0.5,
+   "p2026": 0.0,
+   "listas": 1,
+   "posiciones": []
+  },
+  {
+   "clave": "a:habitacion del panico :: habitacion del panico vol 1",
+   "artista": "Habitación del Pánico",
+   "obra": "Habitación del Pánico Vol. 1",
+   "puntos": 0.5,
+   "p2026": 0.0,
+   "listas": 1,
+   "posiciones": []
+  },
+  {
+   "clave": "a:hellish :: the dance of the four elemental serpents",
+   "artista": "Hellish",
+   "obra": "The Dance of the Four Elemental Serpents",
+   "puntos": 0.5,
+   "p2026": 0.0,
+   "listas": 1,
+   "posiciones": []
+  },
+  {
+   "clave": "a:hiperfoco :: el camino siempre estuvo",
+   "artista": "Hiperfoco",
+   "obra": "El Camino Siempre Estuvo",
+   "puntos": 0.5,
+   "p2026": 0.0,
+   "listas": 1,
+   "posiciones": []
+  },
+  {
+   "clave": "a:hordatoj :: entre lo habitual y lo desconocido",
+   "artista": "Hordatoj",
+   "obra": "Entre lo habitual y lo desconocido",
+   "puntos": 0.5,
+   "p2026": 0.0,
+   "listas": 1,
+   "posiciones": []
+  },
+  {
+   "clave": "a:humanotone :: flourishing fall in a grain of sand",
+   "artista": "Humanotone",
+   "obra": "Flourishing Fall in a Grain of Sand",
+   "puntos": 0.5,
+   "p2026": 0.0,
+   "listas": 1,
+   "posiciones": []
+  },
+  {
+   "clave": "a:iii punales :: traducciones",
+   "artista": "III Puñales",
+   "obra": "Traducciones",
+   "puntos": 0.5,
+   "p2026": 0.0,
+   "listas": 1,
+   "posiciones": []
+  },
+  {
+   "clave": "a:inti illimani :: inti illimani",
+   "artista": "Inti-Illimani",
+   "obra": "Inti-Illimani",
+   "puntos": 0.5,
+   "p2026": 0.0,
+   "listas": 1,
+   "posiciones": []
+  },
+  {
+   "clave": "a:javiera|a:los imposibles :: corte en el bosque",
+   "artista": "Javiera / Los Imposibles",
+   "obra": "Corte en el bosque",
+   "puntos": 0.5,
+   "p2026": 0.0,
+   "listas": 1,
+   "posiciones": []
+  },
+  {
+   "clave": "a:javiera electra :: heliade",
+   "artista": "Javiera Electra",
+   "obra": "Heliade",
+   "puntos": 0.5,
+   "p2026": 0.0,
+   "listas": 1,
+   "posiciones": []
+  },
+  {
+   "clave": "a:jonas sanche :: verdades de la voz de la avenida",
+   "artista": "Jonas Sanche",
+   "obra": "Verdades de la Voz de la Avenida",
+   "puntos": 0.5,
+   "p2026": 0.0,
+   "listas": 1,
+   "posiciones": []
+  },
+  {
+   "clave": "a:kollong :: nunca seremos dichosos",
+   "artista": "Kollong",
+   "obra": "Nunca Seremos Dichosos",
+   "puntos": 0.5,
+   "p2026": 0.0,
+   "listas": 1,
+   "posiciones": []
+  },
+  {
+   "clave": "a:kuina :: buenos valores malos modales",
+   "artista": "KUINA",
+   "obra": "Buenos Valores Malos Modales",
+   "puntos": 0.5,
+   "p2026": 0.0,
+   "listas": 1,
+   "posiciones": []
+  },
+  {
+   "clave": "a:la brigida orquesta :: la brigida orquesta",
+   "artista": "La Brígida Orquesta",
+   "obra": "La Brígida Orquesta",
+   "puntos": 0.5,
+   "p2026": 0.0,
+   "listas": 1,
+   "posiciones": []
+  },
+  {
+   "clave": "a:la noche :: amor a la distancia",
+   "artista": "La Noche",
+   "obra": "Amor a la distancia",
+   "puntos": 0.5,
+   "p2026": 0.0,
+   "listas": 1,
+   "posiciones": []
+  },
+  {
+   "clave": "a:la reina morsa :: donde estan las jugueterias",
+   "artista": "La Reina Morsa",
+   "obra": "¿Dónde Están las Jugueterías?",
+   "puntos": 0.5,
+   "p2026": 0.0,
+   "listas": 1,
+   "posiciones": []
+  },
+  {
+   "clave": "a:lechero mon :: entre serio y chistoso",
+   "artista": "Lechero Mon",
+   "obra": "Entre Serio y Chistoso",
+   "puntos": 0.5,
+   "p2026": 0.0,
+   "listas": 1,
+   "posiciones": []
+  },
+  {
+   "clave": "a:leidan :: leidan",
+   "artista": "Leidán",
+   "obra": "Leidan",
+   "puntos": 0.5,
+   "p2026": 0.0,
+   "listas": 1,
+   "posiciones": []
+  },
+  {
+   "clave": "a:lerdo :: royal estampida",
+   "artista": "Lerdo",
+   "obra": "Royal Estampida",
+   "puntos": 0.5,
+   "p2026": 0.0,
+   "listas": 1,
+   "posiciones": []
+  },
+  {
+   "clave": "a:leon :: primera mirada al espiral azul",
+   "artista": "León!",
+   "obra": "Primera mirada al espiral azul",
+   "puntos": 0.5,
+   "p2026": 0.0,
+   "listas": 1,
+   "posiciones": []
+  },
+  {
+   "clave": "a:liricistas :: for life",
+   "artista": "Liricistas",
+   "obra": "For Life",
+   "puntos": 0.5,
+   "p2026": 0.0,
+   "listas": 1,
+   "posiciones": []
+  },
+  {
+   "clave": "a:liricistas :: bon voyage",
+   "artista": "Liricistas",
+   "obra": "Bon Voyage",
+   "puntos": 0.5,
+   "p2026": 0.0,
+   "listas": 1,
+   "posiciones": []
+  },
+  {
+   "clave": "a:lonelyfriendly :: generacion perdia",
+   "artista": "LonelyFriendly",
+   "obra": "Generación Pérdia",
+   "puntos": 0.5,
+   "p2026": 0.0,
+   "listas": 1,
+   "posiciones": []
+  },
+  {
+   "clave": "a:los jaivas :: el volantin",
+   "artista": "Los Jaivas",
+   "obra": "El volantín",
+   "puntos": 0.5,
+   "p2026": 0.0,
+   "listas": 1,
+   "posiciones": []
+  },
+  {
+   "clave": "a:los prisioneros :: pateando piedras",
+   "artista": "Los Prisioneros",
+   "obra": "Pateando piedras",
+   "puntos": 0.5,
+   "p2026": 0.0,
+   "listas": 1,
+   "posiciones": []
+  },
+  {
+   "clave": "a:los tetas :: mama funk",
+   "artista": "Los Tetas",
+   "obra": "Mama Funk",
+   "puntos": 0.5,
+   "p2026": 0.0,
+   "listas": 1,
+   "posiciones": []
+  },
+  {
+   "clave": "a:los tetas :: la medicina",
+   "artista": "Los Tetas",
+   "obra": "La Medicina",
+   "puntos": 0.5,
+   "p2026": 0.0,
+   "listas": 1,
+   "posiciones": []
+  },
+  {
+   "clave": "a:los tres :: fome",
+   "artista": "Los Tres",
+   "obra": "Fome",
+   "puntos": 0.5,
+   "p2026": 0.0,
+   "listas": 1,
+   "posiciones": []
+  },
+  {
+   "clave": "a:los tres :: hazlo usted mismo",
+   "artista": "Los Tres",
+   "obra": "Hazlo usted mismo!",
+   "puntos": 0.5,
+   "p2026": 0.0,
+   "listas": 1,
+   "posiciones": []
+  },
+  {
+   "clave": "a:los angeles negros :: y volvere",
+   "artista": "Los Ángeles Negros",
+   "obra": "Y Volveré",
+   "puntos": 0.5,
+   "p2026": 0.0,
+   "listas": 1,
+   "posiciones": []
+  },
+  {
+   "clave": "a:lucybell :: peces",
+   "artista": "Lucybell",
+   "obra": "Peces",
+   "puntos": 0.5,
+   "p2026": 0.0,
+   "listas": 1,
+   "posiciones": []
+  },
+  {
+   "clave": "a:macha y el bloque depresivo :: macha y el bloque depresivo",
+   "artista": "Macha y el Bloque Depresivo",
+   "obra": "Macha y el Bloque Depresivo",
+   "puntos": 0.5,
+   "p2026": 0.0,
+   "listas": 1,
+   "posiciones": []
+  },
+  {
+   "clave": "a:makiza :: vida salvaje",
+   "artista": "Makiza",
+   "obra": "Vida Salvaje",
+   "puntos": 0.5,
+   "p2026": 0.0,
+   "listas": 1,
+   "posiciones": []
+  },
+  {
+   "clave": "a:mar de grises :: streams inwards",
+   "artista": "Mar de Grises",
+   "obra": "Streams Inwards",
+   "puntos": 0.5,
+   "p2026": 0.0,
+   "listas": 1,
+   "posiciones": []
+  },
+  {
+   "clave": "a:mariana montenegro :: ingravida",
+   "artista": "Mariana Montenegro",
+   "obra": "Ingrávida",
+   "puntos": 0.5,
+   "p2026": 0.0,
+   "listas": 1,
+   "posiciones": []
+  },
+  {
+   "clave": "a:marlon breeze :: le trap iii",
+   "artista": "Marlon Breeze",
+   "obra": "Lé Trap III",
+   "puntos": 0.5,
+   "p2026": 0.0,
+   "listas": 1,
+   "posiciones": []
+  },
+  {
+   "clave": "a:matiah chinaski brous one :: elba surita",
+   "artista": "Matiah Chinaski, Brous One",
+   "obra": "Elba Surita",
+   "puntos": 0.5,
+   "p2026": 0.0,
+   "listas": 1,
+   "posiciones": []
+  },
+  {
+   "clave": "a:mauricio redoles :: redoles lavanda",
+   "artista": "Mauricio Redolés",
+   "obra": "Redolés Lavanda",
+   "puntos": 0.5,
+   "p2026": 0.0,
+   "listas": 1,
+   "posiciones": []
+  },
+  {
+   "clave": "a:maxicat :: ranasonic",
+   "artista": "Maxicat",
+   "obra": "Ranasonic",
+   "puntos": 0.5,
+   "p2026": 0.0,
+   "listas": 1,
+   "posiciones": []
+  },
+  {
+   "clave": "a:mc chileno :: ironias doc",
+   "artista": "MC Chileno",
+   "obra": "Ironías Doc",
+   "puntos": 0.5,
+   "p2026": 0.0,
+   "listas": 1,
+   "posiciones": []
+  },
+  {
+   "clave": "a:mi nueva banda favorita :: mi nueva banda favorita",
+   "artista": "Mi Nueva Banda Favorita",
+   "obra": "Mi Nueva Banda Favorita",
+   "puntos": 0.5,
+   "p2026": 0.0,
+   "listas": 1,
+   "posiciones": []
+  },
+  {
+   "clave": "a:mic aberracion :: macana brotherz vol 1 2",
+   "artista": "Mic Aberración",
+   "obra": "Macana Brotherz Vol. 1 & 2",
+   "puntos": 0.5,
+   "p2026": 0.0,
+   "listas": 1,
+   "posiciones": []
+  },
+  {
+   "clave": "a:misfitz :: 2",
+   "artista": "MISFITZ",
+   "obra": "2",
+   "puntos": 0.5,
+   "p2026": 0.0,
+   "listas": 1,
+   "posiciones": []
+  },
+  {
+   "clave": "a:nnandogarcia :: piruetas",
+   "artista": "Nando García",
+   "obra": "Piruetas",
+   "puntos": 0.5,
+   "p2026": 0.0,
+   "listas": 1,
+   "posiciones": []
+  },
+  {
+   "clave": "a:narval orquesta :: botones",
+   "artista": "Narval Orquesta",
+   "obra": "Botones",
+   "puntos": 0.5,
+   "p2026": 0.0,
+   "listas": 1,
+   "posiciones": []
+  },
+  {
+   "clave": "a:natisu :: hay un fuego",
+   "artista": "Natisú",
+   "obra": "Hay un Fuego",
+   "puntos": 0.5,
+   "p2026": 0.0,
+   "listas": 1,
+   "posiciones": []
+  },
+  {
+   "clave": "a:nicolicio :: el embalse",
+   "artista": "Nicolicio",
+   "obra": "El Embalse",
+   "puntos": 0.5,
+   "p2026": 0.0,
+   "listas": 1,
+   "posiciones": []
+  },
+  {
+   "clave": "a:ninos del cerro :: suave pendiente",
+   "artista": "Niños del Cerro",
+   "obra": "Suave Pendiente",
+   "puntos": 0.5,
+   "p2026": 0.0,
+   "listas": 1,
+   "posiciones": []
+  },
+  {
+   "clave": "a:nosecuenta :: hotel olvide",
+   "artista": "Nosecuenta",
+   "obra": "Hotel Olvidé",
+   "puntos": 0.5,
+   "p2026": 0.0,
+   "listas": 1,
+   "posiciones": []
+  },
+  {
+   "clave": "a:pablo vostok :: ablacion",
+   "artista": "Pablo Vostok",
+   "obra": "Ablación",
+   "puntos": 0.5,
+   "p2026": 0.0,
+   "listas": 1,
+   "posiciones": []
+  },
+  {
+   "clave": "a:phuyu y la fantasma :: decimas de",
+   "artista": "Phuyu y la Fantasma",
+   "obra": "Décimas de...",
+   "puntos": 0.5,
+   "p2026": 0.0,
+   "listas": 1,
+   "posiciones": []
+  },
+  {
+   "clave": "a:prehistoricos :: la orquesta oculta",
+   "artista": "Prehistóricos",
+   "obra": "La Orquesta Oculta",
+   "puntos": 0.5,
+   "p2026": 0.0,
+   "listas": 1,
+   "posiciones": []
+  },
+  {
+   "clave": "a:princesa alba :: besitos cuidate",
+   "artista": "Princesa Alba",
+   "obra": "Besitos, Cuídate",
+   "puntos": 0.5,
+   "p2026": 0.0,
+   "listas": 1,
+   "posiciones": []
+  },
+  {
+   "clave": "a:quilapayun :: cantata de santa maria de iquique",
+   "artista": "Quilapayún",
+   "obra": "Cantata de Santa María de Iquique",
+   "puntos": 0.5,
+   "p2026": 0.0,
+   "listas": 1,
+   "posiciones": []
+  },
+  {
+   "clave": "a:revolte :: sintoma",
+   "artista": "Revolte",
+   "obra": "Síntoma",
+   "puntos": 0.5,
+   "p2026": 0.0,
+   "listas": 1,
+   "posiciones": []
+  },
+  {
+   "clave": "a:ricardo villalobos :: alcachofa",
+   "artista": "Ricardo Villalobos",
+   "obra": "Alcachofa",
+   "puntos": 0.5,
+   "p2026": 0.0,
+   "listas": 1,
+   "posiciones": []
+  },
+  {
+   "clave": "a:ripio :: recuerdos",
+   "artista": "Ripio",
+   "obra": "recuerdos",
+   "puntos": 0.5,
+   "p2026": 0.0,
+   "listas": 1,
+   "posiciones": []
+  },
+  {
+   "clave": "a:rosario alfonso :: de canciones tristes y otras sutilezas",
+   "artista": "Rosario Alfonso",
+   "obra": "De Canciones Tristes y Otras Sutilezas",
+   "puntos": 0.5,
+   "p2026": 0.0,
+   "listas": 1,
+   "posiciones": []
+  },
+  {
+   "clave": "a:rosario alfonso :: como enamorarse con el corazon partio",
+   "artista": "Rosario Alfonso",
+   "obra": "Cómo Enamorarse con el Corazón Partío",
+   "puntos": 0.5,
+   "p2026": 0.0,
+   "listas": 1,
+   "posiciones": []
+  },
+  {
+   "clave": "a:sadism :: deadline sequences",
+   "artista": "Sadism",
+   "obra": "Deadline Sequences",
+   "puntos": 0.5,
+   "p2026": 0.0,
+   "listas": 1,
+   "posiciones": []
+  },
+  {
+   "clave": "a:sastre y apache :: acta primera",
+   "artista": "Sastre y Apache",
+   "obra": "Acta Primera",
+   "puntos": 0.5,
+   "p2026": 0.0,
+   "listas": 1,
+   "posiciones": []
+  },
+  {
+   "clave": "a:sinaka :: el nuevo sonido",
+   "artista": "SINAKA",
+   "obra": "EL NUEVO SONIDO",
+   "puntos": 0.5,
+   "p2026": 0.0,
+   "listas": 1,
+   "posiciones": []
+  },
+  {
+   "clave": "a:siniestra pandora :: elegia",
+   "artista": "Siniestra Pandora",
+   "obra": "Elegía",
+   "puntos": 0.5,
+   "p2026": 0.0,
+   "listas": 1,
+   "posiciones": []
+  },
+  {
+   "clave": "a:somnis :: aerogelia",
+   "artista": "Somnis",
+   "obra": "Aerogelia",
+   "puntos": 0.5,
+   "p2026": 0.0,
+   "listas": 1,
+   "posiciones": []
+  },
+  {
+   "clave": "a:specific momentific :: specific momentific",
+   "artista": "Specific Momentific",
+   "obra": "Specific Momentific",
+   "puntos": 0.5,
+   "p2026": 0.0,
+   "listas": 1,
+   "posiciones": []
+  },
+  {
+   "clave": "a:suaave :: des balance",
+   "artista": "suaave",
+   "obra": "des/balance",
+   "puntos": 0.5,
+   "p2026": 0.0,
+   "listas": 1,
+   "posiciones": []
+  },
+  {
+   "clave": "a:subir en busca del aire|a:teoria de un sueno muerto :: slipt homonimo",
+   "artista": "Subir en Busca del Aire / Teoría de un Sueño Muerto",
+   "obra": "Slipt Homónimo",
+   "puntos": 0.5,
+   "p2026": 0.0,
+   "listas": 1,
+   "posiciones": []
+  },
+  {
+   "clave": "a:t3r4t0m4 :: nostalgia trizada",
+   "artista": "T3r4t0m4",
+   "obra": "Nostalgia Trizada",
+   "puntos": 0.5,
+   "p2026": 0.0,
+   "listas": 1,
+   "posiciones": []
+  },
+  {
+   "clave": "a:team mekano :: team mekano fm",
+   "artista": "Team Mekano",
+   "obra": "Team Mekano FM",
+   "puntos": 0.5,
+   "p2026": 0.0,
+   "listas": 1,
+   "posiciones": []
+  },
+  {
+   "clave": "a:trovadores tales :: dinero sangre",
+   "artista": "Trovadores Tales",
+   "obra": "Dinero & Sangre",
+   "puntos": 0.5,
+   "p2026": 0.0,
+   "listas": 1,
+   "posiciones": []
+  },
+  {
+   "clave": "a:tus amigos nuevo :: triunfo moral",
+   "artista": "Tus Amigos Nuevo",
+   "obra": "Triunfo Moral",
+   "puntos": 0.5,
+   "p2026": 0.0,
+   "listas": 1,
+   "posiciones": []
+  },
+  {
+   "clave": "a:uaral :: sounds of pain",
+   "artista": "Uaral",
+   "obra": "Sounds of Pain...",
+   "puntos": 0.5,
+   "p2026": 0.0,
+   "listas": 1,
+   "posiciones": []
+  },
+  {
+   "clave": "a:unaussprechlichen kulten :: keziah lilith medea",
+   "artista": "Unaussprechlichen Kulten",
+   "obra": "Keziah Lilith Medea",
+   "puntos": 0.5,
+   "p2026": 0.0,
+   "listas": 1,
+   "posiciones": []
+  },
+  {
+   "clave": "a:upa :: upa",
+   "artista": "Upa!",
+   "obra": "Upa!",
+   "puntos": 0.5,
+   "p2026": 0.0,
+   "listas": 1,
+   "posiciones": []
+  },
+  {
+   "clave": "a:utopiko metafora mft :: looplife",
+   "artista": "Utopiko, Metafora MFT",
+   "obra": "Looplife",
+   "puntos": 0.5,
+   "p2026": 0.0,
+   "listas": 1,
+   "posiciones": []
+  },
+  {
+   "clave": "a:valesuchi :: futuro cercano",
+   "artista": "Valesuchi",
+   "obra": "Futuro Cercano",
+   "puntos": 0.5,
+   "p2026": 0.0,
+   "listas": 1,
+   "posiciones": []
+  },
+  {
+   "clave": "a:viena :: viena",
+   "artista": "Viena",
+   "obra": "Viena",
+   "puntos": 0.5,
+   "p2026": 0.0,
+   "listas": 1,
+   "posiciones": []
+  },
+  {
+   "clave": "a:violentistas de siempre :: malmenor",
+   "artista": "Violentistas de Siempre",
+   "obra": "Malmenor",
+   "puntos": 0.5,
+   "p2026": 0.0,
+   "listas": 1,
+   "posiciones": []
+  },
+  {
+   "clave": "a:wina :: anzuelo",
+   "artista": "Wiña",
+   "obra": "Anzuelo",
+   "puntos": 0.5,
+   "p2026": 0.0,
+   "listas": 1,
+   "posiciones": []
+  },
+  {
+   "clave": "a:y vicente :: dejar partir",
+   "artista": "Y Vicente",
+   "obra": "Dejar Partir",
+   "puntos": 0.5,
+   "p2026": 0.0,
+   "listas": 1,
+   "posiciones": []
+  },
+  {
+   "clave": "a:young cister :: 96",
+   "artista": "Young Cister",
+   "obra": "96",
+   "puntos": 0.5,
+   "p2026": 0.0,
+   "listas": 1,
+   "posiciones": []
+  },
+  {
+   "clave": "a:los tres :: los tres",
+   "artista": "Los Tres",
+   "obra": "Los Tres",
+   "puntos": 0.44,
+   "p2026": 0.0,
+   "listas": 1,
+   "posiciones": [
+    11
+   ]
+  },
+  {
+   "clave": "a:zorbas crisol :: wina",
+   "artista": "Zorbas Crisol",
+   "obra": "Wiña",
+   "puntos": 0.4,
+   "p2026": 0.0,
+   "listas": 1,
+   "posiciones": [
+    7
+   ]
+  },
+  {
+   "clave": "a:violeta parra :: las ultimas composiciones de violeta parra",
+   "artista": "Violeta Parra",
+   "obra": "Las últimas composiciones de Violeta Parra",
+   "puntos": 0.39,
+   "p2026": 0.0,
+   "listas": 1,
+   "posiciones": [
+    12
+   ]
+  },
+  {
+   "clave": "a:makiza :: aerolineas makiza",
+   "artista": "Makiza",
+   "obra": "Aerolíneas Makiza",
+   "puntos": 0.33,
+   "p2026": 0.0,
+   "listas": 1,
+   "posiciones": [
+    13
+   ]
+  },
+  {
+   "clave": "a:scott y los pelmazos :: scotty tape 01",
+   "artista": "Scott y Los Pelmazos",
+   "obra": "Scotty Tape 01",
+   "puntos": 0.3,
+   "p2026": 0.0,
+   "listas": 1,
+   "posiciones": [
+    8
+   ]
+  },
+  {
+   "clave": "a:pablo vostok :: autorretrato de un ave rapaz",
+   "artista": "Pablo Vostok",
+   "obra": "Autorretrato de un Ave Rapaz",
+   "puntos": 0.2,
+   "p2026": 0.0,
+   "listas": 1,
+   "posiciones": [
+    9
+   ]
+  },
+  {
+   "clave": "a:los tres :: la espada y la pared",
+   "artista": "Los Tres",
+   "obra": "La espada y la pared",
+   "puntos": 0.17,
+   "p2026": 0.0,
+   "listas": 1,
+   "posiciones": [
+    16
+   ]
+  },
+  {
+   "clave": "a:la floripondio :: dime que pasa",
+   "artista": "La Floripondio",
+   "obra": "Dime qué pasa",
+   "puntos": 0.11,
+   "p2026": 0.0,
+   "listas": 1,
+   "posiciones": [
+    17
+   ]
+  },
+  {
+   "clave": "a:inundaremos :: esto lo hice sin querer",
+   "artista": "Inundaremos",
+   "obra": "Esto lo hice sin querer",
+   "puntos": 0.1,
+   "p2026": 0.0,
+   "listas": 1,
+   "posiciones": [
+    10
+   ]
+  },
+  {
+   "clave": "a:victor jara :: la poblacion",
+   "artista": "Víctor Jara",
+   "obra": "La Población",
+   "puntos": 0.06,
+   "p2026": 0.0,
+   "listas": 1,
+   "posiciones": [
+    18
+   ]
+  }
+ ],
+ "artistas": [
+  {
+   "artista_id": "a:hesse kassel",
+   "artista": "Hesse Kassel",
+   "puntos": 17.11,
+   "p2026": 16.61,
+   "listas": 27
+  },
+  {
+   "artista_id": "a:teodio teodio",
+   "artista": "Teodioteodio",
+   "puntos": 13.29,
+   "p2026": 13.29,
+   "listas": 21
+  },
+  {
+   "artista_id": "a:inundaremos",
+   "artista": "Inundaremos",
+   "puntos": 13.32,
+   "p2026": 13.22,
+   "listas": 21
+  },
+  {
+   "artista_id": "a:maria y los templos",
+   "artista": "María y Los Templos",
+   "puntos": 11.28,
+   "p2026": 11.28,
+   "listas": 16
+  },
+  {
+   "artista_id": "a:asia menor",
+   "artista": "Asia Menor",
+   "puntos": 11.11,
+   "p2026": 11.11,
+   "listas": 22
+  },
+  {
+   "artista_id": "a:akribb",
+   "artista": "Akriila",
+   "puntos": 10.78,
+   "p2026": 10.78,
+   "listas": 17
+  },
+  {
+   "artista_id": "a:phuyu y la fantasma",
+   "artista": "Phuyu y la Fantasma",
+   "puntos": 8.92,
+   "p2026": 8.92,
+   "listas": 14
+  },
+  {
+   "artista_id": "a:estoy bien",
+   "artista": "Estoy Bien",
+   "puntos": 8.09,
+   "p2026": 8.09,
+   "listas": 15
+  },
+  {
+   "artista_id": "a:mon laferte",
+   "artista": "Mon Laferte",
+   "puntos": 8.47,
+   "p2026": 7.98,
+   "listas": 14
+  },
+  {
+   "artista_id": "a:camara chilena de la destruccion|a:la estrategia del caracol",
+   "artista": "Cámara Chilena de la Destrucción / La Estrategia del Caracol",
+   "puntos": 7.64,
+   "p2026": 7.64,
+   "listas": 12
+  },
+  {
+   "artista_id": "a:nnandogarcia",
+   "artista": "Nando García",
+   "puntos": 7.52,
+   "p2026": 7.02,
+   "listas": 13
+  },
+  {
+   "artista_id": "a:ninos del cerro",
+   "artista": "Niños del Cerro",
+   "puntos": 6.57,
+   "p2026": 6.07,
+   "listas": 14
+  },
+  {
+   "artista_id": "a:francisca valenzuela",
+   "artista": "Francisca Valenzuela",
+   "puntos": 5.22,
+   "p2026": 5.22,
+   "listas": 9
+  },
+  {
+   "artista_id": "a:rocedemente",
+   "artista": "Roce de Mente",
+   "puntos": 4.82,
+   "p2026": 4.82,
+   "listas": 8
+  },
+  {
+   "artista_id": "a:antonias",
+   "artista": "Anttonias",
+   "puntos": 4.7,
+   "p2026": 4.7,
+   "listas": 9
+  },
+  {
+   "artista_id": "a:fosfenos",
+   "artista": "Fosfenos",
+   "puntos": 4.67,
+   "p2026": 4.67,
+   "listas": 8
+  },
+  {
+   "artista_id": "a:los tres",
+   "artista": "Los Tres",
+   "puntos": 4.49,
+   "p2026": 4.49,
+   "listas": 10
+  },
+  {
+   "artista_id": "a:columpios al suelo",
+   "artista": "Columpios al Suelo",
+   "puntos": 4.39,
+   "p2026": 4.39,
+   "listas": 10
+  },
+  {
+   "artista_id": "a:yambo",
+   "artista": "Yambo",
+   "puntos": 4.3,
+   "p2026": 4.3,
+   "listas": 9
+  },
+  {
+   "artista_id": "a:cuando el problema no existe",
+   "artista": "Cuando el Problema No Existe",
+   "puntos": 4.26,
+   "p2026": 4.26,
+   "listas": 8
+  },
+  {
+   "artista_id": "a:candelabro",
+   "artista": "Candelabro",
+   "puntos": 4.57,
+   "p2026": 4.07,
+   "listas": 8
+  },
+  {
+   "artista_id": "a:catalina y las bordonas de oro",
+   "artista": "Catalina y las Bordonas de Oro",
+   "puntos": 4.01,
+   "p2026": 4.01,
+   "listas": 7
+  },
+  {
+   "artista_id": "a:melissa aldana",
+   "artista": "Melissa Aldana",
+   "puntos": 3.89,
+   "p2026": 3.89,
+   "listas": 6
+  },
+  {
+   "artista_id": "a:occiso",
+   "artista": "Occiso",
+   "puntos": 3.85,
+   "p2026": 3.85,
+   "listas": 7
+  },
+  {
+   "artista_id": "a:abelocain",
+   "artista": "Abelocaín",
+   "puntos": 3.72,
+   "p2026": 3.72,
+   "listas": 6
+  },
+  {
+   "artista_id": "a:como asesinar a felipes",
+   "artista": "Como Asesinar a Felipes",
+   "puntos": 4.71,
+   "p2026": 3.71,
+   "listas": 11
+  },
+  {
+   "artista_id": "a:el se quemara",
+   "artista": "Él Se Quemará",
+   "puntos": 3.3,
+   "p2026": 3.3,
+   "listas": 6
+  },
+  {
+   "artista_id": "a:adelaida",
+   "artista": "Adelaida",
+   "puntos": 3.13,
+   "p2026": 3.13,
+   "listas": 6
+  },
+  {
+   "artista_id": "a:macha y el bloque depresivo",
+   "artista": "Macha y el Bloque Depresivo",
+   "puntos": 3.1,
+   "p2026": 3.1,
+   "listas": 6
+  },
+  {
+   "artista_id": "a:renatto olivares",
+   "artista": "Renatto Olivares",
+   "puntos": 2.94,
+   "p2026": 2.94,
+   "listas": 5
+  },
+  {
+   "artista_id": "a:scott y los pelmazos",
+   "artista": "Scott y Los Pelmazos",
+   "puntos": 3.23,
+   "p2026": 2.93,
+   "listas": 6
+  },
+  {
+   "artista_id": "a:el sueno de alicia|a:mecanismo de defensa",
+   "artista": "El Sueño de Alicia / Mecanismo de Defensa",
+   "puntos": 2.69,
+   "p2026": 2.69,
+   "listas": 6
+  },
+  {
+   "artista_id": "a:comedor",
+   "artista": "Comedor",
+   "puntos": 2.6,
+   "p2026": 2.6,
+   "listas": 6
+  },
+  {
+   "artista_id": "a:a favor del loco",
+   "artista": "A Favor del Loco",
+   "puntos": 2.28,
+   "p2026": 2.28,
+   "listas": 4
+  },
+  {
+   "artista_id": "a:legamo",
+   "artista": "Légamo",
+   "puntos": 2.28,
+   "p2026": 2.28,
+   "listas": 4
+  },
+  {
+   "artista_id": "a:allegro",
+   "artista": "Allegro",
+   "puntos": 2.27,
+   "p2026": 2.27,
+   "listas": 3
+  },
+  {
+   "artista_id": "a:gomitas acidas",
+   "artista": "gomitas ácidas",
+   "puntos": 2.21,
+   "p2026": 2.21,
+   "listas": 4
+  },
+  {
+   "artista_id": "a:critical defiance",
+   "artista": "Critical Defiance",
+   "puntos": 2.2,
+   "p2026": 2.2,
+   "listas": 4
+  },
+  {
+   "artista_id": "a:el fruto del ruido",
+   "artista": "El Fruto del Ruido",
+   "puntos": 2.19,
+   "p2026": 2.19,
+   "listas": 5
+  },
+  {
+   "artista_id": "a:chercan",
+   "artista": "Chercán",
+   "puntos": 2.16,
+   "p2026": 2.16,
+   "listas": 5
+  },
+  {
+   "artista_id": "a:dejenme dormir",
+   "artista": "Déjenme Dormir",
+   "puntos": 2.1,
+   "p2026": 2.1,
+   "listas": 4
+  },
+  {
+   "artista_id": "a:shogun",
+   "artista": "Shogun",
+   "puntos": 2.03,
+   "p2026": 2.03,
+   "listas": 5
+  },
+  {
+   "artista_id": "a:f600 y leonino",
+   "artista": "F600 y Leonino",
+   "puntos": 2.01,
+   "p2026": 2.01,
+   "listas": 3
+  },
+  {
+   "artista_id": "a:monitos chinos",
+   "artista": "Monitos Chinos",
+   "puntos": 2.0,
+   "p2026": 2.0,
+   "listas": 4
+  },
+  {
+   "artista_id": "a:kidd voodoo",
+   "artista": "Kidd Voodoo",
+   "puntos": 1.91,
+   "p2026": 1.91,
+   "listas": 5
+  },
+  {
+   "artista_id": "a:delambres",
+   "artista": "Delambres",
+   "puntos": 1.89,
+   "p2026": 1.89,
+   "listas": 3
+  },
+  {
+   "artista_id": "a:cualmarcelo",
+   "artista": "Cualmarcelo",
+   "puntos": 1.83,
+   "p2026": 1.83,
+   "listas": 4
+  },
+  {
+   "artista_id": "a:serial",
+   "artista": "Serial",
+   "puntos": 1.83,
+   "p2026": 1.83,
+   "listas": 3
+  },
+  {
+   "artista_id": "a:ania ivania",
+   "artista": "Ania Ivania",
+   "puntos": 1.77,
+   "p2026": 1.77,
+   "listas": 4
+  },
+  {
+   "artista_id": "a:benjamin walker",
+   "artista": "Benjamín Walker",
+   "puntos": 1.77,
+   "p2026": 1.77,
+   "listas": 3
+  },
+  {
+   "artista_id": "a:mono guitarra",
+   "artista": "Mono Guitarra",
+   "puntos": 1.77,
+   "p2026": 1.77,
+   "listas": 5
+  },
+  {
+   "artista_id": "a:iii punales",
+   "artista": "III Puñales",
+   "puntos": 2.48,
+   "p2026": 1.68,
+   "listas": 2
+  },
+  {
+   "artista_id": "a:tori inu",
+   "artista": "tori inu",
+   "puntos": 1.66,
+   "p2026": 1.66,
+   "listas": 2
+  },
+  {
+   "artista_id": "a:trazo elina",
+   "artista": "trazo elina",
+   "puntos": 1.63,
+   "p2026": 1.63,
+   "listas": 3
+  },
+  {
+   "artista_id": "a:congelador",
+   "artista": "Congelador",
+   "puntos": 1.58,
+   "p2026": 1.58,
+   "listas": 3
+  },
+  {
+   "artista_id": "a:gepe",
+   "artista": "Gepe",
+   "puntos": 1.58,
+   "p2026": 1.58,
+   "listas": 5
+  },
+  {
+   "artista_id": "a:los jaivas",
+   "artista": "Los Jaivas",
+   "puntos": 2.0,
+   "p2026": 1.5,
+   "listas": 3
+  },
+  {
+   "artista_id": "a:la brigida orquesta",
+   "artista": "La Brígida Orquesta",
+   "puntos": 1.5,
+   "p2026": 1.5,
+   "listas": 3
+  },
+  {
+   "artista_id": "a:mora lucay",
+   "artista": "Mora Lucay",
+   "puntos": 1.5,
+   "p2026": 1.5,
+   "listas": 3
+  },
+  {
+   "artista_id": "a:asakusa mon amour",
+   "artista": "Asakusa, Mon Amour",
+   "puntos": 1.49,
+   "p2026": 1.49,
+   "listas": 5
+  },
+  {
+   "artista_id": "a:blum|a:destruyendo autos",
+   "artista": "blum / Destruyendo Autos",
+   "puntos": 1.48,
+   "p2026": 1.48,
+   "listas": 3
+  },
+  {
+   "artista_id": "a:anis",
+   "artista": "Anis",
+   "puntos": 1.45,
+   "p2026": 1.45,
+   "listas": 4
+  },
+  {
+   "artista_id": "a:estela rios",
+   "artista": "Estela Ríos",
+   "puntos": 1.45,
+   "p2026": 1.45,
+   "listas": 4
+  },
+  {
+   "artista_id": "a:j18",
+   "artista": "J18",
+   "puntos": 1.45,
+   "p2026": 1.45,
+   "listas": 2
+  },
+  {
+   "artista_id": "a:tiro de gracia",
+   "artista": "Tiro de Gracia",
+   "puntos": 1.94,
+   "p2026": 1.44,
+   "listas": 3
+  },
+  {
+   "artista_id": "a:javiera mena",
+   "artista": "Javiera Mena",
+   "puntos": 1.39,
+   "p2026": 1.39,
+   "listas": 2
+  },
+  {
+   "artista_id": "a:rubio",
+   "artista": "Rubio",
+   "puntos": 1.38,
+   "p2026": 1.38,
+   "listas": 3
+  },
+  {
+   "artista_id": "a:congreso",
+   "artista": "Congreso",
+   "puntos": 1.37,
+   "p2026": 1.37,
+   "listas": 4
+  },
+  {
+   "artista_id": "a:conejo esquizoide",
+   "artista": "Conejo Esquizoide",
+   "puntos": 1.36,
+   "p2026": 1.36,
+   "listas": 3
+  },
+  {
+   "artista_id": "a:overtoun",
+   "artista": "Overtoun",
+   "puntos": 1.34,
+   "p2026": 1.34,
+   "listas": 3
+  },
+  {
+   "artista_id": "a:coclea",
+   "artista": "Cóclea",
+   "puntos": 1.83,
+   "p2026": 1.33,
+   "listas": 3
+  },
+  {
+   "artista_id": "a:asi me dicen",
+   "artista": "Así me dicen",
+   "puntos": 1.31,
+   "p2026": 1.31,
+   "listas": 4
+  },
+  {
+   "artista_id": "a:solace",
+   "artista": "solace.",
+   "puntos": 1.3,
+   "p2026": 1.3,
+   "listas": 2
+  },
+  {
+   "artista_id": "a:deprisa",
+   "artista": "Deprisa",
+   "puntos": 1.23,
+   "p2026": 1.23,
+   "listas": 4
+  },
+  {
+   "artista_id": "a:ana tijoux|a:dj dacel",
+   "artista": "Ana Tijoux / DJ Dacel",
+   "puntos": 1.22,
+   "p2026": 1.22,
+   "listas": 2
+  },
+  {
+   "artista_id": "a:ceci",
+   "artista": "Ceci",
+   "puntos": 1.22,
+   "p2026": 1.22,
+   "listas": 2
+  },
+  {
+   "artista_id": "a:kolinda",
+   "artista": "Kolinda",
+   "puntos": 1.22,
+   "p2026": 1.22,
+   "listas": 3
+  },
+  {
+   "artista_id": "a:victor jara",
+   "artista": "Víctor Jara",
+   "puntos": 1.22,
+   "p2026": 1.22,
+   "listas": 2
+  },
+  {
+   "artista_id": "a:xartinreligion",
+   "artista": "Xartinreligion",
+   "puntos": 1.22,
+   "p2026": 1.22,
+   "listas": 2
+  },
+  {
+   "artista_id": "a:ritorito|a:stevie laflama",
+   "artista": "Ritorito / Stevie Laflama",
+   "puntos": 1.19,
+   "p2026": 1.19,
+   "listas": 3
+  },
+  {
+   "artista_id": "a:nino symbol ohhh",
+   "artista": "Niño Symbol Ohhh!",
+   "puntos": 1.13,
+   "p2026": 1.13,
+   "listas": 3
+  },
+  {
+   "artista_id": "a:chini png",
+   "artista": "Chini.png",
+   "puntos": 1.6,
+   "p2026": 1.1,
+   "listas": 4
+  },
+  {
+   "artista_id": "a:camara chilena de la destruccion",
+   "artista": "Cámara Chilena de la Destrucción",
+   "puntos": 1.1,
+   "p2026": 1.1,
+   "listas": 2
+  },
+  {
+   "artista_id": "a:demio",
+   "artista": "Demio",
+   "puntos": 1.1,
+   "p2026": 1.1,
+   "listas": 2
+  },
+  {
+   "artista_id": "a:los prisioneros",
+   "artista": "Los Prisioneros",
+   "puntos": 1.06,
+   "p2026": 1.06,
+   "listas": 2
+  },
+  {
+   "artista_id": "a:perolaqeriatanto",
+   "artista": "perolaqeriatanto",
+   "puntos": 1.04,
+   "p2026": 1.04,
+   "listas": 3
+  },
+  {
+   "artista_id": "a:segunda mordida",
+   "artista": "Segunda Mordida",
+   "puntos": 1.5,
+   "p2026": 1.0,
+   "listas": 3
+  },
+  {
+   "artista_id": "a:aisles",
+   "artista": "Aisles",
+   "puntos": 1.0,
+   "p2026": 1.0,
+   "listas": 2
+  },
+  {
+   "artista_id": "a:eli y los diamantes perdidos",
+   "artista": "Eli y los Diamantes Perdidos",
+   "puntos": 1.0,
+   "p2026": 1.0,
+   "listas": 2
+  },
+  {
+   "artista_id": "a:exeqkiel",
+   "artista": "Exeqkiel",
+   "puntos": 1.0,
+   "p2026": 1.0,
+   "listas": 1
+  },
+  {
+   "artista_id": "a:flequillo punk",
+   "artista": "Flequillo Punk",
+   "puntos": 1.0,
+   "p2026": 1.0,
+   "listas": 1
+  },
+  {
+   "artista_id": "a:frucola frappe",
+   "artista": "Frucola Frappé",
+   "puntos": 1.0,
+   "p2026": 1.0,
+   "listas": 2
+  },
+  {
+   "artista_id": "a:gabriela arcos",
+   "artista": "GABRIELA ARCOS",
+   "puntos": 1.0,
+   "p2026": 1.0,
+   "listas": 2
+  },
+  {
+   "artista_id": "a:hateclash",
+   "artista": "Hateclash",
+   "puntos": 1.0,
+   "p2026": 1.0,
+   "listas": 2
+  },
+  {
+   "artista_id": "a:lupe",
+   "artista": "Lupe",
+   "puntos": 1.0,
+   "p2026": 1.0,
+   "listas": 1
+  },
+  {
+   "artista_id": "a:mig 21",
+   "artista": "MIG-21",
+   "puntos": 1.0,
+   "p2026": 1.0,
+   "listas": 2
+  },
+  {
+   "artista_id": "a:rod roche",
+   "artista": "Rod Roche",
+   "puntos": 1.0,
+   "p2026": 1.0,
+   "listas": 1
+  },
+  {
+   "artista_id": "a:rotten tomb",
+   "artista": "Rotten Tomb",
+   "puntos": 1.0,
+   "p2026": 1.0,
+   "listas": 2
+  },
+  {
+   "artista_id": "a:silabario",
+   "artista": "Silabario",
+   "puntos": 1.0,
+   "p2026": 1.0,
+   "listas": 2
+  },
+  {
+   "artista_id": "a:slowkiss",
+   "artista": "Slowkiss",
+   "puntos": 1.0,
+   "p2026": 1.0,
+   "listas": 2
+  },
+  {
+   "artista_id": "a:todos mis amigos estan tristes",
+   "artista": "Todos Mis Amigos Están Tristes",
+   "puntos": 1.0,
+   "p2026": 1.0,
+   "listas": 2
+  },
+  {
+   "artista_id": "a:yerko urra",
+   "artista": "Yerko Urra",
+   "puntos": 1.0,
+   "p2026": 1.0,
+   "listas": 1
+  },
+  {
+   "artista_id": "a:fother muckers",
+   "artista": "Fother Muckers",
+   "puntos": 0.96,
+   "p2026": 0.96,
+   "listas": 4
+  },
+  {
+   "artista_id": "a:el sonido",
+   "artista": "El Sonido",
+   "puntos": 0.94,
+   "p2026": 0.94,
+   "listas": 3
+  },
+  {
+   "artista_id": "a:juanalf",
+   "artista": "Juanalf",
+   "puntos": 0.94,
+   "p2026": 0.94,
+   "listas": 3
+  },
+  {
+   "artista_id": "a:taumatauma",
+   "artista": "TaumaTauma",
+   "puntos": 0.94,
+   "p2026": 0.94,
+   "listas": 1
+  },
+  {
+   "artista_id": "a:fameh",
+   "artista": "Fameh",
+   "puntos": 0.91,
+   "p2026": 0.91,
+   "listas": 1
+  },
+  {
+   "artista_id": "a:sly hop",
+   "artista": "sly_hop",
+   "puntos": 0.91,
+   "p2026": 0.91,
+   "listas": 1
+  },
+  {
+   "artista_id": "a:derrumbando defensas",
+   "artista": "Derrumbando Defensas",
+   "puntos": 0.9,
+   "p2026": 0.9,
+   "listas": 2
+  },
+  {
+   "artista_id": "a:gris castigado",
+   "artista": "Gris Castigado",
+   "puntos": 0.9,
+   "p2026": 0.9,
+   "listas": 1
+  },
+  {
+   "artista_id": "a:kilthrash",
+   "artista": "Kilthrash",
+   "puntos": 0.9,
+   "p2026": 0.9,
+   "listas": 1
+  },
+  {
+   "artista_id": "a:tortuganonima",
+   "artista": "Tortuganónima",
+   "puntos": 0.9,
+   "p2026": 0.9,
+   "listas": 1
+  },
+  {
+   "artista_id": "a:la camara chilena de la destruccion|a:la estrategia del caracol",
+   "artista": "La Cámara Chilena de la Destrucción / La Estrategia del Caracol",
+   "puntos": 0.87,
+   "p2026": 0.87,
+   "listas": 1
+  },
+  {
+   "artista_id": "a:nose nomas",
+   "artista": "Nosé Nomás",
+   "puntos": 0.87,
+   "p2026": 0.87,
+   "listas": 1
+  },
+  {
+   "artista_id": "a:mientras saco las espinas",
+   "artista": "Mientras Saco las Espinas",
+   "puntos": 0.86,
+   "p2026": 0.86,
+   "listas": 1
+  },
+  {
+   "artista_id": "a:inanna",
+   "artista": "Inanna",
+   "puntos": 0.83,
+   "p2026": 0.83,
+   "listas": 1
+  },
+  {
+   "artista_id": "a:cianuro",
+   "artista": "Cianuro",
+   "puntos": 0.8,
+   "p2026": 0.8,
+   "listas": 1
+  },
+  {
+   "artista_id": "a:deadkings",
+   "artista": "Deadkings",
+   "puntos": 0.8,
+   "p2026": 0.8,
+   "listas": 2
+  },
+  {
+   "artista_id": "a:los peores de chile",
+   "artista": "Los Peores de Chile",
+   "puntos": 0.8,
+   "p2026": 0.8,
+   "listas": 2
+  },
+  {
+   "artista_id": "a:patio solar",
+   "artista": "Patio Solar",
+   "puntos": 0.8,
+   "p2026": 0.8,
+   "listas": 2
+  },
+  {
+   "artista_id": "a:rocamadour",
+   "artista": "Rocamadour",
+   "puntos": 0.8,
+   "p2026": 0.8,
+   "listas": 1
+  },
+  {
+   "artista_id": "a:ninguna",
+   "artista": "NingunA",
+   "puntos": 0.77,
+   "p2026": 0.77,
+   "listas": 1
+  },
+  {
+   "artista_id": "a:diafragma",
+   "artista": "Diafragma",
+   "puntos": 0.74,
+   "p2026": 0.74,
+   "listas": 1
+  },
+  {
+   "artista_id": "a:dentadura",
+   "artista": "Dentadura",
+   "puntos": 0.71,
+   "p2026": 0.71,
+   "listas": 1
+  },
+  {
+   "artista_id": "a:chipe libre",
+   "artista": "Chipe Libre",
+   "puntos": 0.7,
+   "p2026": 0.7,
+   "listas": 2
+  },
+  {
+   "artista_id": "a:plumon",
+   "artista": "Plumón",
+   "puntos": 0.7,
+   "p2026": 0.7,
+   "listas": 2
+  },
+  {
+   "artista_id": "a:simonia",
+   "artista": "SIMONIA",
+   "puntos": 0.7,
+   "p2026": 0.7,
+   "listas": 2
+  },
+  {
+   "artista_id": "a:teocicloodio",
+   "artista": "teocicloodio",
+   "puntos": 0.7,
+   "p2026": 0.7,
+   "listas": 1
+  },
+  {
+   "artista_id": "a:incendio intencional",
+   "artista": "Incendio Intencional",
+   "puntos": 0.69,
+   "p2026": 0.69,
+   "listas": 1
+  },
+  {
+   "artista_id": "a:st mangata",
+   "artista": "St Mangata",
+   "puntos": 0.69,
+   "p2026": 0.69,
+   "listas": 2
+  },
+  {
+   "artista_id": "a:belle troquet",
+   "artista": "Belle Troquet",
+   "puntos": 0.66,
+   "p2026": 0.66,
+   "listas": 1
+  },
+  {
+   "artista_id": "a:easykid",
+   "artista": "Easykid",
+   "puntos": 0.66,
+   "p2026": 0.66,
+   "listas": 1
+  },
+  {
+   "artista_id": "a:mecanico",
+   "artista": "Mecánico",
+   "puntos": 0.66,
+   "p2026": 0.66,
+   "listas": 2
+  },
+  {
+   "artista_id": "a:yung abes",
+   "artista": "Yung Abes",
+   "puntos": 0.66,
+   "p2026": 0.66,
+   "listas": 1
+  },
+  {
+   "artista_id": "a:pescao",
+   "artista": "Pescao",
+   "puntos": 0.64,
+   "p2026": 0.64,
+   "listas": 1
+  },
+  {
+   "artista_id": "a:pitbull",
+   "artista": "Pitbull",
+   "puntos": 0.61,
+   "p2026": 0.61,
+   "listas": 1
+  },
+  {
+   "artista_id": "a:asedio",
+   "artista": "Asedio",
+   "puntos": 0.6,
+   "p2026": 0.6,
+   "listas": 1
+  },
+  {
+   "artista_id": "a:dada",
+   "artista": "Dada",
+   "puntos": 0.57,
+   "p2026": 0.57,
+   "listas": 1
+  },
+  {
+   "artista_id": "a:nisuyai",
+   "artista": "nisuyai",
+   "puntos": 0.56,
+   "p2026": 0.56,
+   "listas": 2
+  },
+  {
+   "artista_id": "a:teselaria",
+   "artista": "teselaria",
+   "puntos": 0.54,
+   "p2026": 0.54,
+   "listas": 1
+  },
+  {
+   "artista_id": "a:tapei",
+   "artista": "Tapei",
+   "puntos": 0.53,
+   "p2026": 0.53,
+   "listas": 2
+  },
+  {
+   "artista_id": "a:masquemusica",
+   "artista": "Masquemusica",
+   "puntos": 0.52,
+   "p2026": 0.52,
+   "listas": 2
+  },
+  {
+   "artista_id": "a:sharly m",
+   "artista": "Sharly M.",
+   "puntos": 0.51,
+   "p2026": 0.51,
+   "listas": 1
+  },
+  {
+   "artista_id": "a:dolorio|a:los tunantes",
+   "artista": "Dolorio / Los Tunantes",
+   "puntos": 1.4,
+   "p2026": 0.5,
+   "listas": 2
+  },
+  {
+   "artista_id": "a:blops",
+   "artista": "Blops",
+   "puntos": 1.0,
+   "p2026": 0.5,
+   "listas": 2
+  },
+  {
+   "artista_id": "a:canut de bon|a:coclea",
+   "artista": "canut de bon / Cóclea",
+   "puntos": 1.0,
+   "p2026": 0.5,
+   "listas": 2
+  },
+  {
+   "artista_id": "a:destruyendo autos",
+   "artista": "Destruyendo Autos",
+   "puntos": 1.0,
+   "p2026": 0.5,
+   "listas": 2
+  },
+  {
+   "artista_id": "a:el significado de las flores",
+   "artista": "El Significado de las Flores",
+   "puntos": 1.0,
+   "p2026": 0.5,
+   "listas": 2
+  },
+  {
+   "artista_id": "a:electrodomesticos",
+   "artista": "Electrodomésticos",
+   "puntos": 1.0,
+   "p2026": 0.5,
+   "listas": 2
+  },
+  {
+   "artista_id": "a:javiera electra",
+   "artista": "Javiera Electra",
+   "puntos": 1.0,
+   "p2026": 0.5,
+   "listas": 2
+  },
+  {
+   "artista_id": "a:nicole",
+   "artista": "Nicole",
+   "puntos": 1.0,
+   "p2026": 0.5,
+   "listas": 2
+  },
+  {
+   "artista_id": "a:portavoz",
+   "artista": "Portavoz",
+   "puntos": 1.0,
+   "p2026": 0.5,
+   "listas": 2
+  },
+  {
+   "artista_id": "a:suaave",
+   "artista": "suaave",
+   "puntos": 1.0,
+   "p2026": 0.5,
+   "listas": 2
+  },
+  {
+   "artista_id": "a:abrildefresa",
+   "artista": "Abrildefresa",
+   "puntos": 0.5,
+   "p2026": 0.5,
+   "listas": 1
+  },
+  {
+   "artista_id": "a:agreste",
+   "artista": "Agreste",
+   "puntos": 0.5,
+   "p2026": 0.5,
+   "listas": 1
+  },
+  {
+   "artista_id": "a:aimar",
+   "artista": "Aimar",
+   "puntos": 0.5,
+   "p2026": 0.5,
+   "listas": 1
+  },
+  {
+   "artista_id": "a:al weso",
+   "artista": "Al Weso",
+   "puntos": 0.5,
+   "p2026": 0.5,
+   "listas": 1
+  },
+  {
+   "artista_id": "a:alejandra tapia|a:jorge gonzalez",
+   "artista": "Alejandra Tapia / Jorge González",
+   "puntos": 0.5,
+   "p2026": 0.5,
+   "listas": 1
+  },
+  {
+   "artista_id": "a:alex anwandter",
+   "artista": "Alex Anwandter",
+   "puntos": 0.5,
+   "p2026": 0.5,
+   "listas": 1
+  },
+  {
+   "artista_id": "a:aqross",
+   "artista": "Aqross",
+   "puntos": 0.5,
+   "p2026": 0.5,
+   "listas": 1
+  },
+  {
+   "artista_id": "a:arabian kids fc|a:paul galassia",
+   "artista": "Arabian Kids FC / Paul Galassia",
+   "puntos": 0.5,
+   "p2026": 0.5,
+   "listas": 1
+  },
+  {
+   "artista_id": "a:arranca sofia",
+   "artista": "ARRANCA SOFÍA",
+   "puntos": 0.5,
+   "p2026": 0.5,
+   "listas": 1
+  },
+  {
+   "artista_id": "a:aterrizaje forzoso",
+   "artista": "Aterrizaje Forzoso",
+   "puntos": 0.5,
+   "p2026": 0.5,
+   "listas": 1
+  },
+  {
+   "artista_id": "a:atomic aggressor",
+   "artista": "Atomic Aggressor",
+   "puntos": 0.5,
+   "p2026": 0.5,
+   "listas": 1
+  },
+  {
+   "artista_id": "a:audigier",
+   "artista": "Audigier",
+   "puntos": 0.5,
+   "p2026": 0.5,
+   "listas": 1
+  },
+  {
+   "artista_id": "a:auka",
+   "artista": "Auka",
+   "puntos": 0.5,
+   "p2026": 0.5,
+   "listas": 1
+  },
+  {
+   "artista_id": "a:baby mei",
+   "artista": "Baby Mei",
+   "puntos": 0.5,
+   "p2026": 0.5,
+   "listas": 1
+  },
+  {
+   "artista_id": "a:babyflight",
+   "artista": "Babyflight",
+   "puntos": 0.5,
+   "p2026": 0.5,
+   "listas": 1
+  },
+  {
+   "artista_id": "a:bandido boi aka mavi",
+   "artista": "Bandido Boi, Aka Mavi",
+   "puntos": 0.5,
+   "p2026": 0.5,
+   "listas": 1
+  },
+  {
+   "artista_id": "a:buen dia abril",
+   "artista": "buen día abril",
+   "puntos": 0.5,
+   "p2026": 0.5,
+   "listas": 1
+  },
+  {
+   "artista_id": "a:camilo aliaga",
+   "artista": "Camilo Aliaga",
+   "puntos": 0.5,
+   "p2026": 0.5,
+   "listas": 1
+  },
+  {
+   "artista_id": "a:camilo frappe",
+   "artista": "Camilo Frappé",
+   "puntos": 0.5,
+   "p2026": 0.5,
+   "listas": 1
+  },
+  {
+   "artista_id": "a:cancamusa",
+   "artista": "Cancamusa",
+   "puntos": 0.5,
+   "p2026": 0.5,
+   "listas": 1
+  },
+  {
+   "artista_id": "a:casa tomada",
+   "artista": "Casa Tomada",
+   "puntos": 0.5,
+   "p2026": 0.5,
+   "listas": 1
+  },
+  {
+   "artista_id": "a:chancho en piedra",
+   "artista": "Chancho en Piedra",
+   "puntos": 0.5,
+   "p2026": 0.5,
+   "listas": 1
+  },
+  {
+   "artista_id": "a:che valentina",
+   "artista": "che valentina",
+   "puntos": 0.5,
+   "p2026": 0.5,
+   "listas": 1
+  },
+  {
+   "artista_id": "a:chico trujillo",
+   "artista": "Chico Trujillo",
+   "puntos": 0.5,
+   "p2026": 0.5,
+   "listas": 1
+  },
+  {
+   "artista_id": "a:cicuta",
+   "artista": "cicuta",
+   "puntos": 0.5,
+   "p2026": 0.5,
+   "listas": 1
+  },
+  {
+   "artista_id": "a:cola de zorro",
+   "artista": "Cola de Zorro",
+   "puntos": 0.5,
+   "p2026": 0.5,
+   "listas": 1
+  },
+  {
+   "artista_id": "a:conmigo en tus amigos",
+   "artista": "Confío en tus Amigos",
+   "puntos": 0.5,
+   "p2026": 0.5,
+   "listas": 1
+  },
+  {
+   "artista_id": "a:conii",
+   "artista": "Conii",
+   "puntos": 0.5,
+   "p2026": 0.5,
+   "listas": 1
+  },
+  {
+   "artista_id": "a:conjitu",
+   "artista": "CONJITU",
+   "puntos": 0.5,
+   "p2026": 0.5,
+   "listas": 1
+  },
+  {
+   "artista_id": "a:cristobal avendano",
+   "artista": "Cristobal Avendano",
+   "puntos": 0.5,
+   "p2026": 0.5,
+   "listas": 1
+  },
+  {
+   "artista_id": "a:cristobal castillo",
+   "artista": "Cristóbal Castillo",
+   "puntos": 0.5,
+   "p2026": 0.5,
+   "listas": 1
+  },
+  {
+   "artista_id": "a:cncn",
+   "artista": "CØNCØN",
+   "puntos": 0.5,
+   "p2026": 0.5,
+   "listas": 1
+  },
+  {
+   "artista_id": "a:dafonetick",
+   "artista": "Dafonetick",
+   "puntos": 0.5,
+   "p2026": 0.5,
+   "listas": 1
+  },
+  {
+   "artista_id": "a:deathwards",
+   "artista": "Deathwards",
+   "puntos": 0.5,
+   "p2026": 0.5,
+   "listas": 1
+  },
+  {
+   "artista_id": "a:delatores",
+   "artista": "Delatores",
+   "puntos": 0.5,
+   "p2026": 0.5,
+   "listas": 1
+  },
+  {
+   "artista_id": "a:demoniac",
+   "artista": "Demoniac",
+   "puntos": 0.5,
+   "p2026": 0.5,
+   "listas": 1
+  },
+  {
+   "artista_id": "a:dharma",
+   "artista": "DHARMA",
+   "puntos": 0.5,
+   "p2026": 0.5,
+   "listas": 1
+  },
+  {
+   "artista_id": "a:diavol strain",
+   "artista": "Diavol Strain",
+   "puntos": 0.5,
+   "p2026": 0.5,
+   "listas": 1
+  },
+  {
+   "artista_id": "a:diegx|a:young lunv",
+   "artista": "Diegx / Young Lunv",
+   "puntos": 0.5,
+   "p2026": 0.5,
+   "listas": 1
+  },
+  {
+   "artista_id": "a:dj pere|a:maldito fen|a:matiah chinaski",
+   "artista": "DJ Pere / Maldito Fen / Matiah Chinaski",
+   "puntos": 0.5,
+   "p2026": 0.5,
+   "listas": 1
+  },
+  {
+   "artista_id": "a:dj perez",
+   "artista": "Dj Perez",
+   "puntos": 0.5,
+   "p2026": 0.5,
+   "listas": 1
+  },
+  {
+   "artista_id": "a:drefquila",
+   "artista": "Drefquila",
+   "puntos": 0.5,
+   "p2026": 0.5,
+   "listas": 1
+  },
+  {
+   "artista_id": "a:ecologist",
+   "artista": "Ecologist",
+   "puntos": 0.5,
+   "p2026": 0.5,
+   "listas": 1
+  },
+  {
+   "artista_id": "a:el cielo bajo nosotros",
+   "artista": "el cielo bajo nosotros",
+   "puntos": 0.5,
+   "p2026": 0.5,
+   "listas": 1
+  },
+  {
+   "artista_id": "a:elamore xico",
+   "artista": "Elamore xico!",
+   "puntos": 0.5,
+   "p2026": 0.5,
+   "listas": 1
+  },
+  {
+   "artista_id": "a:ellos tunantes",
+   "artista": "Ellos Tunantes",
+   "puntos": 0.5,
+   "p2026": 0.5,
+   "listas": 1
+  },
+  {
+   "artista_id": "a:essebe",
+   "artista": "Essebe",
+   "puntos": 0.5,
+   "p2026": 0.5,
+   "listas": 1
+  },
+  {
+   "artista_id": "a:fabi kane",
+   "artista": "Fabi Kane",
+   "puntos": 0.5,
+   "p2026": 0.5,
+   "listas": 1
+  },
+  {
+   "artista_id": "a:flores",
+   "artista": "FLORES",
+   "puntos": 0.5,
+   "p2026": 0.5,
+   "listas": 1
+  },
+  {
+   "artista_id": "a:floresalegria",
+   "artista": "Floresalegría",
+   "puntos": 0.5,
+   "p2026": 0.5,
+   "listas": 1
+  },
+  {
+   "artista_id": "a:francisco victoria|a:juan lopez",
+   "artista": "Francisco Victoria / Juan Lopez",
+   "puntos": 0.5,
+   "p2026": 0.5,
+   "listas": 1
+  },
+  {
+   "artista_id": "a:gav",
+   "artista": "GAV",
+   "puntos": 0.5,
+   "p2026": 0.5,
+   "listas": 1
+  },
+  {
+   "artista_id": "a:gondwana",
+   "artista": "Gondwana",
+   "puntos": 0.5,
+   "p2026": 0.5,
+   "listas": 1
+  },
+  {
+   "artista_id": "a:haki",
+   "artista": "haki",
+   "puntos": 0.5,
+   "p2026": 0.5,
+   "listas": 1
+  },
+  {
+   "artista_id": "a:hannah zq",
+   "artista": "HANNAH ZQ",
+   "puntos": 0.5,
+   "p2026": 0.5,
+   "listas": 1
+  },
+  {
+   "artista_id": "a:hateutomi",
+   "artista": "Hateutomi",
+   "puntos": 0.5,
+   "p2026": 0.5,
+   "listas": 1
+  },
+  {
+   "artista_id": "a:heilegen",
+   "artista": "Heilegen",
+   "puntos": 0.5,
+   "p2026": 0.5,
+   "listas": 1
+  },
+  {
+   "artista_id": "a:hellish",
+   "artista": "Hellish",
+   "puntos": 0.5,
+   "p2026": 0.5,
+   "listas": 1
+  },
+  {
+   "artista_id": "a:hija de rojo",
+   "artista": "HIJA DE ROJO",
+   "puntos": 0.5,
+   "p2026": 0.5,
+   "listas": 1
+  },
+  {
+   "artista_id": "a:hijo fracaso",
+   "artista": "HIJO FRACASO",
+   "puntos": 0.5,
+   "p2026": 0.5,
+   "listas": 1
+  },
+  {
+   "artista_id": "a:humanotone",
+   "artista": "Humanotone",
+   "puntos": 0.5,
+   "p2026": 0.5,
+   "listas": 1
+  },
+  {
+   "artista_id": "a:inti illimani historico",
+   "artista": "Inti Illimani Histórico",
+   "puntos": 0.5,
+   "p2026": 0.5,
+   "listas": 1
+  },
+  {
+   "artista_id": "a:inti illimani",
+   "artista": "Inti-Illimani",
+   "puntos": 0.5,
+   "p2026": 0.5,
+   "listas": 1
+  },
+  {
+   "artista_id": "a:isidora pantoja",
+   "artista": "Isidora Pantoja",
+   "puntos": 0.5,
+   "p2026": 0.5,
+   "listas": 1
+  },
+  {
+   "artista_id": "a:javiera|a:los imposibles",
+   "artista": "Javiera / Los Imposibles",
+   "puntos": 0.5,
+   "p2026": 0.5,
+   "listas": 1
+  },
+  {
+   "artista_id": "a:jenry",
+   "artista": "Jenry!",
+   "puntos": 0.5,
+   "p2026": 0.5,
+   "listas": 1
+  },
+  {
+   "artista_id": "a:kala",
+   "artista": "KALA",
+   "puntos": 0.5,
+   "p2026": 0.5,
+   "listas": 1
+  },
+  {
+   "artista_id": "a:kogarashi",
+   "artista": "Kogarashi",
+   "puntos": 0.5,
+   "p2026": 0.5,
+   "listas": 1
+  },
+  {
+   "artista_id": "a:la chica de las camelias",
+   "artista": "La Chica de las Camelias",
+   "puntos": 0.5,
+   "p2026": 0.5,
+   "listas": 1
+  },
+  {
+   "artista_id": "a:la ciencia simple",
+   "artista": "la ciencia simple",
+   "puntos": 0.5,
+   "p2026": 0.5,
+   "listas": 1
+  },
+  {
+   "artista_id": "a:la hipocresia mato al gato",
+   "artista": "La Hipocresía Mató al Gato",
+   "puntos": 0.5,
+   "p2026": 0.5,
+   "listas": 1
+  },
+  {
+   "artista_id": "a:la noche",
+   "artista": "La Noche",
+   "puntos": 0.5,
+   "p2026": 0.5,
+   "listas": 1
+  },
+  {
+   "artista_id": "a:lalo meneses",
+   "artista": "Lalo Meneses",
+   "puntos": 0.5,
+   "p2026": 0.5,
+   "listas": 1
+  },
+  {
+   "artista_id": "a:laura sad ninja nigro",
+   "artista": "Laura Sad, Ninja Nigro",
+   "puntos": 0.5,
+   "p2026": 0.5,
+   "listas": 1
+  },
+  {
+   "artista_id": "a:leon",
+   "artista": "León!",
+   "puntos": 0.5,
+   "p2026": 0.5,
+   "listas": 1
+  },
+  {
+   "artista_id": "a:li milagros",
+   "artista": "LI MILAGROS",
+   "puntos": 0.5,
+   "p2026": 0.5,
+   "listas": 1
+  },
+  {
+   "artista_id": "a:liv",
+   "artista": "LIV",
+   "puntos": 0.5,
+   "p2026": 0.5,
+   "listas": 1
+  },
+  {
+   "artista_id": "a:lolein",
+   "artista": "Lolein",
+   "puntos": 0.5,
+   "p2026": 0.5,
+   "listas": 1
+  },
+  {
+   "artista_id": "a:los casi algo",
+   "artista": "Los Casi Algo",
+   "puntos": 0.5,
+   "p2026": 0.5,
+   "listas": 1
+  },
+  {
+   "artista_id": "a:los tetas",
+   "artista": "Los Tetas",
+   "puntos": 0.5,
+   "p2026": 0.5,
+   "listas": 1
+  },
+  {
+   "artista_id": "a:lucybell",
+   "artista": "Lucybell",
+   "puntos": 0.5,
+   "p2026": 0.5,
+   "listas": 1
+  },
+  {
+   "artista_id": "a:luis lopez|a:roberto marconi",
+   "artista": "Luis López / Roberto Marconi",
+   "puntos": 0.5,
+   "p2026": 0.5,
+   "listas": 1
+  },
+  {
+   "artista_id": "a:luna terra",
+   "artista": "luna-terra",
+   "puntos": 0.5,
+   "p2026": 0.5,
+   "listas": 1
+  },
+  {
+   "artista_id": "a:legamo y pato patin",
+   "artista": "LÉGAMO Y PATO PATÍN",
+   "puntos": 0.5,
+   "p2026": 0.5,
+   "listas": 1
+  },
+  {
+   "artista_id": "a:maria jose quintanilla",
+   "artista": "María José Quintanilla",
+   "puntos": 0.5,
+   "p2026": 0.5,
+   "listas": 1
+  },
+  {
+   "artista_id": "a:matamune",
+   "artista": "Matamune",
+   "puntos": 0.5,
+   "p2026": 0.5,
+   "listas": 1
+  },
+  {
+   "artista_id": "a:matar a grax",
+   "artista": "matar a grax",
+   "puntos": 0.5,
+   "p2026": 0.5,
+   "listas": 1
+  },
+  {
+   "artista_id": "a:matar a grax|a:nisuyai",
+   "artista": "matar a grax / nisuyai",
+   "puntos": 0.5,
+   "p2026": 0.5,
+   "listas": 1
+  },
+  {
+   "artista_id": "a:mauricio redoles",
+   "artista": "Mauricio Redolés",
+   "puntos": 0.5,
+   "p2026": 0.5,
+   "listas": 1
+  },
+  {
+   "artista_id": "a:maw",
+   "artista": "MAW",
+   "puntos": 0.5,
+   "p2026": 0.5,
+   "listas": 1
+  },
+  {
+   "artista_id": "a:max damage",
+   "artista": "Max Damage",
+   "puntos": 0.5,
+   "p2026": 0.5,
+   "listas": 1
+  },
+  {
+   "artista_id": "a:melod",
+   "artista": "melod",
+   "puntos": 0.5,
+   "p2026": 0.5,
+   "listas": 1
+  },
+  {
+   "artista_id": "a:mi nueva banda favorita",
+   "artista": "Mi Nueva Banda Favorita",
+   "puntos": 0.5,
+   "p2026": 0.5,
+   "listas": 1
+  },
+  {
+   "artista_id": "a:mi ultimo paseo de curso|a:navarino",
+   "artista": "mi ultimo paseo de curso / navarino",
+   "puntos": 0.5,
+   "p2026": 0.5,
+   "listas": 1
+  },
+  {
+   "artista_id": "a:mil cabezas en vivo",
+   "artista": "Mil Cabezas (en vivo)",
+   "puntos": 0.5,
+   "p2026": 0.5,
+   "listas": 1
+  },
+  {
+   "artista_id": "a:milenia antonia",
+   "artista": "Milenia Antonia",
+   "puntos": 0.5,
+   "p2026": 0.5,
+   "listas": 1
+  },
+  {
+   "artista_id": "a:mitimitis",
+   "artista": "Mitimitis",
+   "puntos": 0.5,
+   "p2026": 0.5,
+   "listas": 1
+  },
+  {
+   "artista_id": "a:mosaikos y acacia",
+   "artista": "MOSAIKOS Y ACACIA",
+   "puntos": 0.5,
+   "p2026": 0.5,
+   "listas": 1
+  },
+  {
+   "artista_id": "a:mowat",
+   "artista": "Mowat",
+   "puntos": 0.5,
+   "p2026": 0.5,
+   "listas": 1
+  },
+  {
+   "artista_id": "a:narval orquesta",
+   "artista": "Narval Orquesta",
+   "puntos": 0.5,
+   "p2026": 0.5,
+   "listas": 1
+  },
+  {
+   "artista_id": "a:nass g",
+   "artista": "Nass G",
+   "puntos": 0.5,
+   "p2026": 0.5,
+   "listas": 1
+  },
+  {
+   "artista_id": "a:natisu",
+   "artista": "Natisú",
+   "puntos": 0.5,
+   "p2026": 0.5,
+   "listas": 1
+  },
+  {
+   "artista_id": "a:navaja",
+   "artista": "Navaja",
+   "puntos": 0.5,
+   "p2026": 0.5,
+   "listas": 1
+  },
+  {
+   "artista_id": "a:ngenko",
+   "artista": "NGENKO",
+   "puntos": 0.5,
+   "p2026": 0.5,
+   "listas": 1
+  },
+  {
+   "artista_id": "a:nubarron",
+   "artista": "nubarrón",
+   "puntos": 0.5,
+   "p2026": 0.5,
+   "listas": 1
+  },
+  {
+   "artista_id": "a:octophant",
+   "artista": "Octophant",
+   "puntos": 0.5,
+   "p2026": 0.5,
+   "listas": 1
+  },
+  {
+   "artista_id": "a:oraculum",
+   "artista": "Oraculum",
+   "puntos": 0.5,
+   "p2026": 0.5,
+   "listas": 1
+  },
+  {
+   "artista_id": "a:paloma libano",
+   "artista": "PALOMA LÍBANO",
+   "puntos": 0.5,
+   "p2026": 0.5,
+   "listas": 1
+  },
+  {
+   "artista_id": "a:planta kpd",
+   "artista": "PLANTA KPD",
+   "puntos": 0.5,
+   "p2026": 0.5,
+   "listas": 1
+  },
+  {
+   "artista_id": "a:radjaa|a:sampleb",
+   "artista": "Radjaa / SampleB",
+   "puntos": 0.5,
+   "p2026": 0.5,
+   "listas": 1
+  },
+  {
+   "artista_id": "a:rimonabant",
+   "artista": "rimonabant",
+   "puntos": 0.5,
+   "p2026": 0.5,
+   "listas": 1
+  },
+  {
+   "artista_id": "a:rodman peiritovili",
+   "artista": "rodman | peiritovili",
+   "puntos": 0.5,
+   "p2026": 0.5,
+   "listas": 1
+  },
+  {
+   "artista_id": "a:rolando fino",
+   "artista": "Rolando Fino",
+   "puntos": 0.5,
+   "p2026": 0.5,
+   "listas": 1
+  },
+  {
+   "artista_id": "a:romansito",
+   "artista": "Romansito",
+   "puntos": 0.5,
+   "p2026": 0.5,
+   "listas": 1
+  },
+  {
+   "artista_id": "a:rvyo",
+   "artista": "RVYO",
+   "puntos": 0.5,
+   "p2026": 0.5,
+   "listas": 1
+  },
+  {
+   "artista_id": "a:safo y fonosida",
+   "artista": "SAFO Y FONOSIDA",
+   "puntos": 0.5,
+   "p2026": 0.5,
+   "listas": 1
+  },
+  {
+   "artista_id": "a:sam saa|a:xina le fleur",
+   "artista": "Sam Saa / Xina Le Fleur",
+   "puntos": 0.5,
+   "p2026": 0.5,
+   "listas": 1
+  },
+  {
+   "artista_id": "a:sastre y apache",
+   "artista": "Sastre y Apache",
+   "puntos": 0.5,
+   "p2026": 0.5,
+   "listas": 1
+  },
+  {
+   "artista_id": "a:shinigami",
+   "artista": "Shinigami",
+   "puntos": 0.5,
+   "p2026": 0.5,
+   "listas": 1
+  },
+  {
+   "artista_id": "a:siggi",
+   "artista": "SIGGI",
+   "puntos": 0.5,
+   "p2026": 0.5,
+   "listas": 1
+  },
+  {
+   "artista_id": "a:siniestra pandora",
+   "artista": "Siniestra Pandora",
+   "puntos": 0.5,
+   "p2026": 0.5,
+   "listas": 1
+  },
+  {
+   "artista_id": "a:sky panic",
+   "artista": "SKY PANIC",
+   "puntos": 0.5,
+   "p2026": 0.5,
+   "listas": 1
+  },
+  {
+   "artista_id": "a:slimmy cuare",
+   "artista": "Slimmy Cuare",
+   "puntos": 0.5,
+   "p2026": 0.5,
+   "listas": 1
+  },
+  {
+   "artista_id": "a:slq",
+   "artista": "slq",
+   "puntos": 0.5,
+   "p2026": 0.5,
+   "listas": 1
+  },
+  {
+   "artista_id": "a:slum",
+   "artista": "Slum",
+   "puntos": 0.5,
+   "p2026": 0.5,
+   "listas": 1
+  },
+  {
+   "artista_id": "a:sou",
+   "artista": "Sou",
+   "puntos": 0.5,
+   "p2026": 0.5,
+   "listas": 1
+  },
+  {
+   "artista_id": "a:stelarial",
+   "artista": "STELARIAL",
+   "puntos": 0.5,
+   "p2026": 0.5,
+   "listas": 1
+  },
+  {
+   "artista_id": "a:sunvher",
+   "artista": "Sunvher",
+   "puntos": 0.5,
+   "p2026": 0.5,
+   "listas": 1
+  },
+  {
+   "artista_id": "a:superbronca",
+   "artista": "Superbronca",
+   "puntos": 0.5,
+   "p2026": 0.5,
+   "listas": 1
+  },
+  {
+   "artista_id": "a:tape1",
+   "artista": "TAPE1",
+   "puntos": 0.5,
+   "p2026": 0.5,
+   "listas": 1
+  },
+  {
+   "artista_id": "a:teizo|a:young puga",
+   "artista": "Teizo / Young Puga",
+   "puntos": 0.5,
+   "p2026": 0.5,
+   "listas": 1
+  },
+  {
+   "artista_id": "a:teo6s",
+   "artista": "Teo6s",
+   "puntos": 0.5,
+   "p2026": 0.5,
+   "listas": 1
+  },
+  {
+   "artista_id": "a:teodiotedio",
+   "artista": "TEODIOTEDIO",
+   "puntos": 0.5,
+   "p2026": 0.5,
+   "listas": 1
+  },
+  {
+   "artista_id": "a:tercera mano",
+   "artista": "tercera mano",
+   "puntos": 0.5,
+   "p2026": 0.5,
+   "listas": 1
+  },
+  {
+   "artista_id": "a:therapon",
+   "artista": "Therapon",
+   "puntos": 0.5,
+   "p2026": 0.5,
+   "listas": 1
+  },
+  {
+   "artista_id": "a:togas",
+   "artista": "Togas",
+   "puntos": 0.5,
+   "p2026": 0.5,
+   "listas": 1
+  },
+  {
+   "artista_id": "a:tresktorce neon",
+   "artista": "Tresktorce, Neon",
+   "puntos": 0.5,
+   "p2026": 0.5,
+   "listas": 1
+  },
+  {
+   "artista_id": "a:tus amigos nuevo",
+   "artista": "Tus Amigos Nuevo",
+   "puntos": 0.5,
+   "p2026": 0.5,
+   "listas": 1
+  },
+  {
+   "artista_id": "a:tvlk metra",
+   "artista": "Tvlk Metra",
+   "puntos": 0.5,
+   "p2026": 0.5,
+   "listas": 1
+  },
+  {
+   "artista_id": "a:una sonrisa es lo mejor",
+   "artista": "Una sonrisa es lo mejor",
+   "puntos": 0.5,
+   "p2026": 0.5,
+   "listas": 1
+  },
+  {
+   "artista_id": "a:upa",
+   "artista": "Upa!",
+   "puntos": 0.5,
+   "p2026": 0.5,
+   "listas": 1
+  },
+  {
+   "artista_id": "a:vettel",
+   "artista": "VETTEL)",
+   "puntos": 0.5,
+   "p2026": 0.5,
+   "listas": 1
+  },
+  {
+   "artista_id": "a:vicente cifuentes",
+   "artista": "Vicente Cifuentes",
+   "puntos": 0.5,
+   "p2026": 0.5,
+   "listas": 1
+  },
+  {
+   "artista_id": "a:viena",
+   "artista": "Viena",
+   "puntos": 0.5,
+   "p2026": 0.5,
+   "listas": 1
+  },
+  {
+   "artista_id": "a:voikot",
+   "artista": "Voikot",
+   "puntos": 0.5,
+   "p2026": 0.5,
+   "listas": 1
+  },
+  {
+   "artista_id": "a:without the sun",
+   "artista": "Without The Sun",
+   "puntos": 0.5,
+   "p2026": 0.5,
+   "listas": 1
+  },
+  {
+   "artista_id": "a:xabier usabiaga",
+   "artista": "Xabier Usabiaga",
+   "puntos": 0.5,
+   "p2026": 0.5,
+   "listas": 1
+  },
+  {
+   "artista_id": "a:xina le fleur",
+   "artista": "Xina Le Fleur",
+   "puntos": 0.5,
+   "p2026": 0.5,
+   "listas": 1
+  },
+  {
+   "artista_id": "a:young cister",
+   "artista": "Young Cister",
+   "puntos": 0.5,
+   "p2026": 0.5,
+   "listas": 1
+  },
+  {
+   "artista_id": "a:young lunv",
+   "artista": "Young Lunv",
+   "puntos": 0.5,
+   "p2026": 0.5,
+   "listas": 1
+  },
+  {
+   "artista_id": "a:yucatan",
+   "artista": "yucatán",
+   "puntos": 0.5,
+   "p2026": 0.5,
+   "listas": 1
+  },
+  {
+   "artista_id": "a:zenith sins",
+   "artista": "Zenith Sins",
+   "puntos": 0.5,
+   "p2026": 0.5,
+   "listas": 1
+  },
+  {
+   "artista_id": "a:ultima primavera",
+   "artista": "Última Primavera",
+   "puntos": 0.5,
+   "p2026": 0.5,
+   "listas": 1
+  },
+  {
+   "artista_id": "a:dead kings",
+   "artista": "Dead Kings",
+   "puntos": 0.49,
+   "p2026": 0.49,
+   "listas": 2
+  },
+  {
+   "artista_id": "a:pau",
+   "artista": "Pau",
+   "puntos": 0.46,
+   "p2026": 0.46,
+   "listas": 1
+  },
+  {
+   "artista_id": "a:rrosela",
+   "artista": "Rrosela",
+   "puntos": 0.46,
+   "p2026": 0.46,
+   "listas": 1
+  },
+  {
+   "artista_id": "a:violeta parra",
+   "artista": "Violeta Parra",
+   "puntos": 0.39,
+   "p2026": 0.39,
+   "listas": 1
+  },
+  {
+   "artista_id": "a:fenomeno zambelli",
+   "artista": "Fenómeno Zambelli",
+   "puntos": 0.38,
+   "p2026": 0.38,
+   "listas": 1
+  },
+  {
+   "artista_id": "a:jorge dizz",
+   "artista": "Jorge Dizz",
+   "puntos": 0.36,
+   "p2026": 0.36,
+   "listas": 1
+  },
+  {
+   "artista_id": "a:makiza",
+   "artista": "Makiza",
+   "puntos": 0.83,
+   "p2026": 0.33,
+   "listas": 2
+  },
+  {
+   "artista_id": "a:capricho",
+   "artista": "CAPRICHO",
+   "puntos": 0.32,
+   "p2026": 0.32,
+   "listas": 1
+  },
+  {
+   "artista_id": "a:nico rojo",
+   "artista": "Nico Rojo",
+   "puntos": 0.3,
+   "p2026": 0.3,
+   "listas": 1
+  },
+  {
+   "artista_id": "a:gaspar gaspar",
+   "artista": "Gaspar Gaspar",
+   "puntos": 0.26,
+   "p2026": 0.26,
+   "listas": 1
+  },
+  {
+   "artista_id": "a:boriskarloff",
+   "artista": "BorisKarloff",
+   "puntos": 0.23,
+   "p2026": 0.23,
+   "listas": 1
+  },
+  {
+   "artista_id": "a:laro",
+   "artista": "Laró",
+   "puntos": 0.22,
+   "p2026": 0.22,
+   "listas": 1
+  },
+  {
+   "artista_id": "a:carlos cabezas",
+   "artista": "Carlos Cabezas",
+   "puntos": 0.2,
+   "p2026": 0.2,
+   "listas": 2
+  },
+  {
+   "artista_id": "a:helices",
+   "artista": "Hélices",
+   "puntos": 0.2,
+   "p2026": 0.2,
+   "listas": 1
+  },
+  {
+   "artista_id": "a:reyerta",
+   "artista": "Reyerta",
+   "puntos": 0.2,
+   "p2026": 0.2,
+   "listas": 1
+  },
+  {
+   "artista_id": "a:casas viejas",
+   "artista": "Casas Viejas",
+   "puntos": 0.17,
+   "p2026": 0.17,
+   "listas": 1
+  },
+  {
+   "artista_id": "a:neva pray",
+   "artista": "Neva Pray",
+   "puntos": 0.16,
+   "p2026": 0.16,
+   "listas": 1
+  },
+  {
+   "artista_id": "a:keyo catto",
+   "artista": "Keyo Catto",
+   "puntos": 0.13,
+   "p2026": 0.13,
+   "listas": 1
+  },
+  {
+   "artista_id": "a:mawiza",
+   "artista": "Mawiza",
+   "puntos": 0.12,
+   "p2026": 0.12,
+   "listas": 1
+  },
+  {
+   "artista_id": "a:la floripondio",
+   "artista": "La Floripondio",
+   "puntos": 0.11,
+   "p2026": 0.11,
+   "listas": 1
+  },
+  {
+   "artista_id": "a:autoctonos de ninguna parte",
+   "artista": "Autoctonos de Ninguna Parte",
+   "puntos": 0.1,
+   "p2026": 0.1,
+   "listas": 1
+  },
+  {
+   "artista_id": "a:cazamareas",
+   "artista": "Cazamareas",
+   "puntos": 0.1,
+   "p2026": 0.1,
+   "listas": 1
+  },
+  {
+   "artista_id": "a:kane",
+   "artista": "Kane",
+   "puntos": 0.1,
+   "p2026": 0.1,
+   "listas": 1
+  },
+  {
+   "artista_id": "a:milena antonia",
+   "artista": "Milena Antonia",
+   "puntos": 0.1,
+   "p2026": 0.1,
+   "listas": 1
+  },
+  {
+   "artista_id": "a:ripper",
+   "artista": "Ripper",
+   "puntos": 0.1,
+   "p2026": 0.1,
+   "listas": 1
+  },
+  {
+   "artista_id": "a:futnes",
+   "artista": "Futnes",
+   "puntos": 0.57,
+   "p2026": 0.07,
+   "listas": 2
+  },
+  {
+   "artista_id": "a:moneynumbdapain",
+   "artista": "moneynumbdapain",
+   "puntos": 0.04,
+   "p2026": 0.04,
+   "listas": 1
+  },
+  {
+   "artista_id": "a:liricistas",
+   "artista": "Liricistas",
+   "puntos": 1.0,
+   "p2026": 0,
+   "listas": 2
+  },
+  {
+   "artista_id": "a:nico carreno",
+   "artista": "Nico Carreño",
+   "puntos": 1.0,
+   "p2026": 0,
+   "listas": 1
+  },
+  {
+   "artista_id": "a:rosario alfonso",
+   "artista": "Rosario Alfonso",
+   "puntos": 1.0,
+   "p2026": 0,
+   "listas": 2
+  },
+  {
+   "artista_id": "a:joaquin fuentes",
+   "artista": "Joaquín Fuentes",
+   "puntos": 0.7,
+   "p2026": 0,
+   "listas": 1
+  },
+  {
+   "artista_id": "a:pablo vostok",
+   "artista": "Pablo Vostok",
+   "puntos": 0.7,
+   "p2026": 0,
+   "listas": 2
+  },
+  {
+   "artista_id": "a:las fuerzas basicas",
+   "artista": "Las Fuerzas Básicas",
+   "puntos": 0.6,
+   "p2026": 0,
+   "listas": 1
+  },
+  {
+   "artista_id": "a:agate flow",
+   "artista": "Agate Flow",
+   "puntos": 0.5,
+   "p2026": 0,
+   "listas": 1
+  },
+  {
+   "artista_id": "a:alfilera",
+   "artista": "Alfilera",
+   "puntos": 0.5,
+   "p2026": 0,
+   "listas": 1
+  },
+  {
+   "artista_id": "a:ana tijoux",
+   "artista": "Ana Tijoux",
+   "puntos": 0.5,
+   "p2026": 0,
+   "listas": 1
+  },
+  {
+   "artista_id": "a:anatomia de la adversidad",
+   "artista": "Anatomía de la Adversidad",
+   "puntos": 0.5,
+   "p2026": 0,
+   "listas": 1
+  },
+  {
+   "artista_id": "a:aparato raro",
+   "artista": "Aparato Raro",
+   "puntos": 0.5,
+   "p2026": 0,
+   "listas": 1
+  },
+  {
+   "artista_id": "a:asamblea internacional del fuego",
+   "artista": "Asamblea Internacional del Fuego",
+   "puntos": 0.5,
+   "p2026": 0,
+   "listas": 1
+  },
+  {
+   "artista_id": "a:benjitalkapone",
+   "artista": "Benjitalkapone",
+   "puntos": 0.5,
+   "p2026": 0,
+   "listas": 1
+  },
+  {
+   "artista_id": "a:bewitched",
+   "artista": "Bewitched",
+   "puntos": 0.5,
+   "p2026": 0,
+   "listas": 1
+  },
+  {
+   "artista_id": "a:bronko yotte",
+   "artista": "Bronko Yotte",
+   "puntos": 0.5,
+   "p2026": 0,
+   "listas": 1
+  },
+  {
+   "artista_id": "a:calambre",
+   "artista": "Calambre",
+   "puntos": 0.5,
+   "p2026": 0,
+   "listas": 1
+  },
+  {
+   "artista_id": "a:camila moreno",
+   "artista": "Camila Moreno",
+   "puntos": 0.5,
+   "p2026": 0,
+   "listas": 1
+  },
+  {
+   "artista_id": "a:cecilia",
+   "artista": "Cecilia",
+   "puntos": 0.5,
+   "p2026": 0,
+   "listas": 1
+  },
+  {
+   "artista_id": "a:celeste shaw",
+   "artista": "Celeste Shaw",
+   "puntos": 0.5,
+   "p2026": 0,
+   "listas": 1
+  },
+  {
+   "artista_id": "a:chicarica",
+   "artista": "chicarica",
+   "puntos": 0.5,
+   "p2026": 0,
+   "listas": 1
+  },
+  {
+   "artista_id": "a:chicasovietica",
+   "artista": "chicasoviética",
+   "puntos": 0.5,
+   "p2026": 0,
+   "listas": 1
+  },
+  {
+   "artista_id": "a:con pirazion",
+   "artista": "Con$PiRaZión",
+   "puntos": 0.5,
+   "p2026": 0,
+   "listas": 1
+  },
+  {
+   "artista_id": "a:corales",
+   "artista": "Corales",
+   "puntos": 0.5,
+   "p2026": 0,
+   "listas": 1
+  },
+  {
+   "artista_id": "a:cuales i quienes",
+   "artista": "Cuáles i Quiénes",
+   "puntos": 0.5,
+   "p2026": 0,
+   "listas": 1
+  },
+  {
+   "artista_id": "a:demencia local",
+   "artista": "Demencia Local",
+   "puntos": 0.5,
+   "p2026": 0,
+   "listas": 1
+  },
+  {
+   "artista_id": "a:derechos reservados",
+   "artista": "Derechos Reservados",
+   "puntos": 0.5,
+   "p2026": 0,
+   "listas": 1
+  },
+  {
+   "artista_id": "a:diego lorenzini",
+   "artista": "Diego Lorenzini",
+   "puntos": 0.5,
+   "p2026": 0,
+   "listas": 1
+  },
+  {
+   "artista_id": "a:distancia",
+   "artista": "Distancia",
+   "puntos": 0.5,
+   "p2026": 0,
+   "listas": 1
+  },
+  {
+   "artista_id": "a:dj daddy yonqui",
+   "artista": "Dj Daddy Yonqui",
+   "puntos": 0.5,
+   "p2026": 0,
+   "listas": 1
+  },
+  {
+   "artista_id": "a:dj raff|a:solo di medina",
+   "artista": "Dj Raff / Solo Di Medina",
+   "puntos": 0.5,
+   "p2026": 0,
+   "listas": 1
+  },
+  {
+   "artista_id": "a:donato soto",
+   "artista": "Donato Soto",
+   "puntos": 0.5,
+   "p2026": 0,
+   "listas": 1
+  },
+  {
+   "artista_id": "a:el negro es la noche",
+   "artista": "El Negro es la Noche",
+   "puntos": 0.5,
+   "p2026": 0,
+   "listas": 1
+  },
+  {
+   "artista_id": "a:felipe zenteno",
+   "artista": "Felipe Zenteno",
+   "puntos": 0.5,
+   "p2026": 0,
+   "listas": 1
+  },
+  {
+   "artista_id": "a:frecuencia rebelde",
+   "artista": "Frecuencia Rebelde",
+   "puntos": 0.5,
+   "p2026": 0,
+   "listas": 1
+  },
+  {
+   "artista_id": "a:fuego en cairo",
+   "artista": "Fuego en Cairo",
+   "puntos": 0.5,
+   "p2026": 0,
+   "listas": 1
+  },
+  {
+   "artista_id": "a:gonzalo martinez",
+   "artista": "Gonzalo Martínez",
+   "puntos": 0.5,
+   "p2026": 0,
+   "listas": 1
+  },
+  {
+   "artista_id": "a:habitacion del panico",
+   "artista": "Habitación del Pánico",
+   "puntos": 0.5,
+   "p2026": 0,
+   "listas": 1
+  },
+  {
+   "artista_id": "a:hiperfoco",
+   "artista": "Hiperfoco",
+   "puntos": 0.5,
+   "p2026": 0,
+   "listas": 1
+  },
+  {
+   "artista_id": "a:hordatoj",
+   "artista": "Hordatoj",
+   "puntos": 0.5,
+   "p2026": 0,
+   "listas": 1
+  },
+  {
+   "artista_id": "a:jonas sanche",
+   "artista": "Jonas Sanche",
+   "puntos": 0.5,
+   "p2026": 0,
+   "listas": 1
+  },
+  {
+   "artista_id": "a:kollong",
+   "artista": "Kollong",
+   "puntos": 0.5,
+   "p2026": 0,
+   "listas": 1
+  },
+  {
+   "artista_id": "a:kuina",
+   "artista": "KUINA",
+   "puntos": 0.5,
+   "p2026": 0,
+   "listas": 1
+  },
+  {
+   "artista_id": "a:la reina morsa",
+   "artista": "La Reina Morsa",
+   "puntos": 0.5,
+   "p2026": 0,
+   "listas": 1
+  },
+  {
+   "artista_id": "a:lechero mon",
+   "artista": "Lechero Mon",
+   "puntos": 0.5,
+   "p2026": 0,
+   "listas": 1
+  },
+  {
+   "artista_id": "a:leidan",
+   "artista": "Leidán",
+   "puntos": 0.5,
+   "p2026": 0,
+   "listas": 1
+  },
+  {
+   "artista_id": "a:lerdo",
+   "artista": "Lerdo",
+   "puntos": 0.5,
+   "p2026": 0,
+   "listas": 1
+  },
+  {
+   "artista_id": "a:lonelyfriendly",
+   "artista": "LonelyFriendly",
+   "puntos": 0.5,
+   "p2026": 0,
+   "listas": 1
+  },
+  {
+   "artista_id": "a:los angeles negros",
+   "artista": "Los Ángeles Negros",
+   "puntos": 0.5,
+   "p2026": 0,
+   "listas": 1
+  },
+  {
+   "artista_id": "a:mar de grises",
+   "artista": "Mar de Grises",
+   "puntos": 0.5,
+   "p2026": 0,
+   "listas": 1
+  },
+  {
+   "artista_id": "a:mariana montenegro",
+   "artista": "Mariana Montenegro",
+   "puntos": 0.5,
+   "p2026": 0,
+   "listas": 1
+  },
+  {
+   "artista_id": "a:marlon breeze",
+   "artista": "Marlon Breeze",
+   "puntos": 0.5,
+   "p2026": 0,
+   "listas": 1
+  },
+  {
+   "artista_id": "a:matiah chinaski brous one",
+   "artista": "Matiah Chinaski, Brous One",
+   "puntos": 0.5,
+   "p2026": 0,
+   "listas": 1
+  },
+  {
+   "artista_id": "a:maxicat",
+   "artista": "Maxicat",
+   "puntos": 0.5,
+   "p2026": 0,
+   "listas": 1
+  },
+  {
+   "artista_id": "a:mc chileno",
+   "artista": "MC Chileno",
+   "puntos": 0.5,
+   "p2026": 0,
+   "listas": 1
+  },
+  {
+   "artista_id": "a:mic aberracion",
+   "artista": "Mic Aberración",
+   "puntos": 0.5,
+   "p2026": 0,
+   "listas": 1
+  },
+  {
+   "artista_id": "a:misfitz",
+   "artista": "MISFITZ",
+   "puntos": 0.5,
+   "p2026": 0,
+   "listas": 1
+  },
+  {
+   "artista_id": "a:nicolicio",
+   "artista": "Nicolicio",
+   "puntos": 0.5,
+   "p2026": 0,
+   "listas": 1
+  },
+  {
+   "artista_id": "a:nosecuenta",
+   "artista": "Nosecuenta",
+   "puntos": 0.5,
+   "p2026": 0,
+   "listas": 1
+  },
+  {
+   "artista_id": "a:prehistoricos",
+   "artista": "Prehistóricos",
+   "puntos": 0.5,
+   "p2026": 0,
+   "listas": 1
+  },
+  {
+   "artista_id": "a:princesa alba",
+   "artista": "Princesa Alba",
+   "puntos": 0.5,
+   "p2026": 0,
+   "listas": 1
+  },
+  {
+   "artista_id": "a:quilapayun",
+   "artista": "Quilapayún",
+   "puntos": 0.5,
+   "p2026": 0,
+   "listas": 1
+  },
+  {
+   "artista_id": "a:revolte",
+   "artista": "Revolte",
+   "puntos": 0.5,
+   "p2026": 0,
+   "listas": 1
+  },
+  {
+   "artista_id": "a:ricardo villalobos",
+   "artista": "Ricardo Villalobos",
+   "puntos": 0.5,
+   "p2026": 0,
+   "listas": 1
+  },
+  {
+   "artista_id": "a:ripio",
+   "artista": "Ripio",
+   "puntos": 0.5,
+   "p2026": 0,
+   "listas": 1
+  },
+  {
+   "artista_id": "a:sadism",
+   "artista": "Sadism",
+   "puntos": 0.5,
+   "p2026": 0,
+   "listas": 1
+  },
+  {
+   "artista_id": "a:sinaka",
+   "artista": "SINAKA",
+   "puntos": 0.5,
+   "p2026": 0,
+   "listas": 1
+  },
+  {
+   "artista_id": "a:somnis",
+   "artista": "Somnis",
+   "puntos": 0.5,
+   "p2026": 0,
+   "listas": 1
+  },
+  {
+   "artista_id": "a:specific momentific",
+   "artista": "Specific Momentific",
+   "puntos": 0.5,
+   "p2026": 0,
+   "listas": 1
+  },
+  {
+   "artista_id": "a:subir en busca del aire|a:teoria de un sueno muerto",
+   "artista": "Subir en Busca del Aire / Teoría de un Sueño Muerto",
+   "puntos": 0.5,
+   "p2026": 0,
+   "listas": 1
+  },
+  {
+   "artista_id": "a:t3r4t0m4",
+   "artista": "T3r4t0m4",
+   "puntos": 0.5,
+   "p2026": 0,
+   "listas": 1
+  },
+  {
+   "artista_id": "a:team mekano",
+   "artista": "Team Mekano",
+   "puntos": 0.5,
+   "p2026": 0,
+   "listas": 1
+  },
+  {
+   "artista_id": "a:trovadores tales",
+   "artista": "Trovadores Tales",
+   "puntos": 0.5,
+   "p2026": 0,
+   "listas": 1
+  },
+  {
+   "artista_id": "a:uaral",
+   "artista": "Uaral",
+   "puntos": 0.5,
+   "p2026": 0,
+   "listas": 1
+  },
+  {
+   "artista_id": "a:unaussprechlichen kulten",
+   "artista": "Unaussprechlichen Kulten",
+   "puntos": 0.5,
+   "p2026": 0,
+   "listas": 1
+  },
+  {
+   "artista_id": "a:utopiko metafora mft",
+   "artista": "Utopiko, Metafora MFT",
+   "puntos": 0.5,
+   "p2026": 0,
+   "listas": 1
+  },
+  {
+   "artista_id": "a:valesuchi",
+   "artista": "Valesuchi",
+   "puntos": 0.5,
+   "p2026": 0,
+   "listas": 1
+  },
+  {
+   "artista_id": "a:violentistas de siempre",
+   "artista": "Violentistas de Siempre",
+   "puntos": 0.5,
+   "p2026": 0,
+   "listas": 1
+  },
+  {
+   "artista_id": "a:wina",
+   "artista": "Wiña",
+   "puntos": 0.5,
+   "p2026": 0,
+   "listas": 1
+  },
+  {
+   "artista_id": "a:y vicente",
+   "artista": "Y Vicente",
+   "puntos": 0.5,
+   "p2026": 0,
+   "listas": 1
+  },
+  {
+   "artista_id": "a:zorbas crisol",
+   "artista": "Zorbas Crisol",
+   "puntos": 0.4,
+   "p2026": 0,
+   "listas": 1
+  }
+ ]
+}
